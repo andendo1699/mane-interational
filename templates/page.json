@@ -1,0 +1,117 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "page",
+      "disabled": true,
+      "settings": {
+        "kicker": "",
+        "kicker_size": 3,
+        "show_title": true,
+        "title_size": 8,
+        "show_content": true,
+        "content_size": 5,
+        "align_text": "text-left",
+        "text_color": "text--neutral",
+        "bg": "palette--light bg--neutral",
+        "width": "wrapper",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "section_hero_thERdy": {
+      "type": "section-hero",
+      "blocks": {
+        "heading_M6yeiz": {
+          "type": "heading",
+          "settings": {
+            "title": "Before & After",
+            "text_size": 10
+          }
+        },
+        "text_pjA47J": {
+          "type": "text",
+          "settings": {
+            "richtext": "<p>Witness the remarkable before-and-after transformation with Mane Hair Thickening Spray. Say goodbye to thinning hair woes and hello to a fuller, more vibrant you. See the captivating evolution as Mane's unique formula effortlessly adds thickness and volume, transforming your hair into a stunning showcase of confidence and vitality. </p>",
+            "text_size": 4
+          }
+        },
+        "button_Ed7hyH": {
+          "type": "button",
+          "settings": {
+            "link_text_1": "View products",
+            "link_1": "",
+            "button_size_1": "btn--long",
+            "button_style_1": "btn",
+            "button_color_1": "btn--white",
+            "link_text_2": "",
+            "link_2": "",
+            "button_size_2": "btn--long",
+            "button_style_2": "btn-text-thick-line",
+            "button_color_2": "btn--white",
+            "link_text_3": "",
+            "link_3": "",
+            "button_size_3": "btn--long",
+            "button_style_3": "btn-text-thick-line",
+            "button_color_3": "btn--white"
+          }
+        }
+      },
+      "block_order": [
+        "heading_M6yeiz",
+        "text_pjA47J",
+        "button_Ed7hyH"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/PhotoReal_macro_zoomed_in_image_of_black_hair_1.jpg",
+        "height": "use_screen_one_fifth",
+        "overlay_opacity": 25,
+        "overlay_color": "#000000",
+        "enable_overlay_text": false,
+        "preload_image": false,
+        "content_width": 2000,
+        "text_align": "align--middle-center",
+        "text_color": "text--white",
+        "color_bg": "hero__content--transparent",
+        "width": "wrapper--none",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "1705421156ff3eccc1": {
+      "type": "apps",
+      "blocks": {
+        "common_ninja_before_after_app_block_yYRraU": {
+          "type": "shopify://apps/common-ninja-before-after/blocks/app-block/079ce62c-4374-46ef-8185-51e5688b939d",
+          "settings": {
+            "isVisible": true,
+            "appId": "dc413e3c-0959-4e2c-a111-0301d6221851"
+          }
+        }
+      },
+      "block_order": [
+        "common_ninja_before_after_app_block_yYRraU"
+      ],
+      "settings": {
+        "text_color": "text--neutral",
+        "bg": "palette--light bg--neutral",
+        "width": "wrapper--none",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "main",
+    "section_hero_thERdy",
+    "1705421156ff3eccc1"
+  ]
+}

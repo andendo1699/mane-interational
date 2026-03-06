@@ -1,0 +1,410 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "page",
+      "disabled": true,
+      "settings": {
+        "kicker": "",
+        "kicker_size": 3,
+        "show_title": true,
+        "title_size": 8,
+        "show_content": true,
+        "content_size": 5,
+        "align_text": "text-left",
+        "text_color": "text--neutral",
+        "bg": "palette--light bg--neutral",
+        "width": "wrapper",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "section_hero_thERdy": {
+      "type": "section-hero",
+      "blocks": {
+        "heading_M6yeiz": {
+          "type": "heading",
+          "settings": {
+            "title": "Learn More About Hair Loss",
+            "text_size": 9
+          }
+        },
+        "text_pjA47J": {
+          "type": "text",
+          "settings": {
+            "richtext": "<p>The Mane team have been pioneers in the hair loss industry for the last four decades. Mane’s team of experts are dedicated to looking for real, effective solutions to hair loss to help appease the physiological effects of the issue. Hair loss is often misunderstood and research remains underfunded. However, Mane is pleased to offer free information to help you understand what you are going through better.</p><p>Much like many things in nature, hair has its own growth cycle. This is made up of three stages,<strong> Anagen, Catagen and Telogen.</strong> Simply put, if this loop is broken and the Anagen stage no longer occurs then growth stops and hair loss occurs as a result.</p>",
+            "text_size": 4
+          }
+        }
+      },
+      "block_order": [
+        "heading_M6yeiz",
+        "text_pjA47J"
+      ],
+      "custom_css": [],
+      "settings": {
+        "image": "shopify://shop_images/white1.png",
+        "height": "use_screen_one_fifth",
+        "overlay_opacity": 0,
+        "overlay_color": "#000000",
+        "enable_overlay_text": false,
+        "preload_image": false,
+        "content_width": 2000,
+        "text_align": "align--middle-center",
+        "text_color": "text--neutral",
+        "color_bg": "hero__content--transparent",
+        "width": "wrapper--none",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "section_columns_UP7fRY": {
+      "type": "section-columns",
+      "blocks": {
+        "text_block_jQXhna": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/anagen.png",
+            "shape_class": "",
+            "title": "ANAGEN",
+            "text": "<p>This is the active stage of growth where the hair follicles in the scalp produce hair and so the hair shaft grows. After a few weeks this growth stops and the Catagen stage commences.</p>",
+            "button_label": "",
+            "button_link": "",
+            "button_color": "btn--neutral",
+            "button_style": "btn--soft",
+            "enable_video": false,
+            "video_link": "",
+            "video_button_color": "text--white"
+          }
+        },
+        "text_block_7GMYBV": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/catagen.png",
+            "shape_class": "",
+            "title": "CATAGEN",
+            "text": "<p>At this stage the hair stops actively growing and the hair follicle begins to shrink and becomes detached from the hair shaft so preventing the hair from receiving any more nutrients. This hair shaft becomes known as a club hair.</p>",
+            "button_label": "",
+            "button_link": "",
+            "button_color": "btn--neutral",
+            "button_style": "btn--soft",
+            "enable_video": false,
+            "video_link": "",
+            "video_button_color": "text--white"
+          }
+        },
+        "text_block_9EppFw": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/telogen.png",
+            "shape_class": "",
+            "title": "TELOGEN",
+            "text": "<p>After the formation of the club hair the hair follicle remains in a period of rest for approximately 100 days. At the end of this period the club hair will fall out and the Anagen phase will re-commence as the hair follicle once more becomes active and starts to reproduce hair. If the Anagen stage does not re-start then you will experience permanent hair loss.</p>",
+            "button_label": "",
+            "button_link": "",
+            "button_color": "btn--neutral",
+            "button_style": "btn--soft",
+            "enable_video": false,
+            "video_link": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+            "video_button_color": "text--white"
+          }
+        }
+      },
+      "block_order": [
+        "text_block_jQXhna",
+        "text_block_7GMYBV",
+        "text_block_9EppFw"
+      ],
+      "custom_css": [
+        ".accent-title-large.strong.mb2 {font-size: 30px !important; color: #7388c4 !important;}",
+        ".block.overflow-hidden.w-full.h-full.object-cover.transition-opacity.duration-300.ease-linear {max-height: 500px !important; object-fit: contain !important;}"
+      ],
+      "settings": {
+        "title": "",
+        "bg": "palette--light bg--accent",
+        "align_text": "text-center",
+        "scale_image": true,
+        "wh_ratio": 1,
+        "grid_large": 3,
+        "grid_medium": 3,
+        "grid_mobile": 1.2,
+        "progress_bar_mobile": true,
+        "width": "wrapper",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "section_double_BEYifW": {
+      "type": "section-double",
+      "blocks": {
+        "text_B39agT": {
+          "type": "text",
+          "settings": {
+            "kicker": "IS THERE A CURE?",
+            "title": "",
+            "text": "<p>Despite what many people may promise you, there is currently no known cure for hair loss. Hair loss can be triggered by many things, genetics, hormonal changes (such as pregnancy and menopause), shock or trauma and diet and lifestyle. Sometimes, we can make lifestyle changes to restore our hair and others, time is all the hair needs to get back on track in its cycle. But unfortunately, the majority of hair loss products that promise to boost your hair growth and ‘give you your hair back’ have very little to no scientific backing.</p><p>Is there anything else one can do to promote hair growth?</p><p>There are plenty of changes that can be made to promote a healthier scalp and healthier hair – but once the hair has fallen out, it is very challenging and sometimes impossible to reverse this. Sometimes, the answer lies in diet and by enriching your protein and vitamin and nutrient intake you may be able to increase the vitality of your hair. We always recommend seeking advice from your GP on your hair loss.</p>",
+            "font_size": 3,
+            "text_columns": 1,
+            "align_text": "text-left",
+            "button_text": "",
+            "button_url": "",
+            "button_color": "btn--white",
+            "button_style": "btn-text-thick-line",
+            "text_color": "text--white",
+            "bg_color": "#2f2f2f"
+          }
+        },
+        "image_zmGA4b": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/mane-hair-patches-male-1024x824-1.jpg",
+            "overlay_opacity": 15,
+            "overlay_color": "#000000",
+            "enable_overlay_text": false,
+            "kicker": "",
+            "title": "",
+            "richtext": "",
+            "text_align": "align--middle-center",
+            "text_color": "text--white",
+            "link_text": "",
+            "link": "",
+            "button_color": "btn--white",
+            "button_style": "btn"
+          }
+        }
+      },
+      "block_order": [
+        "text_B39agT",
+        "image_zmGA4b"
+      ],
+      "settings": {
+        "height": "use_screen_one_half",
+        "brick_gutter": 0,
+        "borders": false,
+        "bg_color": "#ffffff",
+        "preload_image": false,
+        "width": "wrapper",
+        "padding_top": 36,
+        "padding_bottom": 0
+      }
+    },
+    "section_double_7t4tCX": {
+      "type": "section-double",
+      "blocks": {
+        "image_zP6hYk": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/mane-hair-patches-female-1024x825-1.jpg",
+            "overlay_opacity": 15,
+            "overlay_color": "#000000",
+            "enable_overlay_text": false,
+            "kicker": "",
+            "title": "",
+            "richtext": "",
+            "text_align": "align--middle-center",
+            "text_color": "text--white",
+            "link_text": "",
+            "link": "",
+            "button_color": "btn--white",
+            "button_style": "btn"
+          }
+        },
+        "text_QXUqHk": {
+          "type": "text",
+          "settings": {
+            "kicker": "IS THERE ANYTHING ONE CAN DO TO PROMOTE HAIR GROWTH?",
+            "title": "",
+            "text": "<p>Yes. There are a number of things that can be done to promote a healthier scalp resulting in more hair growth, but this will not stop or reverse hair loss. By looking after your intake of vitamins and minerals and taking care of your scalp one can slow down the balding or thinning process. Protein is necessary for healthy hair growth as keratin which makes up the hair is essentially made up of protein; so diets that avoid protein should not be practiced.</p>",
+            "font_size": 3,
+            "text_columns": 1,
+            "align_text": "text-left",
+            "button_text": "",
+            "button_url": "",
+            "button_color": "btn--white",
+            "button_style": "btn-text-thick-line",
+            "text_color": "text--white",
+            "bg_color": "#2f2f2f"
+          }
+        }
+      },
+      "block_order": [
+        "image_zP6hYk",
+        "text_QXUqHk"
+      ],
+      "settings": {
+        "height": "use_screen_one_half",
+        "brick_gutter": 0,
+        "borders": false,
+        "bg_color": "#ffffff",
+        "preload_image": false,
+        "width": "wrapper",
+        "padding_top": 0,
+        "padding_bottom": 36
+      }
+    },
+    "section_columns_nGefwU": {
+      "type": "section-columns",
+      "blocks": {
+        "text_block_9UTcGH": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/what1.jpg",
+            "shape_class": "",
+            "title": "",
+            "text": "",
+            "button_label": "",
+            "button_link": "",
+            "button_color": "btn--neutral",
+            "button_style": "btn--soft",
+            "enable_video": false,
+            "video_link": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+            "video_button_color": "text--white"
+          }
+        },
+        "text_block_XEJy8q": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/what2.jpg",
+            "shape_class": "",
+            "title": "",
+            "text": "",
+            "button_label": "",
+            "button_link": "",
+            "button_color": "btn--neutral",
+            "button_style": "btn--soft",
+            "enable_video": false,
+            "video_link": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+            "video_button_color": "text--white"
+          }
+        },
+        "text_block_CcyAfq": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/what3.jpg",
+            "shape_class": "",
+            "title": "",
+            "text": "",
+            "button_label": "",
+            "button_link": "",
+            "button_color": "btn--neutral",
+            "button_style": "btn--soft",
+            "enable_video": false,
+            "video_link": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+            "video_button_color": "text--white"
+          }
+        }
+      },
+      "block_order": [
+        "text_block_9UTcGH",
+        "text_block_XEJy8q",
+        "text_block_CcyAfq"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "WHAT CAN I DO?",
+        "bg": "palette--light bg--neutral",
+        "align_text": "text-center",
+        "scale_image": true,
+        "wh_ratio": 1,
+        "grid_large": 3,
+        "grid_medium": 3,
+        "grid_mobile": 1.2,
+        "progress_bar_mobile": false,
+        "width": "wrapper",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "section_faq_NQkXhn": {
+      "type": "section-faq",
+      "blocks": {
+        "text_g6CryM": {
+          "type": "text",
+          "settings": {
+            "title": "SOME SOLUTIONS",
+            "content": "<p>Mane offers aesthetic solutions to hair loss, which instantly boost confidence. With a choice of either the Mane Thickening Hair Spray or Mane Hair Thickening Fibers for thick hair and zero side effects. </p><p>Lifestyle change: Sometimes hair loss can be lifestyle induced, speak to your general practitioner to see if you need to make any changes to boost your hair growth.  </p><p>Hair transplants: This is a costly solution but is of course a major surgery and requires taking drugs post treatment </p>"
+          }
+        },
+        "text_RXmepE": {
+          "type": "text",
+          "settings": {
+            "title": "WHAT CAUSES HAIR LOSS?",
+            "content": "<p>Hair loss occurs when the hair follicles stop reproducing themselves. Hair loss is normally genetically inherited and how it will affect you is often genetically predetermined. The only other causes know are either illness, medication, stress and hormonal changes which by changing either your physiological structure or your health can affect the supply of nutrients to certain parts of your body, including the hair follicles.</p>"
+          }
+        },
+        "text_4U4k9A": {
+          "type": "text",
+          "settings": {
+            "title": "WHY DO WE LOSE OUR HAIR?",
+            "content": "<p>Hair has a lifespan of between 2 to 6 years. When hair eventually falls a new hair starts growing after the rest period of a few months. So it is quite normal for the hair to fall out every day. When this happens it does not mean that the hair lived and died, but rather that the hair fibre has done its programmed function and the root will get rid of it to start a new cycle. Hair loss only becomes a problem when the new hair is not produced at the same rate as the lost hair. Because we have so many hairs on our scalp when this loss process starts we do not realise the effect of it until we start seeing the scalp. Apart from the natural programmed shedding of hair there is also other reasons why hair loss can occur prematurely. One common reason is illness or disease or the treatment to cure these conditions.</p>"
+          }
+        },
+        "text_hFxU8f": {
+          "type": "text",
+          "settings": {
+            "title": "REASONS WHY HAIR LOSS CAN OCCUR",
+            "content": "<p>Genetics: <br/>This is typically the most common cause of hair loss, and usually the hardest to combat. It can strike at any age without warning. </p><p>Age: <br/>The % of both men and women suffering from hair loss rises with age. This is often due to the hormonal changes, particularly the drop in oestrogen for women during the menopause. </p><p>Lifestyle factors:<br/>Smoking, excess alcohol consumption and a lack of essential vitamins and nutrients can also be responsible for hair loss. The body prioritizes delivering nutrients to the hair last as it is not recognized as an essential function, so if you are deprived in any nutritional area this is likely to impact this. </p><p>Illness:<br/>There are some illnesses that can cause permanent hair loss, this family of illness is usually called alopecia. This can occur in patches on the head or can even affect the whole body, causing eyelashes and eyebrows to fall out as well as body hair.  </p><p>The body can also go into shock after a traumatic illness, which is why there were many reports of hair loss following Covid-19. The cycle of the hair is disrupted and partly delayed, causing the hair to shed but not be replaced. However, this is usually temporary and repairs itself in 6-12 weeks. </p><p>Medication:<br/>Cancer treatments can result in hair loss or baldness through the mechanism of the body’s defence system attacking indiscriminately to destroy cancer cells. Radiation therapy in some cases can also result in hair loss. </p><p>Physical damage: <br/>Bleaching and excess heat can damage hair beyond repair. Hair is fragile and a lot of products can disrupt their structural matrix causing them to shed or snap off. </p><p>Tension Alopecia:<br/>is also caused by certain hairstyles. When people wear extensions or weaves, or constantly have their hair in a high ponytail or tight bun – the weight of their hair pulls down on follicles, weakening their anchorage and sometimes causing loss. </p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_g6CryM",
+        "text_RXmepE",
+        "text_4U4k9A",
+        "text_hFxU8f"
+      ],
+      "settings": {
+        "title": "",
+        "title_align": "text-left",
+        "title_size": 4,
+        "heading_size": 5,
+        "text_size": 5,
+        "text_color": "text--neutral",
+        "bg": "palette--light bg--neutral",
+        "width": "wrapper",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "section_collection_JaMYrk": {
+      "type": "section-collection",
+      "disabled": true,
+      "settings": {
+        "title": "Featured Products",
+        "collection": "all-products",
+        "grid": 3,
+        "rows": 1,
+        "grid_mobile": "2",
+        "bg": "palette--light bg--neutral",
+        "show_view_all": false,
+        "width": "wrapper",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "main",
+    "section_hero_thERdy",
+    "section_columns_UP7fRY",
+    "section_double_BEYifW",
+    "section_double_7t4tCX",
+    "section_columns_nGefwU",
+    "section_faq_NQkXhn",
+    "section_collection_JaMYrk"
+  ]
+}

@@ -1,0 +1,393 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "page",
+      "disabled": true,
+      "settings": {
+        "kicker": "",
+        "kicker_size": 3,
+        "show_title": true,
+        "title_size": 8,
+        "show_content": true,
+        "content_size": 5,
+        "align_text": "text-left",
+        "text_color": "text--neutral",
+        "bg": "palette--light bg--neutral",
+        "width": "wrapper",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "section_richtext_wXceTh": {
+      "type": "section-richtext",
+      "blocks": {
+        "kicker_EnRFxA": {
+          "type": "kicker",
+          "settings": {
+            "kicker": "HAIR THICKening fibers",
+            "enable_line": true,
+            "text_size": 4
+          }
+        },
+        "heading_amydy7": {
+          "type": "heading",
+          "settings": {
+            "heading": "STEP-BY-STEP GUIDE",
+            "text_size": 8
+          }
+        },
+        "text_YFVem8": {
+          "type": "text",
+          "settings": {
+            "text": "<h6>HOW TO APPLY MANE HAIR THICKENING FIBERS</h6>",
+            "text_size": 4,
+            "text_columns": 1
+          }
+        },
+        "text_nHKWye": {
+          "type": "text",
+          "settings": {
+            "text": "<p></p><p>With our <strong>Mane Hair Thickening Fibers</strong> the level of coverage is in your own hands – you decide on the amount you wish to use to create your own desired look. The fibers are very light and unlike other products on the market, they will not weigh down your hair. As you become used to using our Mane Hair Thickening Fibers , you will develop your own personalised styling technique – but initially we recommend that for best results you follow our instructions.</p>",
+            "text_size": 4,
+            "text_columns": 1
+          }
+        }
+      },
+      "block_order": [
+        "kicker_EnRFxA",
+        "heading_amydy7",
+        "text_YFVem8",
+        "text_nHKWye"
+      ],
+      "settings": {
+        "align_text": "text-center",
+        "text_color": "text--neutral",
+        "bg": "palette--light bg--neutral",
+        "content_width": 2000,
+        "width": "wrapper",
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
+    "section_columns_nGefwU": {
+      "type": "section-columns",
+      "blocks": {
+        "text_block_9UTcGH": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/what1.jpg",
+            "shape_class": "",
+            "title": "",
+            "text": "",
+            "button_label": "",
+            "button_link": "",
+            "button_color": "btn--neutral",
+            "button_style": "btn--soft",
+            "enable_video": false,
+            "video_link": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+            "video_button_color": "text--white"
+          }
+        },
+        "text_block_XEJy8q": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/what2.jpg",
+            "shape_class": "",
+            "title": "",
+            "text": "",
+            "button_label": "",
+            "button_link": "",
+            "button_color": "btn--neutral",
+            "button_style": "btn--soft",
+            "enable_video": false,
+            "video_link": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+            "video_button_color": "text--white"
+          }
+        },
+        "text_block_CcyAfq": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/what3.jpg",
+            "shape_class": "",
+            "title": "",
+            "text": "",
+            "button_label": "",
+            "button_link": "",
+            "button_color": "btn--neutral",
+            "button_style": "btn--soft",
+            "enable_video": false,
+            "video_link": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+            "video_button_color": "text--white"
+          }
+        }
+      },
+      "block_order": [
+        "text_block_9UTcGH",
+        "text_block_XEJy8q",
+        "text_block_CcyAfq"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "WHAT CAN I DO?",
+        "bg": "palette--light bg--neutral",
+        "align_text": "text-center",
+        "scale_image": true,
+        "wh_ratio": 1,
+        "grid_large": 3,
+        "grid_medium": 3,
+        "grid_mobile": 1.2,
+        "progress_bar_mobile": false,
+        "width": "wrapper",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "section_columns_YaVJH7": {
+      "type": "section-columns",
+      "blocks": {
+        "text_block_EQHaNq": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/Step1.png",
+            "shape_class": "",
+            "title": "Step One",
+            "text": "<p>Wash and condition your hair. Using a conditioner is important to create a suitable surface for the fibers to adhere to.<br/></p><p>Dry and style as normal.</p>",
+            "button_label": "",
+            "button_link": "",
+            "button_color": "btn--neutral",
+            "button_style": "btn--soft",
+            "enable_video": false,
+            "video_link": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+            "video_button_color": "text--white"
+          }
+        },
+        "text_block_MaNiF3": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/Step2.png",
+            "shape_class": "",
+            "title": "Step Two",
+            "text": "<p>Shake the container well. Remove the lid and hold the container approximately 3 cm above the scalp.<br/>Sprinkle the fibers generously over the area to be thickened until the level of coverage is achieved.</p>",
+            "button_label": "",
+            "button_link": "",
+            "button_color": "btn--neutral",
+            "button_style": "btn--soft",
+            "enable_video": false,
+            "video_link": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+            "video_button_color": "text--white"
+          }
+        },
+        "text_block_VUiHzK": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/Step3.png",
+            "shape_class": "",
+            "title": "Step Three",
+            "text": "<p>Pat your hair gently to help the fibers settle. Add more fibers if more coverage is desirable.<br/>If you wish to re-style then use a wide toothed comb or brush so as not to disturb the fibers.</p>",
+            "button_label": "",
+            "button_link": "",
+            "button_color": "btn--neutral",
+            "button_style": "btn--soft",
+            "enable_video": false,
+            "video_link": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+            "video_button_color": "text--white"
+          }
+        },
+        "text_block_q7GEf8": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/Step4.png",
+            "shape_class": "",
+            "title": "Step Four",
+            "text": "<p>When the desired level of coverage is achieved, maintain in place by using Mane Seal and Shine.</p>",
+            "button_label": "",
+            "button_link": "",
+            "button_color": "btn--neutral",
+            "button_style": "btn--soft",
+            "enable_video": false,
+            "video_link": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+            "video_button_color": "text--white"
+          }
+        },
+        "text_block_NmUYBP": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/Step5.png",
+            "shape_class": "",
+            "title": "Step Five",
+            "text": "<p>Spray for a light, natural looking finish. (NB. conventional aerosol sprays will blow the fibers away).</p>",
+            "button_label": "",
+            "button_link": "",
+            "button_color": "btn--neutral",
+            "button_style": "btn--soft",
+            "enable_video": false,
+            "video_link": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+            "video_button_color": "text--white"
+          }
+        }
+      },
+      "block_order": [
+        "text_block_EQHaNq",
+        "text_block_MaNiF3",
+        "text_block_VUiHzK",
+        "text_block_q7GEf8",
+        "text_block_NmUYBP"
+      ],
+      "settings": {
+        "title": "",
+        "bg": "palette--light bg--neutral",
+        "align_text": "text-center",
+        "scale_image": false,
+        "wh_ratio": 1.3,
+        "grid_large": 5,
+        "grid_medium": 3,
+        "grid_mobile": 1.2,
+        "progress_bar_mobile": false,
+        "width": "wrapper",
+        "padding_top": 36,
+        "padding_bottom": 0
+      }
+    },
+    "section_double_fMQKLc": {
+      "type": "section-double",
+      "blocks": {
+        "text_JkgffN": {
+          "type": "text",
+          "settings": {
+            "kicker": "Please Note",
+            "title": "",
+            "text": "<ul><li>Mane Hair Thickening Fibers will perform less effectively on hair that is damp or has not been conditioned.</li><li>For areas at the back of the head either apply the fibers with your head down – or use a hand held mirror to see.</li><li>When applying to the front area of your head, protect your eyes by using your hand as a shield below the hair line.</li><li>Mane Hair Thickening Fibers will remain in place until your next shampoo.</li><li>If any fibers fall onto your clothes during application, simply brush away using a dry cloth or brush.</li><li>Always replace the cap on the container after use and store in a cool, dry place.</li><li>If, in the unlikely event, irritation occurs, then stop using.</li></ul>",
+            "font_size": 5,
+            "text_columns": 1,
+            "align_text": "text-left",
+            "button_text": "",
+            "button_url": "",
+            "button_color": "btn--neutral",
+            "button_style": "btn-text-thick-line",
+            "text_color": "text--white",
+            "bg_color": ""
+          }
+        },
+        "image_yHwVkG": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/mane-steps.png",
+            "overlay_opacity": 15,
+            "overlay_color": "#000000",
+            "enable_overlay_text": false,
+            "kicker": "",
+            "title": "",
+            "richtext": "",
+            "text_align": "align--middle-center",
+            "text_color": "text--white",
+            "link_text": "",
+            "link": "",
+            "button_color": "btn--white",
+            "button_style": "btn"
+          }
+        }
+      },
+      "block_order": [
+        "text_JkgffN",
+        "image_yHwVkG"
+      ],
+      "custom_css": [
+        "li {font-size: 14px;}",
+        ".rte li {margin-bottom: 1em;}"
+      ],
+      "settings": {
+        "height": "use_screen_one_half",
+        "brick_gutter": 0,
+        "borders": false,
+        "bg_color": "#2f2f2f",
+        "preload_image": false,
+        "width": "wrapper",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "section_double_rkbMn9": {
+      "type": "section-double",
+      "blocks": {
+        "image_mFwtnT": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/prodcuts1.png",
+            "overlay_opacity": 0,
+            "overlay_color": "#000",
+            "enable_overlay_text": false,
+            "kicker": "",
+            "title": "",
+            "richtext": "",
+            "text_align": "align--middle-center",
+            "text_color": "text--white",
+            "link_text": "",
+            "link": "",
+            "button_color": "btn--white",
+            "button_style": "btn"
+          }
+        },
+        "text_G8jgWJ": {
+          "type": "text",
+          "settings": {
+            "kicker": "GENERAL TIPS",
+            "title": "",
+            "text": "<p>Always follow the step by step instructions. Mane Hair Thickening Fibers should be sprinkled from a distance of approximately 3 cm (1 inch) from the head to help achieve consistent coverage. Once applied, simply arrange the fibers and style your hair with your fingers or a wide toothed comb and then seal in place with Mane Seal and Shine. Use between shampoos or as often as desired.</p><p>To remove, simply wash your hair with a mild shampoo and warm water. Always condition your hair before applying Mane Hair Thickening Fibers. Our Mane Hair Thickening Shampoo and Mane Hair Thickening Conditioner are specially formulated for thinning or fine hair and designed for use with the Mane Hair Thickening range.</p>",
+            "font_size": 5,
+            "text_columns": 1,
+            "align_text": "text-left",
+            "button_text": "BUY MANE HAIR THICKENING FIBERS",
+            "button_url": "shopify://collections/fibres",
+            "button_color": "btn--neutral",
+            "button_style": "btn btn--long",
+            "text_color": "text--neutral",
+            "bg_color": "#ffffff"
+          }
+        }
+      },
+      "block_order": [
+        "image_mFwtnT",
+        "text_G8jgWJ"
+      ],
+      "custom_css": [
+        "P {font-size: 14px;}",
+        "relative block w-full h-full overflow-hidden aspect-[--wh-ratio] {object-fit: contain;}"
+      ],
+      "settings": {
+        "height": "use_screen_one_half",
+        "brick_gutter": 0,
+        "borders": false,
+        "bg_color": "#ffffff",
+        "preload_image": false,
+        "width": "wrapper",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "main",
+    "section_richtext_wXceTh",
+    "section_columns_nGefwU",
+    "section_columns_YaVJH7",
+    "section_double_fMQKLc",
+    "section_double_rkbMn9"
+  ]
+}

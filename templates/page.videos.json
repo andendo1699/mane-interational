@@ -1,0 +1,265 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "page",
+      "settings": {
+        "kicker": "",
+        "kicker_size": 3,
+        "show_title": false,
+        "title_size": 8,
+        "show_content": true,
+        "content_size": 5,
+        "align_text": "text-left",
+        "text_color": "text--neutral",
+        "bg": "palette--light bg--neutral",
+        "width": "wrapper",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "section_richtext_dY7Lf6": {
+      "type": "section-richtext",
+      "blocks": {
+        "heading_iGMUMg": {
+          "type": "heading",
+          "settings": {
+            "heading": "Product Videos",
+            "text_size": 8
+          }
+        }
+      },
+      "block_order": [
+        "heading_iGMUMg"
+      ],
+      "settings": {
+        "align_text": "text-center",
+        "text_color": "text--neutral",
+        "bg": "palette--light bg--neutral",
+        "content_width": 2000,
+        "width": "wrapper",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "video_sec_b3LB69": {
+      "type": "video-sec",
+      "blocks": {
+        "video_fzYMrQ": {
+          "type": "video",
+          "settings": {
+            "video_code": "<iframe src=\"https://player.vimeo.com/video/919102407?h=9e574c3f41\" width=\"640\" height=\"564\" frameborder=\"0\" allow=\"autoplay; fullscreen\" allowfullscreen></iframe>",
+            "customer_name": "Mane",
+            "customer_title": "Hair Thickener Product Application"
+          }
+        },
+        "video_6Nkbpw": {
+          "type": "video",
+          "settings": {
+            "video_code": "<iframe src=\"https://player.vimeo.com/video/919102474?h=74d36925b3\" width=\"640\" height=\"564\" frameborder=\"0\" allow=\"autoplay; fullscreen\" allowfullscreen></iframe>",
+            "customer_name": "Mane",
+            "customer_title": "Hair Application"
+          }
+        },
+        "video_4UFHY4": {
+          "type": "video",
+          "settings": {
+            "video_code": "<iframe src=\"https://player.vimeo.com/video/919102535?h=50ca2c8a87\" width=\"640\" height=\"564\" frameborder=\"0\" allow=\"autoplay; fullscreen\" allowfullscreen></iframe>",
+            "customer_name": "This Morning Show",
+            "customer_title": "Discussing the Quality of Mane Products"
+          }
+        }
+      },
+      "block_order": [
+        "video_fzYMrQ",
+        "video_6Nkbpw",
+        "video_4UFHY4"
+      ],
+      "custom_css": [],
+      "settings": {
+        "enable_video_sec": true,
+        "title": ""
+      }
+    },
+    "video_sec_HEUjGB": {
+      "type": "video-sec",
+      "blocks": {
+        "video_X8Ug6d": {
+          "type": "video",
+          "settings": {
+            "video_code": "<iframe src=\"https://player.vimeo.com/video/919102569?h=ba74a10344\" width=\"640\" height=\"564\" frameborder=\"0\" allow=\"autoplay; fullscreen\" allowfullscreen></iframe>",
+            "customer_name": "Jonah Adefay",
+            "customer_title": "ROCOCO Barber service using Mane Products"
+          }
+        },
+        "video_7aG6xj": {
+          "type": "video",
+          "settings": {
+            "video_code": "<iframe src=\"https://player.vimeo.com/video/919102008?h=81604750c7\" width=\"640\" height=\"564\" frameborder=\"0\" allow=\"autoplay; fullscreen\" allowfullscreen></iframe>",
+            "customer_name": "Mane",
+            "customer_title": "Product demonstration"
+          }
+        },
+        "video_dWERBQ": {
+          "type": "video",
+          "settings": {
+            "video_code": "<iframe src=\"https://player.vimeo.com/video/919102393?h=a397ee861f\" width=\"640\" height=\"564\" frameborder=\"0\" allow=\"autoplay; fullscreen\" allowfullscreen></iframe>",
+            "customer_name": "Alan Carr – Chatty Man",
+            "customer_title": "Exhibiting & Using Mane UK Products"
+          }
+        }
+      },
+      "block_order": [
+        "video_X8Ug6d",
+        "video_7aG6xj",
+        "video_dWERBQ"
+      ],
+      "settings": {
+        "enable_video_sec": true,
+        "title": ""
+      }
+    },
+    "video_sec_NXewaL": {
+      "type": "video-sec",
+      "blocks": {
+        "video_zp6k6L": {
+          "type": "video",
+          "settings": {
+            "video_code": "<iframe src=\"https://player.vimeo.com/video/919102360?h=aa5fb5baec\" width=\"640\" height=\"564\" frameborder=\"0\" allow=\"autoplay; fullscreen\" allowfullscreen></iframe>",
+            "customer_name": "",
+            "customer_title": ""
+          }
+        },
+        "video_PyEhJ7": {
+          "type": "video",
+          "settings": {
+            "video_code": "<iframe src=\"https://player.vimeo.com/video/919101969?h=7d71fab75e\" width=\"640\" height=\"564\" frameborder=\"0\" allow=\"autoplay; fullscreen\" allowfullscreen></iframe>",
+            "customer_name": "",
+            "customer_title": ""
+          }
+        },
+        "video_YpJpHb": {
+          "type": "video",
+          "settings": {
+            "video_code": "<iframe src=\"https://player.vimeo.com/video/919102317?h=262ad1789a\" width=\"640\" height=\"564\" frameborder=\"0\" allow=\"autoplay; fullscreen\" allowfullscreen></iframe>",
+            "customer_name": "",
+            "customer_title": ""
+          }
+        }
+      },
+      "block_order": [
+        "video_zp6k6L",
+        "video_PyEhJ7",
+        "video_YpJpHb"
+      ],
+      "settings": {
+        "enable_video_sec": true,
+        "title": ""
+      }
+    },
+    "video_sec_4zwRhR": {
+      "type": "video-sec",
+      "blocks": {
+        "video_xTLfTq": {
+          "type": "video",
+          "settings": {
+            "video_code": "<iframe src=\"https://player.vimeo.com/video/919102291?h=5cdcbf36e9\" width=\"640\" height=\"564\" frameborder=\"0\" allow=\"autoplay; fullscreen\" allowfullscreen></iframe>",
+            "customer_name": "",
+            "customer_title": ""
+          }
+        },
+        "video_aXEgaY": {
+          "type": "video",
+          "settings": {
+            "video_code": "<iframe src=\"https://player.vimeo.com/video/919102251?h=36004a5961\" width=\"640\" height=\"564\" frameborder=\"0\" allow=\"autoplay; fullscreen\" allowfullscreen></iframe>",
+            "customer_name": "",
+            "customer_title": ""
+          }
+        },
+        "video_NhB3dz": {
+          "type": "video",
+          "settings": {
+            "video_code": "<iframe src=\"https://player.vimeo.com/video/919102147?h=2bc2b96bca\" width=\"640\" height=\"564\" frameborder=\"0\" allow=\"autoplay; fullscreen\" allowfullscreen></iframe>",
+            "customer_name": "",
+            "customer_title": ""
+          }
+        }
+      },
+      "block_order": [
+        "video_xTLfTq",
+        "video_aXEgaY",
+        "video_NhB3dz"
+      ],
+      "settings": {
+        "enable_video_sec": true,
+        "title": ""
+      }
+    },
+    "video_sec_47BB7L": {
+      "type": "video-sec",
+      "blocks": {
+        "video_VmwEKB": {
+          "type": "video",
+          "settings": {
+            "video_code": "<iframe src=\"https://player.vimeo.com/video/919102111?h=153e3fe657\" width=\"640\" height=\"564\" frameborder=\"0\" allow=\"autoplay; fullscreen\" allowfullscreen></iframe>",
+            "customer_name": "",
+            "customer_title": ""
+          }
+        },
+        "video_3KfrBB": {
+          "type": "video",
+          "settings": {
+            "video_code": "<iframe src=\"https://player.vimeo.com/video/919102077?h=d7fc44ac12\" width=\"640\" height=\"564\" frameborder=\"0\" allow=\"autoplay; fullscreen\" allowfullscreen></iframe>",
+            "customer_name": "",
+            "customer_title": ""
+          }
+        },
+        "video_h7JNnb": {
+          "type": "video",
+          "settings": {
+            "video_code": "<iframe src=\"https://player.vimeo.com/video/919102032?h=4b6c7d7146\" width=\"640\" height=\"564\" frameborder=\"0\" allow=\"autoplay; fullscreen\" allowfullscreen></iframe>",
+            "customer_name": "",
+            "customer_title": ""
+          }
+        }
+      },
+      "block_order": [
+        "video_VmwEKB",
+        "video_3KfrBB",
+        "video_h7JNnb"
+      ],
+      "settings": {
+        "enable_video_sec": true,
+        "title": ""
+      }
+    },
+    "section_html_bczWA6": {
+      "type": "section-html",
+      "custom_css": [],
+      "settings": {
+        "html": "<div class=\"elfsight-sapp-e68964af-8646-4b05-8277-4398ccfd0390\"></div>",
+        "width": "wrapper",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    }
+  },
+  "order": [
+    "main",
+    "section_richtext_dY7Lf6",
+    "video_sec_b3LB69",
+    "video_sec_HEUjGB",
+    "video_sec_NXewaL",
+    "video_sec_4zwRhR",
+    "video_sec_47BB7L",
+    "section_html_bczWA6"
+  ]
+}

@@ -1,0 +1,49 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "section_richtext_NHXJfR": {
+      "type": "section-richtext",
+      "blocks": {
+        "heading_qdTnYT": {
+          "type": "heading",
+          "settings": {
+            "heading": "Terms & Conditons",
+            "text_size": 8
+          }
+        },
+        "text_EnLeWU": {
+          "type": "text",
+          "settings": {
+            "text": "<h3>Deliveries</h3><p></p><p>Postage and packaging is INCLUDED for US Mainland addresses. Normal delivery is by the USPS and by road, which takes approximately 5-7 working days depending on your location; so please allow time for your your order to arrive. Orders placed before 12 noon are processed the same day (except at weekends or on Public Holidays).<strong> Orders placed after 12 noon will be dispatched the next working day</strong>. Orders received after 12 noon on Friday will not be dispatched until the following Monday – provided it’s a working day. We endeavour to deliver your orders on time, but circumstances beyond our control (strikes, bad weather etc) may occur and in these instances we are not able to guarantee our delivery service.</p><p></p><h3>Cancellations / Changes to Orders</h3><p></p><h4>1. Rights to cancel and exchanges</h4><p></p><p>If you are unhappy with the product you have ordered, you have the right to cancel  up to 7 days after delivery. If you wish to cancel an order you must let us know in writing – whether by emailor letter. The cost of returningany goods due to cancellation is at the cost of the consumer. The returned goods must be unused and fit for resale. Once the goods have been inspected a full product refund excluding any original postal costs will be made within 28 days assuming that the goods are not damaged or used in any way. If you wish to exchange your product/s then you must advise us within 7 days of receipt of the goods in writing (email or letter ). The cost of returning the goods to be exchanged is at the cost of the consumer. The cost of shipping out the new exchanged goods will be at the cost of the consumer. Any goods returned for exchange must be fit for resale.</p><p></p><h4>2. Refunds</h4><p></p><p>If you are unhappy with the product you have ordered and wish for a refund, you must let us know in writing within 7 days of delivery – whether by email or letter. The cost of returning goods due to a refund is at the cost of the consumer. The returned goods must be unused and fit for resale. Once goods have been inspected a full product refund excluding any original postal costs will be made within 28 days assuming that the goods are not damaged or used in any way.</p><p></p><h4>3. Faulty goods</h4><p></p><p>If the goods you have received are faulty, you must let us know in writing within 7 days of delivery of the goods – whether by email or letter. The cost of returning goods due to a product fault is at the cost of Mane. The returned goods must be unused. Once goods have been inspected a full refund including any original postal costs will be made within 28 days.</p><p><strong>4. Website terms and conditions of use</strong></p><p>Please read these terms of use carefully before using Manehairthickener.com. Your access and use of the Manehairthickener.com website will mean that you agree to be bound by the following terms and conditions. Mane may change these terms and conditions of use at any time.</p><p></p><h3>Our Products</h3><p></p><p>Our Products are used for thinning hair and not a cure for hair loss.</p><p></p><h3>Copyright</h3><p></p><p>The contents of this website, such as text, graphics, images and other material are protected by copyright, trademarks, and other proprietary (including intellectual property) rights. Unauthorised use of the material may violate copyright, trademark, and other laws. All rights are reserved.</p><p></p><h3>Disclaimer</h3><p></p><p>The material may contain inaccuracies or typographical errors. Mane makes no representations about the accuracy, reliability, completeness, or timeliness of the material or about the results to be obtained from using the website and the material. Changes are periodically made to the website and may be made at any time. Mane does not warrant that the website will operate error-free or uninterrupted. The website and material are provided on an “as is” basis without any warranties of any kind. Mane accepts no liability whatsoever for any damage or loss resulting from the use of our website, however incurred. The use of the website is at your own risk.<br/>Mane reserves the right not to process an order, in which case a full refund of any payment will be made.</p><p></p><h3>Privacy</h3><p></p><p>Mane is committed to protecting your privacy (see our security and privacy statement). Your details are confidential and will be stored securely, and will not be sold to other organisations. Manehairthickener.com is part of Mane International LLC, which is a registered user under the Data Protection Act 1998.</p><p></p><p>These terms and conditions do not affect your statutory rights.</p><p></p><p>Mane International LLC is a private company incorporated under the laws of Florida under company number 700359682657, and any contract between us will be governed exclusively by the laws of the United States of America and the State of Florida without regard to its conflicts of laws principles. Any legal action or proceeding related to this Site shall be brought exclusively in a federal or state court of competent jurisdiction sitting in Florida.</p>",
+            "text_size": 4,
+            "text_columns": 1
+          }
+        }
+      },
+      "block_order": [
+        "heading_qdTnYT",
+        "text_EnLeWU"
+      ],
+      "settings": {
+        "align_text": "text-left",
+        "text_color": "text--neutral",
+        "bg": "palette--light bg--neutral",
+        "content_width": 2000,
+        "width": "wrapper",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "section_richtext_NHXJfR"
+  ]
+}

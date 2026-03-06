@@ -1,0 +1,125 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "type": "header",
+  "name": "Header",
+  "sections": {
+    "announcement": {
+      "type": "announcement",
+      "blocks": {
+        "announce_text": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "<p>Free U.S Shipping On All Orders</p>",
+            "target_url_enabled": false,
+            "target_url": "",
+            "target_referrer_enabled": false,
+            "target_referrer": "",
+            "target_device_enabled": false,
+            "target_device": "mobile"
+          }
+        }
+      },
+      "block_order": [
+        "announce_text"
+      ],
+      "settings": {
+        "text_size": 4,
+        "layout": "marquee",
+        "speed": 5,
+        "padding_top": 10,
+        "padding_bottom": 10
+      }
+    },
+    "header": {
+      "type": "header",
+      "blocks": {
+        "57f46356-b5dc-4765-9af1-52500228bf1e": {
+          "type": "collection",
+          "settings": {
+            "show_left_content": true,
+            "show_reviews_star": true,
+            "left_title": "The easy solution for <br>instantly thicker, <br>fuller hair.",
+            "left_button_text": "SHOP ALL PRODUCTS",
+            "left_button_link": "shopify://collections/all-products-1",
+            "position": "1",
+            "collection": "all-products-1",
+            "limit": 10,
+            "wide_element": false,
+            "display": "all"
+          }
+        },
+        "348531e9-3b11-4ce3-92c3-5752ef865aef": {
+          "type": "collection",
+          "settings": {
+            "show_left_content": true,
+            "show_reviews_star": true,
+            "left_title": "THE EASY SOLUTION FOR\nINSTANTLY THICKER,\nFULLER HAIR.",
+            "left_button_text": "SHOP ALL KITS",
+            "left_button_link": "shopify://collections/kits",
+            "position": "2",
+            "collection": "kits",
+            "limit": 10,
+            "wide_element": false,
+            "display": "all"
+          }
+        },
+        "77284c19-5284-4ac1-9200-6f0cf3e58c9c": {
+          "type": "toolbar",
+          "settings": {
+            "announcement_text": "<p><strong>FREE SHIPPING ON ALL USA ORDERS</strong></p>",
+            "secondary_linklist": "secondary-menu",
+            "show_menu_desktop": true,
+            "show_menu_mobile": true,
+            "show_locale_desktop": true,
+            "show_locale_mobile": true,
+            "show_currency_desktop": true,
+            "show_currency_mobile": true
+          }
+        }
+      },
+      "block_order": [
+        "57f46356-b5dc-4765-9af1-52500228bf1e",
+        "348531e9-3b11-4ce3-92c3-5752ef865aef",
+        "77284c19-5284-4ac1-9200-6f0cf3e58c9c"
+      ],
+      "settings": {
+        "header_style": "menu_center",
+        "logo": "{{ shop.brand.logo }}",
+        "logo_max_limit": 125,
+        "logo_padding": 15,
+        "logo_text_size": 3,
+        "main_menu_linklist": "main-menu",
+        "mobile_menu_linklist": "",
+        "full_width": true,
+        "underline_current": true,
+        "enable_search": true,
+        "enable_account": true,
+        "use_icons": true,
+        "icons_type": "classic",
+        "cart_icon": "bag",
+        "header_sticky": "sticky",
+        "transparent_home": false,
+        "transparent_collection": false,
+        "transparent_blog": false,
+        "transparent_article": false,
+        "transparent_page": false,
+        "transparent_text_color": "#fcbcbc",
+        "show_collection_images": true,
+        "collection_wh_ratio": 1
+      }
+    }
+  },
+  "order": [
+    "announcement",
+    "header"
+  ]
+}

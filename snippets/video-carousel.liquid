@@ -1,0 +1,338 @@
+{%- assign has_videos = false -%}
+{%- for i in (1..8) -%}
+  {%- assign video_url_key = 'video_url_' | append: i -%}
+  {%- assign image_key = 'image_' | append: i -%}
+  {%- assign video = block.settings[video_url_key] -%}
+  {%- assign image = block.settings[image_key] -%}
+  {%- if video != blank or image != blank -%}
+    {%- assign has_videos = true -%}
+    {%- break -%}
+  {%- endif -%}
+{%- endfor -%}
+
+{% if has_videos %}
+<style>
+  .video-carousel-section {
+    padding-top: calc(var(--PT) * 1);
+    padding-bottom: calc(var(--PB) * 1);
+  }
+
+  .video-carousel {
+    height: 230px;
+  }
+  .swiper {
+    width: 100%;
+    height: 100%;
+  }
+
+  .swiper-slide {
+      text-align: center;
+      font-size: 18px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .swiper-slide img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .video-card {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      border-radius: 12px;
+      overflow: hidden;
+      cursor: pointer;
+    }
+
+    .video-card video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 12px;
+    }
+
+    .video-card video::-webkit-media-controls {
+      display: none !important;
+    }
+
+    .video-card video::-webkit-media-controls-enclosure {
+      display: none !important;
+    }
+
+    .video-card video::-webkit-media-controls-panel {
+      display: none !important;
+    }
+
+    .video-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 12px;
+    }
+
+    .video-card-overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: linear-gradient(to bottom, rgba(0,0,0,0.3) 0%, rgba(0,0,0,0.1) 50%, rgba(0,0,0,0.4) 100%);
+      z-index: 1;
+      pointer-events: none;
+    }
+
+    .video-card-content {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      z-index: 2;
+      padding: 12px;
+    }
+
+    .video-play-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .video-play-btn svg {
+      filter: drop-shadow(0 2px 8px rgba(0,0,0,0.3));
+    }
+
+    .swiper-button-prev,
+    .swiper-button-next {
+      color: #000;
+      background: white;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+      transition: box-shadow 0.3s ease;
+    }
+
+    .swiper-button-prev:hover,
+    .swiper-button-next:hover {
+      box-shadow: 0 4px 16px rgba(0,0,0,0.3);
+    }
+
+    .swiper-button-prev:after,
+    .swiper-button-next:after {
+      font-size: 14px;
+      font-weight: bold;
+    }
+
+    /* Video Modal */
+    .video-modal {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 10000;
+    }
+
+    .video-modal.active {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .video-modal-overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(0, 0, 0, 0.9);
+      cursor: pointer;
+    }
+
+    .video-modal-content {
+      position: relative;
+      z-index: 10002;
+      max-width: 90vw;
+      max-height: 600px;
+    }
+
+    .video-modal-close {
+      position: fixed;
+      top: 20px;
+      right: 20px;
+      background: rgba(255, 255, 255, 0.2);
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      padding: 0;
+      width: 44px;
+      height: 44px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 10003;
+      transition: background 0.2s ease;
+    }
+
+    .video-modal-close svg {
+      display: block;
+    }
+
+    .video-modal-close:hover {
+      background: rgba(255, 255, 255, 0.3);
+    }
+
+    .video-modal video {
+      display: block;
+      max-width: 90vw;
+      max-height: 600px;
+      width: auto;
+      height: auto;
+      border-radius: 12px;
+    }
+</style>
+<div class="video-carousel-section" style="--PT: {{ block.settings.padding_top }}px; --PB: {{ block.settings.padding_bottom }}px;" {{ block.shopify_attributes }}>
+<div class="video-carousel">
+  <div class="swiper mySwiper">
+    <div class="swiper-wrapper">
+      {% for i in (1..8) %}
+        {% assign video_url_key = 'video_url_' | append: i %}
+        {% assign image_key = 'image_' | append: i %}
+        {% assign video = block.settings[video_url_key] %}
+        {% assign image = block.settings[image_key] %}
+
+        {% if video != blank or image != blank %}
+          <div class="swiper-slide">
+            {% if video != blank %}
+              {% assign video_url = video.sources[1].url %}
+              <div class="video-card" data-video-url="{{ video_url }}">
+                <video src="{{ video_url }}" muted autoplay loop playsinline></video>
+                <div class="video-card-overlay"></div>
+                <div class="video-card-content">
+                  <div class="video-play-btn">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="white" stroke="white" stroke-width="0">
+                      <circle cx="12" cy="12" r="10" fill="white" opacity="0.9"></circle>
+                      <polygon points="10,8 16,12 10,16" fill="black"></polygon>
+                    </svg>
+                  </div>
+                </div>
+              </div>
+            {% elsif image != blank %}
+              <div class="video-card image-card" data-image-url="{{ image | image_url: width: 1200 }}">
+                <img src="{{ image | image_url: width: 400 }}" alt="{{ image.alt | escape }}" loading="lazy">
+                <div class="video-card-overlay"></div>
+              </div>
+            {% endif %}
+          </div>
+        {% endif %}
+      {% endfor %}
+    </div>
+    <div class="swiper-button-prev"></div>
+    <div class="swiper-button-next"></div>
+  </div>
+</div>
+</div>
+
+<!-- Video/Image Modal -->
+<div class="video-modal" id="videoModal">
+  <div class="video-modal-overlay"></div>
+  <div class="video-modal-content">
+    <button class="video-modal-close">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="18" y1="6" x2="6" y2="18"></line>
+        <line x1="6" y1="6" x2="18" y2="18"></line>
+      </svg>
+    </button>
+    <video id="modalVideo" controls playsinline style="display: none;">
+      <source src="" type="video/mp4">
+    </video>
+    <img id="modalImage" src="" alt="" style="display: none; max-width: 90vw; max-height: 600px; width: auto; height: auto; border-radius: 12px;">
+  </div>
+</div>
+
+<!-- Swiper JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<script>
+    var swiper = new Swiper(".mySwiper", {
+      slidesPerView: 2.2,
+      spaceBetween: 18,
+      navigation: {
+        nextEl: '.swiper-button-next',
+        prevEl: '.swiper-button-prev',
+      },
+      pagination: {
+        el: ".swiper-pagination",
+        clickable: true,
+      },
+    });
+
+    // Video/Image modal functionality
+    const videoCards = document.querySelectorAll('.video-card');
+    const modal = document.getElementById('videoModal');
+    const modalVideo = document.getElementById('modalVideo');
+    const modalImage = document.getElementById('modalImage');
+    const closeBtn = document.querySelector('.video-modal-close');
+    const overlay = document.querySelector('.video-modal-overlay');
+
+    videoCards.forEach(card => {
+      card.addEventListener('click', function() {
+        const videoUrl = this.getAttribute('data-video-url');
+        const imageUrl = this.getAttribute('data-image-url');
+
+        if (videoUrl) {
+          // Show video
+          modalVideo.querySelector('source').src = videoUrl;
+          modalVideo.load();
+          modalVideo.style.display = 'block';
+          modalImage.style.display = 'none';
+          modal.classList.add('active');
+          modalVideo.play();
+        } else if (imageUrl) {
+          // Show image
+          modalImage.src = imageUrl;
+          modalImage.style.display = 'block';
+          modalVideo.style.display = 'none';
+          modal.classList.add('active');
+        }
+
+        // Lower header z-index and disable body scroll
+        const header = document.querySelector('.js__header__stuck');
+        if (header) {
+          header.style.zIndex = '2';
+        }
+        document.body.style.overflow = 'hidden';
+      });
+    });
+
+    function closeModal() {
+      modal.classList.remove('active');
+      modalVideo.pause();
+      modalVideo.currentTime = 0;
+      modalVideo.style.display = 'none';
+      modalImage.style.display = 'none';
+      modalImage.src = '';
+
+      // Restore header z-index and enable body scroll
+      const header = document.querySelector('.js__header__stuck');
+      if (header) {
+        header.style.zIndex = '';
+      }
+      document.body.style.overflow = '';
+    }
+
+    closeBtn.addEventListener('click', closeModal);
+    overlay.addEventListener('click', closeModal);
+
+    // Close modal on ESC key
+    document.addEventListener('keydown', function(e) {
+      if (e.key === 'Escape' && modal.classList.contains('active')) {
+        closeModal();
+      }
+    });
+  </script>
+{% endif %}

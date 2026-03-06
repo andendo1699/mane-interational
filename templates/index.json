@@ -1,0 +1,715 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "hero": {
+      "type": "section-hero",
+      "blocks": {
+        "banner-kicker": {
+          "type": "kicker",
+          "settings": {
+            "kicker": "SCIENTIFICALLY DEVELOPED",
+            "enable_line": false,
+            "text_size": 3
+          }
+        },
+        "banner-heading": {
+          "type": "heading",
+          "settings": {
+            "title": "Maintain Your Fine or Thinning Hair",
+            "text_size": 9
+          }
+        },
+        "banner-text": {
+          "type": "text",
+          "settings": {
+            "richtext": "<ul><li>Instantly thicker looking hair</li><li>Quick, easy, effective and used by celebrities</li><li>Suitable for all ages and genders</li></ul>",
+            "text_size": 5
+          }
+        },
+        "banner-button": {
+          "type": "button",
+          "settings": {
+            "link_text_1": "Shop Hair Thickening Spray",
+            "link_1": "shopify://products/mane-hair-thickening-spray",
+            "button_size_1": "btn--long",
+            "button_style_1": "btn",
+            "button_color_1": "btn--white",
+            "link_text_2": "SHOP ALL PRODUCTS",
+            "link_2": "shopify://collections/all",
+            "button_size_2": "btn--long",
+            "button_style_2": "btn--soft",
+            "button_color_2": "btn--white",
+            "link_text_3": "",
+            "link_3": "",
+            "button_size_3": "btn--long",
+            "button_style_3": "btn-text-thick-line",
+            "button_color_3": "btn--white"
+          }
+        }
+      },
+      "block_order": [
+        "banner-kicker",
+        "banner-heading",
+        "banner-text",
+        "banner-button"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/Hero_Image.webp",
+        "mobile_image": "shopify://shop_images/Hero_Image_mob.webp",
+        "height": "use_screen_three_quarters",
+        "overlay_opacity": 30,
+        "overlay_color": "#000000",
+        "enable_overlay_text": false,
+        "preload_image": true,
+        "content_width": 2000,
+        "text_align": "align--top-left",
+        "text_color": "text--white",
+        "color_bg": "hero__content--transparent",
+        "width": "wrapper--none",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "1855d20b-3a5b-483e-95e0-c7b0873ad313": {
+      "type": "section-logos",
+      "blocks": {
+        "template--20327170146646__1855d20b-3a5b-483e-95e0-c7b0873ad313-logo_image-2": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/logo_BBC.png",
+            "link": "https://www.youtube.com/embed/pyJM3PPuebw?_ga=2.27605627.613741931.1708970122-2066055701.1700306488",
+            "new_tab": true,
+            "width": 100,
+            "spacing": 50
+          }
+        },
+        "template--20327170146646__1855d20b-3a5b-483e-95e0-c7b0873ad313-logo_image-3": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/logo_Mail_Onlne.png",
+            "link": "https://www.dailymail.co.uk/femail/article-2694920/Spray-beautiful-Full-face-make-grey-hair-cover-fake-tights-squirt-can.html?_ga=2.27605627.613741931.1708970122-2066055701.1700306488",
+            "new_tab": true,
+            "width": 100,
+            "spacing": 50
+          }
+        },
+        "template--20327170146646__1855d20b-3a5b-483e-95e0-c7b0873ad313-logo_image-4": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/logo_itv.png",
+            "link": "https://www.itv.com/thismorning/articles/hair-loss-wigs-leo-bancroft?_ga=2.27605627.613741931.1708970122-2066055701.1700306488",
+            "new_tab": true,
+            "width": 100,
+            "spacing": 50
+          }
+        },
+        "5dc9bec6-df28-4809-af06-3b5b36be6e09": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/mane_company_logos_Esquire.png",
+            "link": "",
+            "new_tab": true,
+            "width": 140,
+            "spacing": 50
+          }
+        },
+        "a8155157-b569-4604-a399-6631729a71ef": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/mane_company_logos_Good_Morning_Britain.png",
+            "link": "",
+            "new_tab": true,
+            "width": 140,
+            "spacing": 50
+          }
+        }
+      },
+      "block_order": [
+        "template--20327170146646__1855d20b-3a5b-483e-95e0-c7b0873ad313-logo_image-2",
+        "template--20327170146646__1855d20b-3a5b-483e-95e0-c7b0873ad313-logo_image-3",
+        "template--20327170146646__1855d20b-3a5b-483e-95e0-c7b0873ad313-logo_image-4",
+        "5dc9bec6-df28-4809-af06-3b5b36be6e09",
+        "a8155157-b569-4604-a399-6631729a71ef"
+      ],
+      "custom_css": [
+        ".mb-7 {margin-bottom: 0px !important;}"
+      ],
+      "settings": {
+        "title": "FEATURED IN",
+        "bg": "palette--light bg--accent",
+        "enable_marquee": true,
+        "marquee_speed": 14,
+        "width": "wrapper--none",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "tabs": {
+      "type": "section-collection-tabs",
+      "blocks": {
+        "tab-0": {
+          "type": "collection",
+          "settings": {
+            "collection": "hair-thickening-spray",
+            "title": "Hair Thickening Spray"
+          }
+        },
+        "tab-1": {
+          "type": "collection",
+          "settings": {
+            "collection": "shampoo-conditioner",
+            "title": "SHAMPOO & CONDITIONER"
+          }
+        }
+      },
+      "block_order": [
+        "tab-0",
+        "tab-1"
+      ],
+      "settings": {
+        "title": "",
+        "progress_bar": "mobile",
+        "grid_large": 4,
+        "grid_medium": 3,
+        "grid_mobile": 1.2,
+        "limit": 6,
+        "bg": "palette--light bg--neutral",
+        "width": "wrapper",
+        "padding_top": 64,
+        "padding_bottom": 36
+      }
+    },
+    "section_gallery_text_ETTtCm": {
+      "type": "section-gallery-text",
+      "blocks": {
+        "text_XtXiUR": {
+          "type": "text",
+          "settings": {
+            "title": "why choose mane?",
+            "title_size": 6,
+            "text": "",
+            "body_size": 1,
+            "text_align": "text-center"
+          }
+        }
+      },
+      "block_order": [
+        "text_XtXiUR"
+      ],
+      "custom_css": [
+        ".gallery__text {padding-bottom: 0px !important;}"
+      ],
+      "settings": {
+        "bg": "palette--light bg--accent",
+        "grid_large": 1,
+        "grid_medium": 1,
+        "grid_mobile": 1,
+        "width": "wrapper",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "icons": {
+      "type": "section-icons",
+      "blocks": {
+        "icons-0": {
+          "type": "icon_block",
+          "settings": {
+            "icon_name": "icon-award",
+            "icon_alt": "shopify://shop_images/Expertise.svg",
+            "icon_color": "#ff763d",
+            "title": "40 years of expertise",
+            "text": "<p>We’ve been trusted in hair thickening since 1983</p>",
+            "link_text": "",
+            "link_url": ""
+          }
+        },
+        "icons-1": {
+          "type": "icon_block",
+          "settings": {
+            "icon_name": "icon-shipment-world",
+            "icon_alt": "shopify://shop_images/All_Inclusive.svg",
+            "icon_color": "#ff763d",
+            "title": "ALL INCLUSIVE FORMULA",
+            "text": "<p>Our products are suitable for any gender and every hair type</p>",
+            "link_text": "",
+            "link_url": ""
+          }
+        },
+        "1510e283-65f7-4145-a441-154a87de911c": {
+          "type": "icon_block",
+          "settings": {
+            "icon_name": "icon-leaf",
+            "icon_alt": "shopify://shop_images/Asset_9.svg",
+            "icon_color": "#ff763d",
+            "title": "Complete range",
+            "text": "<p>Experience thicker, fuller hair in mere seconds with our products</p>",
+            "link_text": "",
+            "link_url": ""
+          }
+        },
+        "icons-2": {
+          "type": "icon_block",
+          "settings": {
+            "icon_name": "icon-phone",
+            "icon_alt": "shopify://shop_images/Hair_Tranformation.svg",
+            "icon_color": "#ff763d",
+            "title": "Instant Hair Transformation",
+            "text": "<p>Experience thicker, fuller hair in mere seconds with our products</p>",
+            "link_text": "",
+            "link_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "icons-0",
+        "icons-1",
+        "1510e283-65f7-4145-a441-154a87de911c",
+        "icons-2"
+      ],
+      "settings": {
+        "title": "",
+        "bg": "palette--light bg--accent",
+        "icons_size": 30,
+        "icon_alignment": "icon--top",
+        "layout": "grid--stacked",
+        "align_text": "text-center",
+        "width": "wrapper",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "e31b6913-e888-43ca-8406-2678bdbbc7fa": {
+      "type": "section-product",
+      "blocks": {
+        "template--20327170146646__e31b6913-e888-43ca-8406-2678bdbbc7fa-title-1": {
+          "type": "title",
+          "settings": {
+            "text_size": 8,
+            "product_show_cutline": true,
+            "show_rating": false,
+            "show_rating_count": false,
+            "padding_bottom": 20
+          }
+        },
+        "template--20327170146646__e31b6913-e888-43ca-8406-2678bdbbc7fa-price-1": {
+          "type": "price",
+          "settings": {
+            "price_size": 6,
+            "padding_bottom": 40
+          }
+        },
+        "template--20327170146646__e31b6913-e888-43ca-8406-2678bdbbc7fa-variant-selectors-1": {
+          "type": "variant-selectors",
+          "settings": {
+            "option_size_swatch": 44,
+            "option_size_radio": 50,
+            "padding_bottom": 20
+          }
+        },
+        "template--20327170146646__e31b6913-e888-43ca-8406-2678bdbbc7fa-subscription-1": {
+          "type": "subscription",
+          "settings": {
+            "subscriptions_enable_selectors": true,
+            "padding_bottom": 20
+          }
+        },
+        "template--20327170146646__e31b6913-e888-43ca-8406-2678bdbbc7fa-quantity-1": {
+          "type": "quantity",
+          "settings": {
+            "show_quantity": true,
+            "padding_bottom": 20
+          }
+        },
+        "template--20327170146646__e31b6913-e888-43ca-8406-2678bdbbc7fa-add-buttons-1": {
+          "type": "add-buttons",
+          "settings": {
+            "enable_payment_button": false,
+            "enable_gift_card_recipient": false,
+            "padding_bottom": 0
+          }
+        }
+      },
+      "block_order": [
+        "template--20327170146646__e31b6913-e888-43ca-8406-2678bdbbc7fa-title-1",
+        "template--20327170146646__e31b6913-e888-43ca-8406-2678bdbbc7fa-price-1",
+        "template--20327170146646__e31b6913-e888-43ca-8406-2678bdbbc7fa-variant-selectors-1",
+        "template--20327170146646__e31b6913-e888-43ca-8406-2678bdbbc7fa-subscription-1",
+        "template--20327170146646__e31b6913-e888-43ca-8406-2678bdbbc7fa-quantity-1",
+        "template--20327170146646__e31b6913-e888-43ca-8406-2678bdbbc7fa-add-buttons-1"
+      ],
+      "settings": {
+        "title": "",
+        "home_product": "mane-hair-thickening-spray",
+        "layout": "thumbnails-left@slides",
+        "image_width": "half",
+        "image_spacing": 1,
+        "align": "left",
+        "bg": "palette--dark bg--invert--accent",
+        "mobile_layout": "thumbs",
+        "enable_video_looping": true,
+        "zoom_enable": true,
+        "alt_text_enable": true,
+        "alt_text_icon": "icon-ruler",
+        "product_breadcrumbs_enable": false,
+        "product_breadcrumbs_list": [],
+        "width": "wrapper",
+        "padding_top": 24,
+        "padding_bottom": 24
+      }
+    },
+    "1af9fc47-9462-4ddf-967f-383f5cf7e2bc": {
+      "type": "section-icons",
+      "blocks": {
+        "fb4ef566-ceb6-45fa-b78e-c2d84d6246a3": {
+          "type": "icon_block",
+          "settings": {
+            "icon_name": "icon-award",
+            "icon_alt": "shopify://shop_images/Fuller_Hair.svg",
+            "icon_color": "#ff763d",
+            "title": "Fully Covers Thinning Areas",
+            "text": "",
+            "link_text": "",
+            "link_url": ""
+          }
+        },
+        "b6861de1-009d-4bc6-94b2-4d1bb25ace0d": {
+          "type": "icon_block",
+          "settings": {
+            "icon_name": "icon-iron",
+            "icon_alt": "shopify://shop_images/Long_lastig.svg",
+            "icon_color": "#ff763d",
+            "title": "Easy to Use & Long Lasting",
+            "text": "",
+            "link_text": "",
+            "link_url": ""
+          }
+        },
+        "8b88db1f-6964-44f1-b674-e1274b353e07": {
+          "type": "icon_block",
+          "settings": {
+            "icon_name": "icon-leaf",
+            "icon_alt": "shopify://shop_images/Colour.svg",
+            "icon_color": "#ff763d",
+            "title": "Available in 12 Natural Shades",
+            "text": "",
+            "link_text": "",
+            "link_url": ""
+          }
+        },
+        "bca46a98-f27b-45ea-bb2a-9c77bbcf82bb": {
+          "type": "icon_block",
+          "settings": {
+            "icon_name": "icon-phone",
+            "icon_alt": "shopify://shop_images/Hide.svg",
+            "icon_color": "#ff763d",
+            "title": "Hides Roots & Unwanted Greys",
+            "text": "",
+            "link_text": "",
+            "link_url": ""
+          }
+        },
+        "6f97d4f6-3135-4e87-9d7d-1d0268922f7d": {
+          "type": "icon_block",
+          "settings": {
+            "icon_name": "icon-leaf",
+            "icon_alt": "shopify://shop_images/Affordable.svg",
+            "icon_color": "#aaaaaa",
+            "title": "Affordable Hair Solution",
+            "text": "",
+            "link_text": "",
+            "link_url": ""
+          }
+        },
+        "598b6279-6495-404f-b0f0-48fbe4ebd2d3": {
+          "type": "icon_block",
+          "settings": {
+            "icon_name": "icon-leaf",
+            "icon_alt": "shopify://shop_images/wind1.svg",
+            "icon_color": "#aaaaaa",
+            "title": "Wind Resistant",
+            "text": "",
+            "link_text": "",
+            "link_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "fb4ef566-ceb6-45fa-b78e-c2d84d6246a3",
+        "b6861de1-009d-4bc6-94b2-4d1bb25ace0d",
+        "8b88db1f-6964-44f1-b674-e1274b353e07",
+        "bca46a98-f27b-45ea-bb2a-9c77bbcf82bb",
+        "6f97d4f6-3135-4e87-9d7d-1d0268922f7d",
+        "598b6279-6495-404f-b0f0-48fbe4ebd2d3"
+      ],
+      "settings": {
+        "title": "",
+        "bg": "palette--dark bg--invert--accent",
+        "icons_size": 30,
+        "icon_alignment": "icon--left",
+        "layout": "grid--slider",
+        "align_text": "text-left",
+        "width": "wrapper--full",
+        "padding_top": 30,
+        "padding_bottom": 20
+      }
+    },
+    "1704448264ba6497de": {
+      "type": "apps",
+      "blocks": {
+        "f4afe148-c5a5-473d-932d-2afa2ac4d04a": {
+          "type": "shopify://apps/common-ninja-before-after/blocks/app-block/079ce62c-4374-46ef-8185-51e5688b939d",
+          "settings": {
+            "isVisible": true,
+            "appId": "dfef3a9c-af2d-42de-9a3a-43df1991e1b8"
+          }
+        }
+      },
+      "block_order": [
+        "f4afe148-c5a5-473d-932d-2afa2ac4d04a"
+      ],
+      "custom_css": [],
+      "settings": {
+        "text_color": "text--neutral",
+        "bg": "palette--light bg--neutral",
+        "width": "wrapper",
+        "padding_top": 20,
+        "padding_bottom": 0
+      }
+    },
+    "section_double_erbrJt": {
+      "type": "section-double",
+      "blocks": {
+        "text_TMCFTz": {
+          "type": "text",
+          "settings": {
+            "kicker": "SIMPLY AMAZING",
+            "title": "",
+            "text": "<p>I have been a valued customer of yours for several years now, and want to say how wonderfully impressed I am with your cover up thickening spray.</p><p>It has been a god send for a self conscious guy like myself who was devastated when my hair started thinning on top from the age of 25.</p><p>Now at 47 my hair has become even more thinner so your product continues to work wonders.</p>",
+            "font_size": 3,
+            "text_columns": 1,
+            "align_text": "text-left",
+            "button_text": "SEE MORE",
+            "button_url": "shopify://pages/before-after",
+            "button_color": "btn--white",
+            "button_style": "btn--soft btn--long",
+            "text_color": "text--white",
+            "bg_color": "#030303"
+          }
+        },
+        "image_zLzHCf": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/ffe6034b-b33a-4ff9-8f1d-42032bd0a53d.jpg",
+            "image_fit": "cover",
+            "border_radius": 0,
+            "disable_parallax": false,
+            "overlay_opacity": 15,
+            "overlay_color": "#000000",
+            "enable_overlay_text": false,
+            "kicker": "",
+            "title": "",
+            "richtext": "",
+            "text_align": "align--middle-center",
+            "text_color": "text--white",
+            "link_text": "Shop Now",
+            "link": "shopify://collections",
+            "button_color": "btn--white",
+            "button_style": "btn"
+          }
+        }
+      },
+      "block_order": [
+        "text_TMCFTz",
+        "image_zLzHCf"
+      ],
+      "custom_css": [],
+      "settings": {
+        "height": "use_screen_one_half",
+        "brick_gutter": 0,
+        "borders": false,
+        "bg_color": "#ffffff",
+        "preload_image": false,
+        "width": "wrapper",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "f9f11d37-29fb-437c-9d9c-bdaacd0107e0": {
+      "type": "section-list-collections-products",
+      "blocks": {
+        "template--20327170146646__f9f11d37-29fb-437c-9d9c-bdaacd0107e0-collection-1": {
+          "type": "collection",
+          "settings": {
+            "collection": "kits",
+            "title": "BUY MANE KITS AND SAVE UP TO 50%",
+            "link_text": "SHOP ALL KITS",
+            "enable_item": false,
+            "text": "",
+            "background_color": "#000000",
+            "text_color": "text--primary",
+            "link_size": 3
+          }
+        }
+      },
+      "block_order": [
+        "template--20327170146646__f9f11d37-29fb-437c-9d9c-bdaacd0107e0-collection-1"
+      ],
+      "settings": {
+        "title": "",
+        "bg": "palette--light bg--neutral",
+        "grid": 3,
+        "rows": 1,
+        "enable_scroll_mobile": false,
+        "grid_small": 1.2,
+        "width": "wrapper--full",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "section_announcement_3WVBa7": {
+      "type": "section-announcement",
+      "blocks": {
+        "text_V7f6Cg": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>FREE SHIPPING ON ALL US ORDERS</strong></p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_V7f6Cg"
+      ],
+      "settings": {
+        "bg_color": "#000000",
+        "color": "#b3b3b3",
+        "text_size": 3,
+        "padding_top": 18,
+        "padding_bottom": 18
+      }
+    },
+    "blog-section": {
+      "type": "section-blog",
+      "settings": {
+        "title": "Discover Your Hair's Full Potential",
+        "homepage_blog": "manes-insights",
+        "homepage_blog_count": 3,
+        "progress_bar": "mobile",
+        "grid_large": 3,
+        "grid_medium": 2,
+        "grid_mobile": 1.2,
+        "wh_ratio": 1.7,
+        "show_author": false,
+        "show_tags": true,
+        "show_date": true,
+        "show_preview": true,
+        "show_link": true,
+        "bg": "palette--light bg--accent",
+        "color": "text--white",
+        "show_view_all": true,
+        "button_style": "btn--outline",
+        "width": "wrapper",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "section_faq_FBPCiW": {
+      "type": "section-faq",
+      "blocks": {
+        "text_yDBE4b": {
+          "type": "text",
+          "settings": {
+            "title": "What is Mane Hair Thickener?",
+            "content": "<p>Mane is a micro fine cosmetic powder for making fine or thinning hair look thicker. It instantly increases the apparent thickness and density of the hair, so creating a natural finish, dramatically adding texture and volume to any kind of hair. Mane is the original and most effective product of its kind.</p>"
+          }
+        },
+        "text_jY8A7y": {
+          "type": "text",
+          "settings": {
+            "title": "How do I use it?",
+            "content": "<p>Mane must be applied when the hair is clean and dry and should be sprayed through the hair roots. It is not necessary to over spray the hair lengths. After applying your hair will look fuller and give you that extra confidence. Your previous concerns about your thinning hair will disappear.</p>"
+          }
+        },
+        "text_KCrnH7": {
+          "type": "text",
+          "settings": {
+            "title": "How often should I wash my hair?",
+            "content": "<p>For best results you should shampoo your hair daily to increase the effectiveness of the product and maintain hygiene levels.</p>"
+          }
+        },
+        "text_7HXHwE": {
+          "type": "text",
+          "settings": {
+            "title": "Can Mane harm my scalp?",
+            "content": "<p>Mane is a non-allergenic product, the ingredients of which have been tested and used in all cosmetic and skin applications such as lipsticks and eye make-up. Mane has been widely used for over thirty years in the entertainment industry and by many thousands of the general public.</p>"
+          }
+        },
+        "text_CtQ7z6": {
+          "type": "text",
+          "settings": {
+            "title": "Can I use other products with Mane?",
+            "content": "<p>Yes. Mane is natural and inert and so you can use any products you like with it. It is recommended by Doctors and is compatible for use with other hair loss medications and with styling products.</p>"
+          }
+        },
+        "text_NMgpbM": {
+          "type": "text",
+          "settings": {
+            "title": "What does Mane Seal and Control Do?",
+            "content": "<p>Mane Seal and Control has been specially formulated to be used after applying the Mane Hair Thickening Spray, to hold and seal the thickener in place to give your hair that fuller, more natural look. It also protects the thickener from rubbing off or running in the wet.</p>"
+          }
+        },
+        "text_Cec6bY": {
+          "type": "text",
+          "settings": {
+            "title": "Will Mane run in the wet?",
+            "content": "<p>Once Mane Hair Thickener is sealed with Mane Seal and Control, it is water, rain, wind and perspiration resistant. We do recommend however that wet hair be allowed to dry naturally rather than rubbing rigorously with a dry towel.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_yDBE4b",
+        "text_jY8A7y",
+        "text_KCrnH7",
+        "text_7HXHwE",
+        "text_CtQ7z6",
+        "text_NMgpbM",
+        "text_Cec6bY"
+      ],
+      "settings": {
+        "title": "FAQs",
+        "title_align": "text-center",
+        "title_size": 4,
+        "heading_size": 5,
+        "text_size": 5,
+        "text_color": "text--neutral",
+        "bg": "palette--light bg--neutral",
+        "width": "wrapper",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "hero",
+    "1855d20b-3a5b-483e-95e0-c7b0873ad313",
+    "tabs",
+    "section_gallery_text_ETTtCm",
+    "icons",
+    "e31b6913-e888-43ca-8406-2678bdbbc7fa",
+    "1af9fc47-9462-4ddf-967f-383f5cf7e2bc",
+    "1704448264ba6497de",
+    "section_double_erbrJt",
+    "f9f11d37-29fb-437c-9d9c-bdaacd0107e0",
+    "section_announcement_3WVBa7",
+    "blog-section",
+    "section_faq_FBPCiW"
+  ]
+}

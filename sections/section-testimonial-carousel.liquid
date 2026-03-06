@@ -1,0 +1,372 @@
+<!-- /sections/section-testimonial-carousel.liquid -->
+
+{%- assign has_testimonials = false -%}
+{%- for block in section.blocks -%}
+  {%- if block.settings.image != blank or block.settings.text != blank -%}
+    {%- assign has_testimonials = true -%}
+    {%- break -%}
+  {%- endif -%}
+{%- endfor -%}
+
+{% if has_testimonials %}
+<style>
+  .testimonial-carousel-section {
+    padding-top: calc(var(--PT) * 1px);
+    padding-bottom: calc(var(--PB) * 1px);
+    padding-left: 10px;
+  }
+
+  .testimonial-carousel {
+    height: 580px;
+  }
+
+  .testimonial-swiper {
+    width: 100%;
+    height: 100%;
+  }
+
+  .testimonial-swiper .swiper-slide {
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 280px;
+  }
+
+  @media (min-width: 768px) {
+    .testimonial-swiper .swiper-slide {
+      width: 340px;
+    }
+
+    .testimonial-carousel-section {
+      padding-left: 0;
+    }
+  }
+
+  .testimonial-card {
+    background: white;
+    border-radius: 16px;
+    padding: 0;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+    border: 1px solid #e0e0e0;
+    max-width: 100%;
+    overflow: hidden;
+  }
+
+  .testimonial-image-wrapper {
+    height: 60%;
+    width: 100%;
+    overflow: hidden;
+  }
+
+  .testimonial-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 16px 16px 0 0;
+  }
+
+  .testimonial-content {
+    padding: 20px;
+    height: 40%;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .testimonial-stars {
+    display: flex;
+    justify-content: flex-start;
+    gap: 4px;
+    margin-bottom: 12px;
+  }
+
+  .testimonial-stars svg {
+    width: 16px;
+    height: 16px;
+    fill: #000000;
+  }
+
+  .testimonial-text {
+    font-size: 14px;
+    line-height: 1.5;
+    color: #333;
+    margin-bottom: 12px;
+    flex-grow: 1;
+    text-align: left;
+  }
+
+  .testimonial-author {
+    font-weight: 600;
+    font-size: 12px;
+    color: #666;
+    text-align: left;
+  }
+
+  .testimonial-swiper .swiper-button-prev,
+  .testimonial-swiper .swiper-button-next {
+    color: #000;
+    background: white;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    transition: box-shadow 0.3s ease;
+  }
+
+  .testimonial-swiper .swiper-button-prev:hover,
+  .testimonial-swiper .swiper-button-next:hover {
+    box-shadow: 0 4px 16px rgba(0,0,0,0.3);
+  }
+
+  .testimonial-swiper .swiper-button-prev:after,
+  .testimonial-swiper .swiper-button-next:after {
+    font-size: 14px;
+    font-weight: bold;
+  }
+</style>
+
+<div class="testimonial-carousel-section {{ section.settings.bg }}"
+     data-section-id="{{ section.id }}"
+     data-section-type="testimonial-carousel"
+     style="--PT: {{ section.settings.padding_top }}; --PB: {{ section.settings.padding_bottom }};"
+     {{ section.shopify_attributes }}>
+  <div class="testimonial-carousel">
+    <div class="swiper testimonial-swiper testimonial-swiper-{{ section.id }}">
+      <div class="swiper-wrapper">
+        {% for block in section.blocks %}
+          {% if block.settings.image != blank or block.settings.text != blank %}
+            <div class="swiper-slide" {{ block.shopify_attributes }}>
+              <div class="testimonial-card">
+                {% if block.settings.image != blank %}
+                  <div class="testimonial-image-wrapper">
+                    <img src="{{ block.settings.image | image_url: width: 600 }}"
+                         alt="{{ block.settings.author | escape }}"
+                         class="testimonial-image"
+                         loading="lazy">
+                  </div>
+                {% endif %}
+
+                <div class="testimonial-content">
+                  {% if block.settings.stars > 0 %}
+                    <div class="testimonial-stars">
+                      {% for i in (1..block.settings.stars) %}
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                          <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                        </svg>
+                      {% endfor %}
+                    </div>
+                  {% endif %}
+
+                  {% if block.settings.text != blank %}
+                    <div class="testimonial-text">{{ block.settings.text }}</div>
+                  {% endif %}
+
+                  {% if block.settings.author != blank %}
+                    <div class="testimonial-author">{{ block.settings.author }}</div>
+                  {% endif %}
+                </div>
+              </div>
+            </div>
+          {% endif %}
+        {% endfor %}
+        {% for block in section.blocks %}
+          {% if block.settings.image != blank or block.settings.text != blank %}
+            <div class="swiper-slide" {{ block.shopify_attributes }}>
+              <div class="testimonial-card">
+                {% if block.settings.image != blank %}
+                  <div class="testimonial-image-wrapper">
+                    <img src="{{ block.settings.image | image_url: width: 600 }}"
+                         alt="{{ block.settings.author | escape }}"
+                         class="testimonial-image"
+                         loading="lazy">
+                  </div>
+                {% endif %}
+
+                <div class="testimonial-content">
+                  {% if block.settings.stars > 0 %}
+                    <div class="testimonial-stars">
+                      {% for i in (1..block.settings.stars) %}
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                          <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                        </svg>
+                      {% endfor %}
+                    </div>
+                  {% endif %}
+
+                  {% if block.settings.text != blank %}
+                    <div class="testimonial-text">{{ block.settings.text }}</div>
+                  {% endif %}
+
+                  {% if block.settings.author != blank %}
+                    <div class="testimonial-author">{{ block.settings.author }}</div>
+                  {% endif %}
+                </div>
+              </div>
+            </div>
+          {% endif %}
+        {% endfor %}
+        {% for block in section.blocks %}
+          {% if block.settings.image != blank or block.settings.text != blank %}
+            <div class="swiper-slide" {{ block.shopify_attributes }}>
+              <div class="testimonial-card">
+                {% if block.settings.image != blank %}
+                  <div class="testimonial-image-wrapper">
+                    <img src="{{ block.settings.image | image_url: width: 600 }}"
+                         alt="{{ block.settings.author | escape }}"
+                         class="testimonial-image"
+                         loading="lazy">
+                  </div>
+                {% endif %}
+
+                <div class="testimonial-content">
+                  {% if block.settings.stars > 0 %}
+                    <div class="testimonial-stars">
+                      {% for i in (1..block.settings.stars) %}
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                          <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                        </svg>
+                      {% endfor %}
+                    </div>
+                  {% endif %}
+
+                  {% if block.settings.text != blank %}
+                    <div class="testimonial-text">{{ block.settings.text }}</div>
+                  {% endif %}
+
+                  {% if block.settings.author != blank %}
+                    <div class="testimonial-author">{{ block.settings.author }}</div>
+                  {% endif %}
+                </div>
+              </div>
+            </div>
+          {% endif %}
+        {% endfor %}
+      </div>
+      <div class="swiper-button-prev"></div>
+      <div class="swiper-button-next"></div>
+    </div>
+  </div>
+</div>
+
+<!-- Swiper JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<script>
+  var testimonialSwiper{{ section.id | replace: '-', '_' }} = new Swiper(".testimonial-swiper-{{ section.id }}", {
+    slidesPerView: 'auto',
+    spaceBetween: 10,
+    loop: true,
+    autoplay: {
+      delay: 3000,
+      disableOnInteraction: false,
+    },
+    navigation: {
+      nextEl: '.testimonial-swiper-{{ section.id }} .swiper-button-next',
+      prevEl: '.testimonial-swiper-{{ section.id }} .swiper-button-prev',
+    }
+  });
+</script>
+{% endif %}
+
+{% schema %}
+{
+  "name": "Testimonial carousel",
+  "settings": [
+    {
+      "type": "select",
+      "id": "bg",
+      "label": "Background color",
+      "default": "palette--light bg--neutral",
+      "options": [
+        { "value": "palette--light bg--neutral", "label": "Default"},
+        { "value": "palette--light bg--accent", "label": "Light"},
+        { "value": "palette--dark bg--invert", "label": "Dark"},
+        { "value": "palette--dark bg--invert--accent", "label": "Dark accent"},
+        { "value": "palette--bright bg--bright", "label": "Bright"},
+        { "value": "palette--bright bg--bright--accent", "label": "Bright accent"}
+      ]
+    },
+    {
+      "type": "header",
+      "content": "Section spacing"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 180,
+      "step": 2,
+      "unit": "px",
+      "label": "Padding top",
+      "default": 36
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 180,
+      "step": 2,
+      "unit": "px",
+      "label": "Padding bottom",
+      "default": 36
+    }
+  ],
+  "blocks": [
+    {
+      "type": "testimonial",
+      "name": "Testimonial",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image"
+        },
+        {
+          "type": "range",
+          "id": "stars",
+          "min": 0,
+          "max": 5,
+          "step": 1,
+          "label": "Number of stars",
+          "default": 5
+        },
+        {
+          "type": "textarea",
+          "id": "text",
+          "label": "Text content",
+          "default": "This is a testimonial from a happy customer."
+        },
+        {
+          "type": "text",
+          "id": "author",
+          "label": "Author",
+          "default": "Customer Name"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Testimonial carousel",
+      "category": "Text",
+      "blocks": [
+        {
+          "type": "testimonial"
+        },
+        {
+          "type": "testimonial"
+        },
+        {
+          "type": "testimonial"
+        }
+      ]
+    }
+  ],
+  "disabled_on": {
+    "groups": ["header", "aside"]
+  }
+}
+{% endschema %}

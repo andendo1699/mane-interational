@@ -1,0 +1,615 @@
+<!-- /snippets/product-options.liquid -->
+
+{%- comment -%}
+  Product Options Block
+  Renders selectable product option cards with images, titles, subtitles, and pricing
+  All options are now radio buttons where only one can be selected at a time
+{%- endcomment -%}
+
+{%- assign option_entries = product.metafields.custom.custom_option_quantity.value -%}
+
+<div class="product__block__options" style="--PT: {{ block.settings.padding_top }}px; --PB: {{ block.settings.padding_bottom }}px;" {{ block.shopify_attributes }}>
+  {%- comment -%} MODIFIED: Always use standard syntax since only one option can be selected {%- endcomment -%}
+  <input type="hidden" name="quantity" value="1" form="{{ uniq_id }}" data-product-option-quantity>
+
+  {% if block.settings.title != blank and option_entries %}
+    <h3 class="product__options__title">{{ block.settings.title }}</h3>
+  {% endif %}
+
+  <div class="product__options__wrapper" data-product-options>
+    {%- if option_entries -%}
+      {%- comment -%} Dynamic rendering from metaobject {%- endcomment -%}
+      {%- for entry in option_entries -%}
+        {%- assign entry_quantity = entry.quantity.value | default: 1 -%}
+        {%- assign entry_tag = entry.option_name.value | handleize -%}
+        {%- assign entry_option_name = entry.option_name.value -%}
+        {%- assign entry_text = entry.sub_text.value -%}
+        {%- assign entry_image = entry.image.value -%}
+        {%- assign entry_discounts = entry.discounts_text.value -%}
+        {%- assign entry_price = entry.price.value -%}
+        {%- assign entry_product = entry.product.value -%}
+        {%- assign entry_badge_tag = entry.tag.value -%}
+
+        {%- comment -%} MODIFIED: All options are now radio buttons in the same group {%- endcomment -%}
+        {%- comment -%} Only one option can be selected at a time (whether quantity or product type) {%- endcomment -%}
+        {%- if entry_product -%}
+          {%- comment -%} Product-type option: radio button that adds a specific product {%- endcomment -%}
+          <label class="product__option__card product__option__card--product" for="option-product-{{ forloop.index }}">
+            {%- if entry_badge_tag != blank -%}
+              <span class="product__option__badge product__option__badge--{{ entry_badge_tag | handleize }}">{{ entry_badge_tag }}</span>
+            {%- endif -%}
+            <input
+              type="radio"
+              name="product-option"
+              id="option-product-{{ forloop.index }}"
+              value="{{ entry_product.selected_or_first_available_variant.id }}"
+              class="product__option__input"
+              data-product-id="{{ entry_product.selected_or_first_available_variant.id }}"
+              data-product-price="{{ entry_product.selected_or_first_available_variant.price }}"
+              data-product-quantity="{{ entry_quantity }}"
+              data-option-type="product"
+              {% if forloop.first %}checked{% endif %}
+            >
+        {%- else -%}
+          {%- comment -%} Quantity-type option: radio button that changes main product quantity {%- endcomment -%}
+          <label class="product__option__card" for="option-{{ entry_tag }}">
+            {%- if entry_badge_tag != blank -%}
+              <span class="product__option__badge product__option__badge--{{ entry_badge_tag | handleize }}">{{ entry_badge_tag }}</span>
+            {%- endif -%}
+            <input
+              type="radio"
+              name="product-option"
+              id="option-{{ entry_tag }}"
+              value="{{ entry_tag }}"
+              class="product__option__input"
+              data-quantity="{{ entry_quantity }}"
+              data-option-price="{{ entry_price }}"
+              data-option-type="quantity"
+              {% if forloop.first %}checked{% endif %}
+            >
+        {%- endif -%}
+          <div class="product__option__content">
+            <div class="product__option__radio">
+              <span class="product__option__radio-circle"></span>
+            </div>
+            <div class="product__option__image">
+              {%- if entry_image -%}
+                <img
+                  src="{{ entry_image | image_url: width: 128 }}"
+                  alt="{{ entry_option_name | escape }}"
+                  width="64"
+                  height="64"
+                  loading="lazy"
+                  style="border-radius: 4px; object-fit: cover;"
+                >
+              {%- else -%}
+                <div class="product__option__img-placeholder">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <rect x="8" y="8" width="32" height="32" rx="2"/>
+                    <circle cx="18" cy="20" r="3"/>
+                    <path d="M8 32l8-8 4 4 8-8 12 12"/>
+                  </svg>
+                </div>
+              {%- endif -%}
+            </div>
+            <div class="product__option__details">
+              <div class="product__option__text">
+                <h4 class="product__option__name">{{ entry_option_name }}</h4>
+                {%- if entry_text != blank -%}
+                  <p class="product__option__subtitle">{{ entry_text }}</p>
+                {%- endif -%}
+              </div>
+              <div class="product__option__pricing">
+                {%- if entry_price -%}
+                  <span class="product__option__price">{{ entry_price }}</span>
+                {%- endif -%}
+                {%- if entry_discounts -%}
+                  <span class="product__option__compare-price">{{ entry_discounts }}</span>
+                {%- endif -%}
+              </div>
+            </div>
+          </div>
+        </label>
+      {%- endfor -%}
+    {%- endif -%}
+  </div>
+</div>
+
+<style>
+  .product__block__options {
+    padding-top: calc(var(--PT) * 1);
+    padding-bottom: calc(var(--PB) * 1);
+    margin: 0;
+  }
+
+  .product__options__title {
+    margin: 0 0 12px 0;
+    font-size: 0.875em;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #2c2c2c;
+  }
+
+  .product__options__wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .product__option__card {
+    position: relative;
+    display: block;
+    cursor: pointer;
+    border: 1.5px solid #d0d0d0;
+    border-radius: 8px;
+    padding: 10px 16px;
+    transition: all 0.2s ease;
+    background: #fff;
+    margin: 0;
+  }
+
+  .product__option__card:hover {
+    border-color: #a0a0a0;
+  }
+
+  .product__option__input {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  .product__option__card:has(.product__option__input:checked) {
+    border-color: #2c2c2c;
+    background: #fff;
+  }
+
+  /* Product-type option specific styles */
+  .product__option__card--product {
+    cursor: pointer;
+    position: relative;
+  }
+
+  .product__option__card--product:hover {
+    border-color: #2c2c2c;
+  }
+
+  .product__option__content {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .product__option__image {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .product__option__image--double {
+    display: flex;
+    gap: 4px;
+  }
+
+  .product__option__img-placeholder {
+    width: 64px;
+    height: 64px;
+    background: #f5f5f5;
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #bbb;
+  }
+
+  .product__option__img-placeholder svg {
+    width: 64px;
+    height: 64px;
+  }
+
+  .product__option__image--double .product__option__img-placeholder {
+    width: 52px;
+    height: 52px;
+  }
+
+  .product__option__details {
+    flex: 1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    min-width: 0;
+  }
+
+  .product__option__text {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .product__option__name {
+    font-size: 1.0625em;
+    font-weight: 700;
+    margin: 0;
+    color: #2c2c2c;
+    letter-spacing: 0.3px;
+  }
+
+  .product__option__subtitle {
+    font-size: 0.9375em;
+    color: #6b6b6b;
+    margin: 0;
+    font-weight: 400;
+  }
+
+  .product__option__pricing {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 2px;
+    flex-shrink: 0;
+  }
+
+  .product__option__price {
+    font-size: 1.5em;
+    font-weight: 700;
+    color: #2c2c2c;
+    line-height: 1;
+  }
+
+  .product__option__compare-price {
+    font-size: 1.1925em;
+    color: #10B981;
+    font-weight: 700;
+    text-decoration: line-through;
+    line-height: 1;
+  }
+
+  .product__option__radio {
+    flex-shrink: 0;
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .product__option__radio-circle {
+    width: 20px;
+    height: 20px;
+    border: 2px solid #d0d0d0;
+    border-radius: 50%;
+    display: block;
+    position: relative;
+    transition: all 0.2s ease;
+  }
+
+  .product__option__input:checked ~ .product__option__content .product__option__radio-circle {
+    border-color: #2c2c2c;
+    background: #2c2c2c;
+  }
+
+  .product__option__input:checked ~ .product__option__content .product__option__radio-circle::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 8px;
+    height: 8px;
+    background: #fff;
+    border-radius: 50%;
+  }
+
+  /* Tag Badge Styling */
+  .product__option__badge {
+    position: absolute;
+    top: -8px;
+    right: 8px;
+    padding: 4px 10px;
+    font-size: 0.6875em;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border-radius: 4px;
+    background: #2562EB;
+    color: #fff;
+    line-height: 1.2;
+    z-index: 2;
+  }
+
+  /* Special tag colors */
+  .product__option__badge--popular {
+    background: #2563EB;
+    color: #fff;
+  }
+
+  .product__option__badge--recommended {
+    background: #10B981;
+    color: #fff;
+  }
+
+  .product__option__badge--best-seller,
+  .product__option__badge--bestseller {
+    background: #F59E0B;
+    color: #fff;
+  }
+
+  .product__option__badge--new {
+    background: #8B5CF6;
+    color: #fff;
+  }
+
+  .product__option__badge--sale {
+    background: #EF4444;
+    color: #fff;
+  }
+
+  .product__option__badge--limited {
+    background: #EC4899;
+    color: #fff;
+  }
+
+  @media only screen and (max-width: 767px) {
+    .product__option__card {
+      padding: 12px;
+    }
+
+    .product__option__content {
+      gap: 10px;
+    }
+
+    .product__option__details {
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .product__option__text {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .product__option__pricing {
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 2px;
+    }
+
+    .product__option__img-placeholder {
+      width: 56px;
+      height: 56px;
+    }
+
+    .product__option__img-placeholder svg {
+      width: 56px;
+      height: 56px;
+    }
+
+    .product__option__image--double .product__option__img-placeholder {
+      width: 48px;
+      height: 48px;
+    }
+  }
+</style>
+
+<script>
+  (function() {
+    'use strict';
+
+    // MODIFIED: Update quantity and variant ID based on selected option
+    function updateQuantityFromOption(selectedOption) {
+      const optionType = selectedOption.dataset.optionType;
+      const productForm = document.querySelector('[data-product-form]');
+
+      if (!productForm) return;
+
+      // MODIFIED: Get the variant ID input - try both within form and globally
+      let variantIdInput = productForm.querySelector('[data-product-variant-id]');
+      if (!variantIdInput) {
+        variantIdInput = document.querySelector('[data-product-variant-id]');
+      }
+
+      const quantityInput = document.querySelector('[data-product-option-quantity]');
+
+      if (optionType === 'product') {
+        // Product-type option: Update value to product option's variant ID
+        const productVariantId = selectedOption.dataset.productId;
+        const productQuantity = parseInt(selectedOption.dataset.productQuantity, 10) || 1;
+
+        if (variantIdInput) {
+          // MODIFIED: Update the value and prevent it from being reset by theme JS
+          variantIdInput.value = productVariantId;
+          variantIdInput.setAttribute('value', productVariantId);
+          variantIdInput.dataset.productOptionVariantId = productVariantId;
+
+          // MODIFIED: Watch for changes and keep forcing our value (prevents theme from resetting it)
+          const observer = new MutationObserver(function(mutations) {
+            mutations.forEach(function(mutation) {
+              if (mutation.type === 'attributes' && mutation.attributeName === 'value') {
+                const currentValue = variantIdInput.getAttribute('value');
+                const targetValue = variantIdInput.dataset.productOptionVariantId;
+
+                if (targetValue && currentValue !== targetValue) {
+                  variantIdInput.value = targetValue;
+                  variantIdInput.setAttribute('value', targetValue);
+                }
+              }
+            });
+          });
+
+          observer.observe(variantIdInput, {
+            attributes: true,
+            attributeFilter: ['value']
+          });
+
+          // Store observer so we can disconnect it later
+          if (window.productOptionObserver) {
+            window.productOptionObserver.disconnect();
+          }
+          window.productOptionObserver = observer;
+        }
+
+        if (quantityInput) {
+          quantityInput.value = productQuantity;
+          quantityInput.dispatchEvent(new Event('input', { bubbles: true }));
+          quantityInput.dispatchEvent(new Event('change', { bubbles: true }));
+        }
+      } else {
+        // Quantity-type option: Reset value to main product variant ID
+        const quantity = parseInt(selectedOption.dataset.quantity, 10);
+
+        // MODIFIED: Disconnect observer since we're using default behavior now
+        if (window.productOptionObserver) {
+          window.productOptionObserver.disconnect();
+          window.productOptionObserver = null;
+        }
+
+        if (variantIdInput) {
+          // Remove the stored product option variant ID
+          delete variantIdInput.dataset.productOptionVariantId;
+
+          // Get main product variant ID
+          const productData = productForm.querySelector('[data-product-json]');
+          if (productData) {
+            try {
+              const product = JSON.parse(productData.textContent);
+              if (product.variants && product.variants[0]) {
+                const mainVariantId = product.variants[0].id;
+                variantIdInput.value = mainVariantId;
+                variantIdInput.setAttribute('value', mainVariantId);
+              }
+            } catch (e) {
+              console.error('Could not parse product JSON:', e);
+            }
+          }
+        }
+
+        if (quantityInput) {
+          quantityInput.value = quantity;
+          quantityInput.dispatchEvent(new Event('input', { bubbles: true }));
+          quantityInput.dispatchEvent(new Event('change', { bubbles: true }));
+        }
+      }
+
+      // Recalculate total price
+      updateButtonPrice();
+    }
+
+    // MODIFIED: Update button price based on selected option (radio button only)
+    function updateButtonPrice() {
+      const button = document.querySelector('[data-add-to-cart]');
+      const buttonPrice = document.querySelector('[data-button-price]');
+
+      if (!button || !buttonPrice) return;
+
+      // Get the selected option (only one can be selected)
+      const selectedOption = document.querySelector('[name="product-option"]:checked');
+      let totalPrice = 0;
+
+      if (!selectedOption) {
+        // No option selected, use default product price
+        const form = document.querySelector('[data-product-form]');
+        const productData = form ? form.querySelector('[data-product-json]') : null;
+        if (!productData) return;
+
+        try {
+          const product = JSON.parse(productData.textContent);
+          if (product.variants && product.variants[0]) {
+            totalPrice = product.variants[0].price;
+          }
+        } catch (e) {
+          console.error('Could not parse product JSON:', e);
+          return;
+        }
+      } else {
+        const optionType = selectedOption.dataset.optionType;
+
+        if (optionType === 'product') {
+          // Product-type option: Use the product's price
+          const productPrice = selectedOption.dataset.productPrice;
+          totalPrice = parseInt(productPrice, 10);
+
+          if (isNaN(totalPrice)) {
+            const cleanPrice = productPrice.replace(/[^0-9.]/g, '');
+            totalPrice = Math.round(parseFloat(cleanPrice) * 100);
+          }
+        } else {
+          // Quantity-type option: Use the custom price if available
+          const priceValue = selectedOption.dataset.optionPrice;
+
+          if (priceValue) {
+            totalPrice = parseInt(priceValue, 10);
+
+            if (isNaN(totalPrice)) {
+              const cleanPrice = priceValue.replace(/[^0-9.]/g, '');
+              totalPrice = Math.round(parseFloat(cleanPrice) * 100);
+            }
+          } else {
+            // Fallback to main product price
+            const form = document.querySelector('[data-product-form]');
+            const productData = form ? form.querySelector('[data-product-json]') : null;
+            if (productData) {
+              try {
+                const product = JSON.parse(productData.textContent);
+                if (product.variants && product.variants[0]) {
+                  totalPrice = product.variants[0].price;
+                }
+              } catch (e) {
+                console.error('Could not parse product JSON:', e);
+              }
+            }
+          }
+        }
+      }
+
+      // Format price using theme's currency formatter
+      if (window.theme && window.theme.Currency && window.theme.Currency.formatMoney) {
+        const formattedPrice = window.theme.Currency.formatMoney(totalPrice, window.theme.moneyFormat);
+        buttonPrice.textContent = formattedPrice;
+      } else {
+        // Fallback to simple formatting
+        buttonPrice.textContent = '$' + (totalPrice / 100).toFixed(2);
+      }
+    }
+
+    // MODIFIED: Initialize product options (all radio buttons now)
+    function initializeProductOptions() {
+      const productOptions = document.querySelectorAll('[name="product-option"]');
+      const productForm = document.querySelector('[data-product-form]');
+
+      if (productOptions.length > 0) {
+        // Set initial state based on checked option
+        const checkedOption = document.querySelector('[name="product-option"]:checked');
+        if (checkedOption) {
+          updateQuantityFromOption(checkedOption);
+        }
+
+        // Listen for option changes
+        productOptions.forEach(function(radio) {
+          // Use click event for reliable triggering
+          radio.addEventListener('click', function(e) {
+            updateQuantityFromOption(e.target);
+          });
+
+          // Keep change event as backup
+          radio.addEventListener('change', function(e) {
+            updateQuantityFromOption(e.target);
+          });
+        });
+      }
+
+      // Initial price calculation
+      updateButtonPrice();
+    }
+
+    // Wait for DOM to be ready
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', initializeProductOptions);
+    } else {
+      initializeProductOptions();
+    }
+  })();
+</script>

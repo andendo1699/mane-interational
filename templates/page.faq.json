@@ -1,0 +1,365 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "hero": {
+      "type": "section-hero",
+      "blocks": {
+        "kicker-block": {
+          "type": "kicker",
+          "disabled": true,
+          "settings": {
+            "kicker": "<p>Introducing</p>",
+            "enable_line": false,
+            "text_size": 3
+          }
+        },
+        "heading-block": {
+          "type": "heading",
+          "settings": {
+            "title": "Hair thickener FAQ",
+            "text_size": 10
+          }
+        }
+      },
+      "block_order": [
+        "kicker-block",
+        "heading-block"
+      ],
+      "settings": {
+        "height": "use_screen_one_fifth",
+        "overlay_opacity": 50,
+        "overlay_color": "#000000",
+        "enable_overlay_text": false,
+        "preload_image": true,
+        "content_width": 2000,
+        "text_align": "align--middle-center",
+        "text_color": "text--white",
+        "color_bg": "hero__content--transparent",
+        "width": "wrapper--none",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "main": {
+      "type": "page",
+      "disabled": true,
+      "settings": {
+        "kicker": "",
+        "kicker_size": 3,
+        "show_title": false,
+        "title_size": 8,
+        "show_content": true,
+        "content_size": 5,
+        "align_text": "text-left",
+        "text_color": "text--neutral",
+        "bg": "palette--light bg--neutral",
+        "width": "wrapper--narrow",
+        "padding_top": 64,
+        "padding_bottom": 32
+      }
+    },
+    "accordion-section-1": {
+      "type": "section-faq",
+      "blocks": {
+        "accordion_block_1_1": {
+          "type": "text",
+          "settings": {
+            "title": "What is Mane?",
+            "content": "<p>Mane is a micro fine cosmetic powder for making fine or thinning hair look thicker. It instantly increases the apparent thickness and density of the hair, so creating a natural finish, dramatically adding texture and volume to any kind of hair. Mane is the original and most effective product of its kind.</p>"
+          }
+        },
+        "text_yA36pn": {
+          "type": "text",
+          "settings": {
+            "title": "How do I use it?",
+            "content": "<p>Mane must be applied when the hair is clean and dry and should be sprayed through the hair roots. It is not necessary to over spray the hair lengths. After applying your hair will look fuller and give you that extra confidence. Your previous concerns about your thinning hair will disappear.</p>"
+          }
+        },
+        "accordion_block_1_2": {
+          "type": "text",
+          "settings": {
+            "title": "How often should I wash my hair?",
+            "content": "<p>For best results you should shampoo your hair daily to increase the effectiveness of the product and maintain hygiene levels.</p>"
+          }
+        },
+        "accordion_block_1_3": {
+          "type": "text",
+          "settings": {
+            "title": "Can Mane harm my scalp?",
+            "content": "<p>Mane is a non-allergenic product, the ingredients of which have been tested and used in all cosmetic and skin applications such as lipsticks and eye make-up. Mane has been widely used for over forty years in the entertainment industry and by many thousands of the general public.</p>"
+          }
+        },
+        "accordion_block_1_4": {
+          "type": "text",
+          "settings": {
+            "title": "How long should a can last?",
+            "content": "<p>This will vary from person to person depending on their requirements, but on average six to eight weeks.</p>"
+          }
+        },
+        "text_kcFDEe": {
+          "type": "text",
+          "settings": {
+            "title": "Can I use other products with Mane?",
+            "content": "<p>Yes. Mane is natural and inert and so you can use any products you like with it. It is recommended by Doctors and is compatible for use with other hair loss medications and with styling products.</p>"
+          }
+        },
+        "text_GXfkX4": {
+          "type": "text",
+          "settings": {
+            "title": "I have very fine hair - can Mane help me?",
+            "content": "<p>Yes, although you may not have any noticeable hair loss, very fine hair can be substantially thickened with Mane Hair Thickening Spray.</p>"
+          }
+        },
+        "text_kgXWnA": {
+          "type": "text",
+          "settings": {
+            "title": "How can I obtain your product?",
+            "content": "<p>You can order the Mane Hair Thickening Range of products on line from our web site or from Amazon.com. All orders are shipped via USPS and in most cases will travel via road, so please allow plenty of time for delivery.  All orders received will be dispatched within 24 hours on a week day. Orders placed at a weekend will be dispatched the next working day.</p><p>We accept payments via Paypal and Stripe.</p><p>Tel: 786-218-7195 Email: info@manehairthickener.com</p>"
+          }
+        },
+        "text_TCP4Ef": {
+          "type": "text",
+          "settings": {
+            "title": "What if I have an issue with your product?",
+            "content": "<p>If you have any questions relating to your order, please email: info@manehairthickener.com</p>"
+          }
+        },
+        "text_AkCPzk": {
+          "type": "text",
+          "settings": {
+            "title": "What does Mane Seal and Control do?",
+            "content": "<p>Mane Seal and Control has been specially formulated to be used after applying the Mane Hair Thickening Spray, to hold and seal the thickener in place to give your hair that fuller, more natural look. It also protects the thickener from rubbing off or running in the wet.</p>"
+          }
+        },
+        "text_JqEVjK": {
+          "type": "text",
+          "settings": {
+            "title": "What is Mane Seal and Shine?",
+            "content": "<p>Mane Seal and Shine has been specially formulated to give you a light hold after using the Mane Hair Thickening spray, with the added benefit of giving your hair a really healthy looking shine. Use once the Mane Hair Thickening Spray has dried.</p>"
+          }
+        },
+        "text_MQ3bFt": {
+          "type": "text",
+          "settings": {
+            "title": "Can Mane be used to cover my white growing hair?",
+            "content": "<p>Yes. Mane is perfect for covering over white hair or covering roots between colour sessions. Simply follow the normal instructions.</p>"
+          }
+        },
+        "text_tLVDRY": {
+          "type": "text",
+          "settings": {
+            "title": "Will Mane run in the wet?",
+            "content": "<p>Once Mane Hair Thickener is sealed with Mane Seal and Control, it is water, rain, wind and perspiration resistant. We do recommend however that wet hair be allowed to dry naturally rather than rubbing rigorously with a dry towel.</p>"
+          }
+        },
+        "text_8pkT6W": {
+          "type": "text",
+          "settings": {
+            "title": "How do I wash Mane out?",
+            "content": "<p>Mane Hair thickening spray can be washed out using normal shampoo and warm water. Rinse thoroughly. Once the hair has been washed, conditioned and dried, Mane Hair Thickening Spray can be re-applied.</p>"
+          }
+        },
+        "text_yrrwcj": {
+          "type": "text",
+          "settings": {
+            "title": "Why do we lose our hair?",
+            "content": "<p>Hair has a lifespan of between 2 to 6 years. When hair eventually falls a new hair starts growing after the rest period of a few months. So it is quite normal for the hair to fall out every day. When this happens it does not mean that the hair lived and died, but rather that the hair fiber has done its programmed function and the root will get rid of it to start a new cycle. Hair loss only becomes a problem when the new hair is not produced at the same rate as the lost hair. Because we have so many hairs on our scalp when this loss process starts we do not realise the effect of it until we start seeing the scalp.</p><p>Apart from the natural programmed shedding of hair there is also other reasons why hair loss can occur prematurely. One common reason is illness or disease or the treatment to cure these conditions. Then there is also accidental hair loss, which can result from physical damage to scalp through cuts, abrasions and burns. There are also scalp conditions such as infections and fungal or parasite invasion. On top of all this, of course, there is Male Pattern Baldness. There is no cure and it can strike men at almost any age without much warning.</p><p>Cancer treatments can result in hair loss or baldness through the mechanism of the body’s defence system attacking indiscriminately to destroy cancer cells. Radiation therapy in some cases can also result in hair loss.</p><p>Receding hairlines and hair loss at the crown of men’s hair are caused by the hair follicles at the hairline or on the top of the head being programmed to cease growing. Male-pattern baldness is permanent. Women experience hair loss as they age but less than men and the loss is usually spread diffusely over the scalp. Oestrogen hormones are known to help hair loss and because women have more oestrogen in their bodies than men they seem to be somewhat protected from genetic programming of hair loss. As oestrogen levels start decreasing after menopause hair loss can become a problem in women and is permanent.</p>"
+          }
+        },
+        "text_yL7dmc": {
+          "type": "text",
+          "settings": {
+            "title": "How many hairs does an average scalp have and how fast do they grow?",
+            "content": "<p>On an average scalp approximately 125,000 hairs are found which grow at a rate of an inch (2.6cm.) every 6 weeks.</p>"
+          }
+        },
+        "text_QUeXVf": {
+          "type": "text",
+          "settings": {
+            "title": "Why do some never lose their hair?",
+            "content": "<p>This is genetically determined. As to the reason why some are chosen; no one really knows. All explanations are mere speculations.</p>"
+          }
+        },
+        "text_E4x3Ny": {
+          "type": "text",
+          "settings": {
+            "title": "Does washing hair too often harm it?",
+            "content": "<p>No. If your hair and scalp is healthy it can only do good by keeping dead skin and foreign materials off the scalp and even help dandruff. Washing once every two days is a good measure. But washing every day is quite common.</p>"
+          }
+        },
+        "text_LDEeCY": {
+          "type": "text",
+          "settings": {
+            "title": "Does drying hair with a hair dryer do any harm?",
+            "content": "<p>Having your settings on your hair dryer too hot can scorch the hair. Be gentle with your hair, remembering that it is dead and the damage you do is permanent until new hair grows.</p>"
+          }
+        },
+        "text_yxGyPg": {
+          "type": "text",
+          "settings": {
+            "title": "Does wearing a wig harm the scalp or hair?",
+            "content": "<p>It is unlikely if it is worn for short periods. Avoid wigs that are glued to the scalp. They would definitely do some harm in the way of irritation, excessive sweating and holding dead scaly skin entrapped on the scalp.</p>"
+          }
+        },
+        "text_KUtnMw": {
+          "type": "text",
+          "settings": {
+            "title": "What about masking lotions?",
+            "content": "<p>Masking lotions are a form of shoe polish for scalp, remnants of theatrical make-up. They do not do much to enhance your existing fine hair, but cover up the shine of your bald spot. Little harm if any can result from the use of these, but they are not an effective way to get rid of bald spots or thinning hair.</p>"
+          }
+        },
+        "text_PtcBGW": {
+          "type": "text",
+          "settings": {
+            "title": "How safe are hair transplants?",
+            "content": "<p>Hair transplants are usually a safe surgical procedure – however a lot of hair transplant patients have to use hair thickening products after surgery. Hair transplants will provide some coverage across the previously bald scalp area but it is impossible to produce a full head of hair. The transplanted hairs can be used as a base upon which to build the hair style required with the aid of hair thickening products such as those that we at Mane supply.</p><p>Hair transplants can be expensive.</p>"
+          }
+        },
+        "text_P6ffPt": {
+          "type": "text",
+          "settings": {
+            "title": "Is there anything one can do to promote hair growth?",
+            "content": "<p>Yes. There are a number of things that can be done to promote a healthier scalp resulting in more hair growth, but this will not stop or reverse hair loss. By looking after your intake of vitamins and minerals and taking care of your scalp one can slow down the balding or thinning process. Protein is necessary for healthy hair growth as keratin which makes up the hair is essentially made up of protein; so diets that avoid protein should not be practised.</p><p>In general a healthy, balanced diet with moderate exercise and avoidance of excessive sweat, dirt, chemicals and dandruff should help.</p>"
+          }
+        },
+        "text_j9n8xb": {
+          "type": "text",
+          "settings": {
+            "title": "What about perms, curls, straightening, etc?",
+            "content": "<p>Any kind of repeated forcing of the hair into sharp angles will cause the hair shaft to break eventually and so lead to potential hair loss.</p>"
+          }
+        },
+        "text_HKMMcC": {
+          "type": "text",
+          "settings": {
+            "title": "Is it normal to shed hair every time one brushes?",
+            "content": "<p>Yes. This is quite natural and there is no reason to panic unless the hair comes out in chunks. Normal shedding is replaced by new hair.</p>"
+          }
+        },
+        "text_TRjG7z": {
+          "type": "text",
+          "settings": {
+            "title": "Is massaging the scalp good for it?",
+            "content": "<p>Yes and no. If hair is repeatedly bent during massage it will break and cause premature hair loss; however done in a gentle fashion, massage can promote circulation in the scalp resulting in more blood feeding the hair roots.</p>"
+          }
+        },
+        "text_YRanae": {
+          "type": "text",
+          "settings": {
+            "title": "What is alopecia?",
+            "content": "<p>Alopecia is simply a medical term that describes hair loss, or baldness, as well as the hair loss disease alopecia areata, which affects both males and females, young or old. Androgenic alopecia or pattern baldness is the most common condition that mostly affects adult males of all ages.</p><p>The Types of Alopecia<br/>There are several types of Hair Loss or Baldness (alopecia) in men and women which are listed below:</p><p>Pattern baldness (Androgenetic Alopecia): Accounts for over 90% of all pattern hair loss in both men and women. It is the progressive and gradual loss of hair in certain areas of the scalp. Affects men from their early twenties and in some cases earlier, but generally the 40′s are the worst period. After menopause women can also be affected. The hair follicles in certain areas are thought to be affected by the hormone Dihydrotestosterone (DHT). These areas are commonly in the front and the top of the scalp. The rest of the hair follicles on the sides do not seem to be affected at all. Pattern baldness is hereditary, it can be inherited from either parent and is due to atrophy (a decrease in the size of an organ caused by disease or disuse) of hair follicles.</p><p>Patchy baldness (alopecia areata): This condition presents itself as patchy areas of the scalp clearly defined. It can happen to both sexes. Large chunks can come off while brushing. The cause is believed to be nervous stress and mostly following infectious diseases such as pneumonia, influenza, typhoid. It can also follow operations and childbirth. Hair will, in most cases grow back, usually white at first, regaining its natural colour gradually. Cortisone injections or pills can help to treat the condition, although new patches continue to occur. Minoxidil (5% Solution) is also used for treatment with some degree of success. Many creams or ointments are available, but these should be looked at with a lot of scepticism.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "accordion_block_1_1",
+        "text_yA36pn",
+        "accordion_block_1_2",
+        "accordion_block_1_3",
+        "accordion_block_1_4",
+        "text_kcFDEe",
+        "text_GXfkX4",
+        "text_kgXWnA",
+        "text_TCP4Ef",
+        "text_AkCPzk",
+        "text_JqEVjK",
+        "text_MQ3bFt",
+        "text_tLVDRY",
+        "text_8pkT6W",
+        "text_yrrwcj",
+        "text_yL7dmc",
+        "text_QUeXVf",
+        "text_E4x3Ny",
+        "text_LDEeCY",
+        "text_yxGyPg",
+        "text_KUtnMw",
+        "text_PtcBGW",
+        "text_P6ffPt",
+        "text_j9n8xb",
+        "text_HKMMcC",
+        "text_TRjG7z",
+        "text_YRanae"
+      ],
+      "settings": {
+        "title": "",
+        "title_align": "text-left",
+        "title_size": 4,
+        "heading_size": 5,
+        "text_size": 5,
+        "text_color": "text--neutral",
+        "bg": "palette--light bg--neutral",
+        "width": "wrapper--narrow",
+        "padding_top": 64,
+        "padding_bottom": 64
+      }
+    },
+    "icons": {
+      "type": "section-icons",
+      "blocks": {
+        "icons-0": {
+          "type": "icon_block",
+          "settings": {
+            "icon_name": "icon-basket-return",
+            "icon_color": "#aaaaaa",
+            "title": "Free returns",
+            "text": "<p>Returns within 30 days receive a full refund.</p>",
+            "link_text": "",
+            "link_url": ""
+          }
+        },
+        "icons-1": {
+          "type": "icon_block",
+          "settings": {
+            "icon_name": "icon-shipment-world",
+            "icon_color": "#aaaaaa",
+            "title": "Worldwide shipping",
+            "text": "<p>Ship anywhere, rates available at checkout.</p>",
+            "link_text": "",
+            "link_url": ""
+          }
+        },
+        "icons-2": {
+          "type": "icon_block",
+          "settings": {
+            "icon_name": "icon-phone",
+            "icon_color": "#aaaaaa",
+            "title": "24/7 support",
+            "text": "<p>Call us anytime at 1(800) 555-1234.</p>",
+            "link_text": "",
+            "link_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "icons-0",
+        "icons-1",
+        "icons-2"
+      ],
+      "settings": {
+        "title": "",
+        "bg": "palette--light bg--accent",
+        "icons_size": 30,
+        "icon_alignment": "icon--top",
+        "layout": "grid--stacked",
+        "align_text": "text-left",
+        "width": "wrapper",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "hero",
+    "main",
+    "accordion-section-1",
+    "icons"
+  ]
+}

@@ -1,0 +1,323 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "page",
+      "disabled": true,
+      "settings": {
+        "kicker": "",
+        "kicker_size": 3,
+        "show_title": false,
+        "title_size": 8,
+        "show_content": true,
+        "content_size": 5,
+        "align_text": "text-center",
+        "text_color": "text--neutral",
+        "bg": "palette--light bg--neutral",
+        "width": "wrapper--narrow",
+        "padding_top": 64,
+        "padding_bottom": 64
+      }
+    },
+    "fdba1e3c-4ba6-455d-81d5-5e9e2e6ae39a": {
+      "type": "section-hero",
+      "blocks": {
+        "template--20327170212182__fdba1e3c-4ba6-455d-81d5-5e9e2e6ae39a-kicker-1": {
+          "type": "kicker",
+          "settings": {
+            "kicker": "MANE INTERNATIONAL",
+            "enable_line": false,
+            "text_size": 4
+          }
+        },
+        "template--20327170212182__fdba1e3c-4ba6-455d-81d5-5e9e2e6ae39a-heading-1": {
+          "type": "heading",
+          "settings": {
+            "title": "Innovators in Advanced Hair Thickening",
+            "text_size": 10
+          }
+        },
+        "template--20327170212182__fdba1e3c-4ba6-455d-81d5-5e9e2e6ae39a-button-1": {
+          "type": "button",
+          "settings": {
+            "link_text_1": "",
+            "link_1": "",
+            "button_size_1": "btn--long",
+            "button_style_1": "btn",
+            "button_color_1": "btn--white",
+            "link_text_2": "",
+            "link_2": "",
+            "button_size_2": "btn--long",
+            "button_style_2": "btn-text-thick-line",
+            "button_color_2": "btn--white",
+            "link_text_3": "",
+            "link_3": "",
+            "button_size_3": "btn--long",
+            "button_style_3": "btn-text-thick-line",
+            "button_color_3": "btn--white"
+          }
+        }
+      },
+      "block_order": [
+        "template--20327170212182__fdba1e3c-4ba6-455d-81d5-5e9e2e6ae39a-kicker-1",
+        "template--20327170212182__fdba1e3c-4ba6-455d-81d5-5e9e2e6ae39a-heading-1",
+        "template--20327170212182__fdba1e3c-4ba6-455d-81d5-5e9e2e6ae39a-button-1"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/london.jpg",
+        "height": "use_screen_two_thirds",
+        "overlay_opacity": 15,
+        "overlay_color": "#000000",
+        "enable_overlay_text": false,
+        "preload_image": true,
+        "content_width": 2000,
+        "text_align": "align--middle-center",
+        "text_color": "text--white",
+        "color_bg": "hero__content--transparent",
+        "width": "wrapper--none",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "section_richtext_Bbp66C": {
+      "type": "section-richtext",
+      "blocks": {
+        "kicker_9b8a6k": {
+          "type": "kicker",
+          "settings": {
+            "kicker": "",
+            "enable_line": false,
+            "text_size": 4
+          }
+        },
+        "heading_3VFbjp": {
+          "type": "heading",
+          "settings": {
+            "heading": "Proud pioneers of hair thickening technology",
+            "text_size": 7
+          }
+        },
+        "text_mceE4D": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Born in London’s prestigious Harley Street, Mane (UK) LTD started in the early 80s as a cosmetic surgery and hair transplant clinic operating in the cosmeceutical capital of the world. It was here that this family run business started to pioneer effective, at home solutions for an issue that many of us will face. Hair loss.</p><p>Mane Hair Thickening Spray was born as a result of a rather happy accident. Looking for a product to cover cosmetic scarring and give new hair a helping hand, the clever brains at Mane developed what is now known as Mane’s Hair Thickening Spray and Root Concealer. Although initially intended as an exclusive product for surgery clientele, the demand for the spray meant that it quickly became a product in its own right, thanks to its magical abilities to transform the appearance of thinning and fine hair through innovative use of micro-mineral technology. Making Mane both the original hair thickening spray and the original root concealer.</p><p>40 years later, the brand still remains family owned and operated, and now involves its third generation. Mane have introduced a whole range of affordable effective products, both aesthetic and topical, so that their game changing hair loss solutions can be enjoyed by all.</p><p>Now the cult British brand has made its way across the pond to satisfy many more hair thickening wants and needs in the USA.</p>",
+            "text_size": 4,
+            "text_columns": 1
+          }
+        }
+      },
+      "block_order": [
+        "kicker_9b8a6k",
+        "heading_3VFbjp",
+        "text_mceE4D"
+      ],
+      "settings": {
+        "align_text": "text-center",
+        "text_color": "text--neutral",
+        "bg": "palette--light bg--neutral",
+        "content_width": 800,
+        "width": "wrapper",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "section_double_7zntjV": {
+      "type": "section-double",
+      "blocks": {
+        "text_ydEnka": {
+          "type": "text",
+          "settings": {
+            "kicker": "MANE",
+            "title": "The World’s number one cosmetic hair thickener",
+            "text": "<p>For the last four decades, Mane has been happily used by countless customers who credit the products for restoring not only their hair, but their confidence too. Additionally, the brand is a staple tool in many a top hairstylist’s kit and used by celebrities for both every day and red carpet looks. Leading global publications, such as Daily Mail and Harper’s Bazaar, have sung the product’s praises and the spray itself has even had a few TV appearances. Mane’s ethos has always been to develop products that are readily available for everyone to use that bring effective, reliable and cost effective cosmetic solutions to people who are suffering from fine or thinning hair for various reasons.</p>",
+            "font_size": 3,
+            "text_columns": 1,
+            "align_text": "text-left",
+            "button_text": "",
+            "button_url": "",
+            "button_color": "btn--white",
+            "button_style": "btn-text-thick-line",
+            "text_color": "text--white",
+            "bg_color": ""
+          }
+        },
+        "image_iYCBLq": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/man-worried-for-alopecia-checking-hair-for-loss-2023-11-27-05-03-06-utc.webp",
+            "overlay_opacity": 20,
+            "overlay_color": "#000000",
+            "enable_overlay_text": false,
+            "kicker": "",
+            "title": "",
+            "richtext": "",
+            "text_align": "align--middle-center",
+            "text_color": "text--white",
+            "link_text": "",
+            "link": "",
+            "button_color": "btn--white",
+            "button_style": "btn"
+          }
+        }
+      },
+      "block_order": [
+        "text_ydEnka",
+        "image_iYCBLq"
+      ],
+      "settings": {
+        "height": "use_screen_one_half",
+        "brick_gutter": 0,
+        "borders": false,
+        "bg_color": "#000000",
+        "preload_image": false,
+        "width": "wrapper--none",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "section_logos_zJzkme": {
+      "type": "section-logos",
+      "blocks": {
+        "logo_image_y3Y6GE": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/logo_Mail_Onlne_8c959933-e332-48ad-84df-770080b8699b.png",
+            "link": "",
+            "new_tab": true,
+            "width": 140,
+            "spacing": 50
+          }
+        },
+        "logo_image_LJ9VUG": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/mane_company_logos_Good_Morning_Britain.png",
+            "link": "",
+            "new_tab": true,
+            "width": 140,
+            "spacing": 50
+          }
+        },
+        "logo_image_7AxzcM": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/mane_company_logos_Esquire.png",
+            "link": "",
+            "new_tab": true,
+            "width": 140,
+            "spacing": 50
+          }
+        },
+        "logo_image_FG69ft": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/logo_BBC_9f7a2d9c-4bbc-4c79-8013-77717096a40e.png",
+            "link": "",
+            "new_tab": true,
+            "width": 140,
+            "spacing": 50
+          }
+        },
+        "logo_image_p3HNBp": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/logo_itv_d3579382-0263-4eab-9c63-e00c0c519de2.png",
+            "link": "",
+            "new_tab": true,
+            "width": 140,
+            "spacing": 50
+          }
+        }
+      },
+      "block_order": [
+        "logo_image_y3Y6GE",
+        "logo_image_LJ9VUG",
+        "logo_image_7AxzcM",
+        "logo_image_FG69ft",
+        "logo_image_p3HNBp"
+      ],
+      "custom_css": [
+        ".mb-7 {margin-bottom: 0px !important;}"
+      ],
+      "settings": {
+        "title": "featured on",
+        "bg": "palette--light bg--neutral",
+        "enable_marquee": true,
+        "marquee_speed": 30,
+        "width": "wrapper--none",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "section_double_igT3zU": {
+      "type": "section-double",
+      "blocks": {
+        "image_zRBnm3": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/young-beautiful-woman-with-dark-skin-looking-into-2023-11-27-05-21-47-utc_72b24764-a126-4400-8531-1dcccc8c15ff.webp",
+            "overlay_opacity": 15,
+            "overlay_color": "#000000",
+            "enable_overlay_text": false,
+            "kicker": "",
+            "title": "",
+            "richtext": "",
+            "text_align": "align--middle-center",
+            "text_color": "text--white",
+            "link_text": "",
+            "link": "",
+            "button_color": "btn--white",
+            "button_style": "btn"
+          }
+        },
+        "text_kdN4bM": {
+          "type": "text",
+          "settings": {
+            "kicker": "",
+            "title": "Mane International throughout the years",
+            "text": "<p>In 2011, Mane Hair Thickening Fibres were introduced in response to high demand, offering a smart solution to instantly thicken hair. This innovative product quickly gained popularity among users seeking a quick and effective hair thickening treatment.<br/><br/>In 2017, the introduction of new technology paved the way for the development of an affordable Hair Thickening Shampoo. This product, designed to strengthen, fortify, and thicken hair with every wash, marked a significant advancement in hair care.<br/><br/>Jet-setting customers celebrated in 2011 when Mane launched a 100ml travel version of their flagship product, the Mane Hair Thickener. This convenient size catered to the needs of travelers, ensuring they could maintain their desired look on the go<br/><br/>Spring 2019 witnessed the debut of Mane Hair Thickening Conditioner, complementing the Mane Hair Thickening Shampoo perfectly. This dynamic duo offered users a comprehensive hair care regimen for achieving thicker, healthier-looking hair.<br/><br/>In the autumn of 2019, Mane introduced another travel-sized product to their lineup: the 100ml Seal and Control. This addition to the Mane Hair Travel pack provided users with a convenient option for maintaining their desired hairstyle while traveling.</p>",
+            "font_size": 5,
+            "text_columns": 1,
+            "align_text": "text-left",
+            "button_text": "",
+            "button_url": "",
+            "button_color": "btn--neutral",
+            "button_style": "btn-text-thick-line",
+            "text_color": "text--neutral",
+            "bg_color": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_zRBnm3",
+        "text_kdN4bM"
+      ],
+      "settings": {
+        "height": "use_screen_one_half",
+        "brick_gutter": 0,
+        "borders": false,
+        "bg_color": "#f7f5f4",
+        "preload_image": false,
+        "width": "wrapper--none",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    }
+  },
+  "order": [
+    "main",
+    "fdba1e3c-4ba6-455d-81d5-5e9e2e6ae39a",
+    "section_richtext_Bbp66C",
+    "section_double_7zntjV",
+    "section_logos_zJzkme",
+    "section_double_igT3zU"
+  ]
+}

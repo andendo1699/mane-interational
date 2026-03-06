@@ -1,0 +1,184 @@
+<!-- /snippets/header-block.liquid -->
+
+{% comment %}
+Header block content, used in both mobile header and desktop header.
+
+Accepts a block, returns the content to render for that block.
+Collection blocks will render multiple product-grid-item divs.
+
+Required params:
+* block: the block that should be rendered.
+
+{% render 'header-block', block: block %}
+
+{% endcomment %}
+
+{%- unless section.settings.full_width -%}
+  {%- assign section_width = 'wrapper' -%}
+{%- endunless -%}
+{%- assign mobile = mobile | default: false -%}
+{%- assign block_show = false -%}
+{%- assign column_count = column_count | at_most: 3 -%}
+{%- assign display = block.settings.display | default: 'all' -%}
+{%- if mobile and display != 'desktop' -%}
+  {%- assign block_show = true -%}
+{%- elsif mobile == false and display != 'mobile' -%}
+  {%- assign block_show = true -%}
+{%- endif -%}
+
+{%- unless block_show -%}
+  {%- continue -%}
+{%- endunless -%}
+
+{% case block.type %}
+  {% when 'image' %}
+    <div {{ block.shopify_attributes }}{% if block.settings.wide_element %} class="header__dropdown__element--wide"{% endif %}>
+      <div class="header__dropdown__image section--image {{ block.settings.button_style }}" data-header-image>
+        <div class="header__dropdown__image__holder">
+          {%- if block.settings.link != blank -%}<a href="{{ block.settings.link }}" class="link-over-image">{%- endif -%}
+          <div class="hero__content__wrapper align--middle-center">
+            <div class="backdrop--wide"
+              style="--bg: {{ block.settings.overlay_color }}; --opacity: {{ block.settings.overlay_opacity | times: 0.01 }};">
+              {% unless block.settings.title == '' %}
+                <h2 class="hero__title heading-size-7 {{ block.settings.title_color }}">
+                  {{ block.settings.title | escape }}
+                </h2>
+              {% endunless %}
+
+              {%- if block.settings.button_style == 'text-button' and block.settings.link_text != blank -%}
+                <span class="hero__btn btn btn--small {{ block.settings.button_color }}">
+                  {{ block.settings.link_text | escape }}
+                </span>
+              {%- endif -%}
+            </div>
+          </div>
+
+          {%- if block.settings.link != blank -%}</a>{%- endif -%}
+
+          {% assign image_column_count = column_count %}
+
+          {% if block.settings.wide_element %}
+            {% assign image_column_count = 2 %}
+          {% endif %}
+
+          {%- capture sizes -%}
+            {%- render 'image-grid-sizes',
+              columns_desktop: image_column_count,
+              columns_tablet: image_column_count,
+              columns_mobile: 1,
+              section_width: section_width
+            %}
+          {%- endcapture -%}
+
+          {%- render 'image',
+            cover: true
+            img_object: block.settings.image,
+            wh_ratio: block.settings.wh_ratio
+            sizes: sizes,
+            loading: 'lazy'
+          -%}
+
+          {%- if block.settings.button_style == 'is-on-image' and block.settings.link_text != blank -%}
+            <div class="header__dropdown__actions text-center">
+              <span class="text-btn-arrow-right {{ block.settings.button_color }}">
+                {{ block.settings.link_text | escape }}
+              </span>
+            </div>
+          {%- endif -%}
+        </div>
+
+        {%- if block.settings.button_style == 'is-below-image' and block.settings.link_text != blank -%}
+          <div class="header__dropdown__actions">
+            {%- if block.settings.link != blank -%}
+              <a href="{{ block.settings.link }}" class="text-btn-arrow-right {{ block.settings.button_color }}">
+                {{ block.settings.link_text | escape }}
+              </a>
+            {%- else -%}
+              <span class="text-btn-arrow-right {{ block.settings.button_color }}">
+                {{ block.settings.link_text | escape }}
+              </span>
+            {%- endif -%}
+          </div>
+        {%- endif -%}
+      </div>
+    </div>
+
+  {% when 'product' %}
+    {% assign product = all_products[block.settings.product] %}
+    <div {{ block.shopify_attributes }}{% if block.settings.wide_element %} class="header__dropdown__element--wide"{% endif %}>
+      {% if product.empty? %}
+        {% render 'onboarding-product-grid-item' %}
+      {% else %}
+        {% assign product_column_count = column_count %}
+
+        {% if block.settings.wide_element %}
+          {% assign product_column_count = 2 %}
+        {% endif %}
+
+        {%
+          render 'product-grid-item',
+            product: product,
+            columns_desktop: product_column_count,
+            columns_tablet: product_column_count,
+            columns_mobile: 1,
+            section_width: section_width
+        %}
+      {% endif %}
+    </div>
+
+  {% when 'collection' %}
+   {% if block.settings.show_left_content != blank %}
+  <div class="left__reviews_d">
+      <div class="inner_d">
+        {% if block.settings.show_reviews_star != blank %}
+          <div class="reviewsStars">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M19.947 7.17901C19.8842 6.99388 19.7685 6.83121 19.6142 6.71107C19.46 6.59094 19.2739 6.51861 19.079 6.50301L13.378 6.05001L10.911 0.589014C10.8325 0.413127 10.7047 0.263736 10.5431 0.158872C10.3815 0.0540081 10.193 -0.00184725 10.0004 -0.00195297C9.80771 -0.0020587 9.61916 0.0535897 9.45745 0.158276C9.29574 0.262963 9.16779 0.412213 9.08903 0.588015L6.62203 6.05001L0.921026 6.50301C0.729482 6.51819 0.546364 6.58822 0.393581 6.70475C0.240798 6.82127 0.124819 6.97934 0.0595194 7.16004C-0.00578038 7.34075 -0.0176359 7.53645 0.0253712 7.72372C0.0683784 7.91099 0.164427 8.0819 0.302026 8.21601L4.51503 12.323L3.02503 18.775C2.97978 18.9703 2.99428 19.1747 3.06665 19.3617C3.13901 19.5486 3.26589 19.7095 3.43083 19.8235C3.59577 19.9374 3.79115 19.9991 3.99161 20.0007C4.19208 20.0022 4.38837 19.9434 4.55503 19.832L10 16.202L15.445 19.832C15.6154 19.9451 15.8162 20.0033 16.0207 19.9988C16.2251 19.9944 16.4232 19.9274 16.5884 19.8069C16.7536 19.6865 16.878 19.5183 16.9448 19.3251C17.0116 19.1318 17.0176 18.9228 16.962 18.726L15.133 12.326L19.669 8.24401C19.966 7.97601 20.075 7.55801 19.947 7.17901Z" fill="white"/>
+              </svg>
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M19.947 7.17901C19.8842 6.99388 19.7685 6.83121 19.6142 6.71107C19.46 6.59094 19.2739 6.51861 19.079 6.50301L13.378 6.05001L10.911 0.589014C10.8325 0.413127 10.7047 0.263736 10.5431 0.158872C10.3815 0.0540081 10.193 -0.00184725 10.0004 -0.00195297C9.80771 -0.0020587 9.61916 0.0535897 9.45745 0.158276C9.29574 0.262963 9.16779 0.412213 9.08903 0.588015L6.62203 6.05001L0.921026 6.50301C0.729482 6.51819 0.546364 6.58822 0.393581 6.70475C0.240798 6.82127 0.124819 6.97934 0.0595194 7.16004C-0.00578038 7.34075 -0.0176359 7.53645 0.0253712 7.72372C0.0683784 7.91099 0.164427 8.0819 0.302026 8.21601L4.51503 12.323L3.02503 18.775C2.97978 18.9703 2.99428 19.1747 3.06665 19.3617C3.13901 19.5486 3.26589 19.7095 3.43083 19.8235C3.59577 19.9374 3.79115 19.9991 3.99161 20.0007C4.19208 20.0022 4.38837 19.9434 4.55503 19.832L10 16.202L15.445 19.832C15.6154 19.9451 15.8162 20.0033 16.0207 19.9988C16.2251 19.9944 16.4232 19.9274 16.5884 19.8069C16.7536 19.6865 16.878 19.5183 16.9448 19.3251C17.0116 19.1318 17.0176 18.9228 16.962 18.726L15.133 12.326L19.669 8.24401C19.966 7.97601 20.075 7.55801 19.947 7.17901Z" fill="white"/>
+              </svg>
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M19.947 7.17901C19.8842 6.99388 19.7685 6.83121 19.6142 6.71107C19.46 6.59094 19.2739 6.51861 19.079 6.50301L13.378 6.05001L10.911 0.589014C10.8325 0.413127 10.7047 0.263736 10.5431 0.158872C10.3815 0.0540081 10.193 -0.00184725 10.0004 -0.00195297C9.80771 -0.0020587 9.61916 0.0535897 9.45745 0.158276C9.29574 0.262963 9.16779 0.412213 9.08903 0.588015L6.62203 6.05001L0.921026 6.50301C0.729482 6.51819 0.546364 6.58822 0.393581 6.70475C0.240798 6.82127 0.124819 6.97934 0.0595194 7.16004C-0.00578038 7.34075 -0.0176359 7.53645 0.0253712 7.72372C0.0683784 7.91099 0.164427 8.0819 0.302026 8.21601L4.51503 12.323L3.02503 18.775C2.97978 18.9703 2.99428 19.1747 3.06665 19.3617C3.13901 19.5486 3.26589 19.7095 3.43083 19.8235C3.59577 19.9374 3.79115 19.9991 3.99161 20.0007C4.19208 20.0022 4.38837 19.9434 4.55503 19.832L10 16.202L15.445 19.832C15.6154 19.9451 15.8162 20.0033 16.0207 19.9988C16.2251 19.9944 16.4232 19.9274 16.5884 19.8069C16.7536 19.6865 16.878 19.5183 16.9448 19.3251C17.0116 19.1318 17.0176 18.9228 16.962 18.726L15.133 12.326L19.669 8.24401C19.966 7.97601 20.075 7.55801 19.947 7.17901Z" fill="white"/>
+              </svg>
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M19.947 7.17901C19.8842 6.99388 19.7685 6.83121 19.6142 6.71107C19.46 6.59094 19.2739 6.51861 19.079 6.50301L13.378 6.05001L10.911 0.589014C10.8325 0.413127 10.7047 0.263736 10.5431 0.158872C10.3815 0.0540081 10.193 -0.00184725 10.0004 -0.00195297C9.80771 -0.0020587 9.61916 0.0535897 9.45745 0.158276C9.29574 0.262963 9.16779 0.412213 9.08903 0.588015L6.62203 6.05001L0.921026 6.50301C0.729482 6.51819 0.546364 6.58822 0.393581 6.70475C0.240798 6.82127 0.124819 6.97934 0.0595194 7.16004C-0.00578038 7.34075 -0.0176359 7.53645 0.0253712 7.72372C0.0683784 7.91099 0.164427 8.0819 0.302026 8.21601L4.51503 12.323L3.02503 18.775C2.97978 18.9703 2.99428 19.1747 3.06665 19.3617C3.13901 19.5486 3.26589 19.7095 3.43083 19.8235C3.59577 19.9374 3.79115 19.9991 3.99161 20.0007C4.19208 20.0022 4.38837 19.9434 4.55503 19.832L10 16.202L15.445 19.832C15.6154 19.9451 15.8162 20.0033 16.0207 19.9988C16.2251 19.9944 16.4232 19.9274 16.5884 19.8069C16.7536 19.6865 16.878 19.5183 16.9448 19.3251C17.0116 19.1318 17.0176 18.9228 16.962 18.726L15.133 12.326L19.669 8.24401C19.966 7.97601 20.075 7.55801 19.947 7.17901Z" fill="white"/>
+              </svg>
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M19.947 7.17901C19.8842 6.99388 19.7685 6.83121 19.6142 6.71107C19.46 6.59094 19.2739 6.51861 19.079 6.50301L13.378 6.05001L10.911 0.589014C10.8325 0.413127 10.7047 0.263736 10.5431 0.158872C10.3815 0.0540081 10.193 -0.00184725 10.0004 -0.00195297C9.80771 -0.0020587 9.61916 0.0535897 9.45745 0.158276C9.29574 0.262963 9.16779 0.412213 9.08903 0.588015L6.62203 6.05001L0.921026 6.50301C0.729482 6.51819 0.546364 6.58822 0.393581 6.70475C0.240798 6.82127 0.124819 6.97934 0.0595194 7.16004C-0.00578038 7.34075 -0.0176359 7.53645 0.0253712 7.72372C0.0683784 7.91099 0.164427 8.0819 0.302026 8.21601L4.51503 12.323L3.02503 18.775C2.97978 18.9703 2.99428 19.1747 3.06665 19.3617C3.13901 19.5486 3.26589 19.7095 3.43083 19.8235C3.59577 19.9374 3.79115 19.9991 3.99161 20.0007C4.19208 20.0022 4.38837 19.9434 4.55503 19.832L10 16.202L15.445 19.832C15.6154 19.9451 15.8162 20.0033 16.0207 19.9988C16.2251 19.9944 16.4232 19.9274 16.5884 19.8069C16.7536 19.6865 16.878 19.5183 16.9448 19.3251C17.0116 19.1318 17.0176 18.9228 16.962 18.726L15.133 12.326L19.669 8.24401C19.966 7.97601 20.075 7.55801 19.947 7.17901Z" fill="white"/>
+              </svg>
+          </div>
+          {% endif %}
+          {% if block.settings.left_title != blank %}
+            <h3>{{ block.settings.left_title }}</h3>
+          {% endif %}
+          {% if block.settings.left_button_text != blank %}
+            <div class="action_btn">
+              <a href="{{ block.settings.left_button_link }}" class="btn btn--white">{{ block.settings.left_button_text }}</a>
+            </div>
+          {% endif %}
+      </div>
+  </div>
+  {% endif %}
+    {%- assign collection = collections[block.settings.collection] -%}
+    {% for product in collection.products limit: block.settings.limit %}
+      <div {{ block.shopify_attributes }}{% if block.settings.wide_element %} class="bb header__dropdown__element--wide"{% endif %}>
+        {% assign product_column_count = column_count %}
+
+        {% if block.settings.wide_element %}
+          {% assign product_column_count = 2 %}
+        {% endif %}
+
+        {%
+          render 'product-grid-item',
+            product: product,
+            columns_desktop: product_column_count,
+            columns_tablet: product_column_count,
+            columns_mobile: 1,
+            section_width: section_width
+        %}
+      </div>
+    {% else %}
+      {% render 'onboarding-product-grid-item', limit: block.settings.limit, block: block %}
+    {% endfor %}
+{% endcase %}
