@@ -160,8 +160,35 @@
 
               assign characters = block.settings.text | size
               assign justify_class = ''
-              if characters > 400 and block.settings.align_text == 'text-center' and block.settings.text_columns > 1
-                assign justify_class = 'text-justify'
+              if characters > 400 and block.settings.align_text_mobile == 'text-center' and block.settings.text_columns > 1
+                assign justify_class_mobile = 'text-justify'
+              endif
+              if characters > 400 and block.settings.align_text == 'md:text-center' and block.settings.text_columns > 1
+                assign justify_class = 'md:text-justify'
+              endif
+
+              if block.settings.align_text_mobile == 'text-center'
+                assign justify_content_class_mobile = 'justify-center'
+              endif
+
+              if block.settings.align_text == 'md:text-center'
+                assign justify_content_class = 'md:justify-center'
+              endif
+
+              if block.settings.align_text_mobile == 'text-left'
+                assign justify_content_class_mobile = 'flex-start'
+              endif
+
+              if block.settings.align_text == 'md:text-left'
+                assign justify_content_class = 'md:flex-start'
+              endif
+
+              if block.settings.align_text_mobile == 'text-right'
+                assign justify_content_class_mobile = 'flex-end'
+              endif
+
+              if block.settings.align_text == 'md:text-right'
+                assign justify_content_class = 'md:flex-end'
               endif
 
               assign bg_color = block.settings.bg_color
@@ -173,7 +200,7 @@
             <div class="brick__block" data-prevent-transparent-header {{ block.shopify_attributes }}>
               <div class="brick__block__text {{ transparent_spacing_class }} {{ block.settings.text_color }}" data-overflow-frame style="--bg: {{ bg_color }};">
                 <div class="brick__block__text__inner">
-                  <div class="text__standard {{ block.settings.align_text }}" data-overflow-content>
+                  <div class="text__standard {{ block.settings.align_text_mobile }} {{ block.settings.align_text }}" data-overflow-content>
                     {% assign text_size_class = block.settings.font_size | prepend: 'body-size-' %}
 
                     {% if block.settings.kicker != blank %}
@@ -194,9 +221,25 @@
                       </h2>
                     {% endif %}
 
+                    {% if block.settings.sub_title != blank %}
+                      <p class="standard__sub_heading">
+                        {{ block.settings.sub_title }}
+                      </p>
+                    {% endif %}
+
+                    {% if block.settings.star_count > 0 %}
+                      <div class="standard__stars {{ justify_content_class_mobile }} {{ justify_content_class }}" style="--star-color: {{ block.settings.star_color }}; display: flex; gap: 2px;">
+                        {% for i in (1..block.settings.star_count) %}
+                          <svg width="20" height="20" viewBox="0 0 24 24" fill="var(--star-color, #FFD700)" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                          </svg>
+                        {% endfor %}
+                      </div>
+                    {% endif %}
+
                     {% if block.settings.text != blank %}
                       {% assign text_columns_class = block.settings.text_columns | prepend: 'columns--' %}
-                      <div class="rte {{ text_size_class }} {{ text_columns_class }} {{ justify_class }}"
+                      <div class="rte {{ text_size_class }} {{ text_columns_class }} {{ justify_class_mobile }} {{ justify_class }}"
                         data-aos="hero"
                         data-aos-anchor="{{ animation_anchor }}"
                         data-aos-order="3">
@@ -210,6 +253,125 @@
                         data-aos="hero"
                         data-aos-anchor="{{ animation_anchor }}"
                         data-aos-order="4">
+                        {{ block.settings.button_text }}
+                      </a>
+                    {% endif %}
+
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          {% when 'text_2' %}
+            {%- liquid
+              assign bg_color_2 = block.settings.bg_color
+              assign transparent_spacing_class_2 = ""
+              if bg_color_2 == 'rgba(0,0,0,0)' or bg_color_2 == blank
+                assign transparent_spacing_class_2 = "brick__block__text--transparent"
+              endif
+            -%}
+            <div class="brick__block" data-prevent-transparent-header {{ block.shopify_attributes }}>
+              <div class="brick__block__text {{ transparent_spacing_class_2 }} {{ block.settings.text_color }}" data-overflow-frame style="--bg: {{ bg_color_2 }};">
+                <div class="brick__block__text__inner">
+                  <div class="text__standard {{ block.settings.align_text_mobile }} {{ block.settings.align_text }}" data-overflow-content>
+
+                    {% if block.settings.title != blank %}
+                      <h2 class="standard__heading heading-size-{{ block.settings.heading_size }}"
+                        data-aos="hero"
+                        data-aos-anchor="{{ animation_anchor }}"
+                        data-aos-order="1">
+                        {{ block.settings.title }}
+                      </h2>
+                    {% endif %}
+
+                    {% if block.settings.sub_title != blank %}
+                      <p class="standard__sub_heading" style="margin-bottom: 16px;">
+                        {{ block.settings.sub_title }}
+                      </p>
+                    {% endif %}
+
+                    {%- comment -%} Social proof card {%- endcomment -%}
+                    {% if block.settings.show_social_proof %}
+                      <div style="
+                        display: inline-flex;
+                        align-items: center;
+                        gap: 12px;
+                        background: {{ block.settings.card_bg_color }};
+                        border-radius: {{ block.settings.card_border_radius }}px;
+                        padding: {{ block.settings.card_padding_y }}px {{ block.settings.card_padding_x }}px;
+                        {% if block.settings.card_shadow %}box-shadow: 0 2px 12px rgba(0,0,0,0.08);{% endif %}
+                        flex-wrap: wrap;
+                      "
+                        data-aos="hero"
+                        data-aos-anchor="{{ animation_anchor }}"
+                        data-aos-order="2">
+
+                        {%- comment -%} Avatars {%- endcomment -%}
+                        {% if block.settings.show_avatars %}
+                          <div style="display: flex; margin-right: 4px;">
+                            {% if block.settings.avatar_1 != blank %}
+                              <div style="width: {{ block.settings.avatar_size }}px; height: {{ block.settings.avatar_size }}px; border-radius: 50%; overflow: hidden; border: 2px solid {{ block.settings.card_bg_color }}; margin-right: -10px; position: relative; z-index: 5;">
+                                {{ block.settings.avatar_1 | image_url: width: 100 | image_tag: loading: 'lazy', style: 'width:100%;height:100%;object-fit:cover;' }}
+                              </div>
+                            {% endif %}
+                            {% if block.settings.avatar_2 != blank %}
+                              <div style="width: {{ block.settings.avatar_size }}px; height: {{ block.settings.avatar_size }}px; border-radius: 50%; overflow: hidden; border: 2px solid {{ block.settings.card_bg_color }}; margin-right: -10px; position: relative; z-index: 4;">
+                                {{ block.settings.avatar_2 | image_url: width: 100 | image_tag: loading: 'lazy', style: 'width:100%;height:100%;object-fit:cover;' }}
+                              </div>
+                            {% endif %}
+                            {% if block.settings.avatar_3 != blank %}
+                              <div style="width: {{ block.settings.avatar_size }}px; height: {{ block.settings.avatar_size }}px; border-radius: 50%; overflow: hidden; border: 2px solid {{ block.settings.card_bg_color }}; margin-right: -10px; position: relative; z-index: 3;">
+                                {{ block.settings.avatar_3 | image_url: width: 100 | image_tag: loading: 'lazy', style: 'width:100%;height:100%;object-fit:cover;' }}
+                              </div>
+                            {% endif %}
+                            {% if block.settings.avatar_4 != blank %}
+                              <div style="width: {{ block.settings.avatar_size }}px; height: {{ block.settings.avatar_size }}px; border-radius: 50%; overflow: hidden; border: 2px solid {{ block.settings.card_bg_color }}; margin-right: -10px; position: relative; z-index: 2;">
+                                {{ block.settings.avatar_4 | image_url: width: 100 | image_tag: loading: 'lazy', style: 'width:100%;height:100%;object-fit:cover;' }}
+                              </div>
+                            {% endif %}
+                            {% if block.settings.avatar_5 != blank %}
+                              <div style="width: {{ block.settings.avatar_size }}px; height: {{ block.settings.avatar_size }}px; border-radius: 50%; overflow: hidden; border: 2px solid {{ block.settings.card_bg_color }}; position: relative; z-index: 1;">
+                                {{ block.settings.avatar_5 | image_url: width: 100 | image_tag: loading: 'lazy', style: 'width:100%;height:100%;object-fit:cover;' }}
+                              </div>
+                            {% endif %}
+                          </div>
+                        {% endif %}
+
+                        {%- comment -%} Stars {%- endcomment -%}
+                        {% if block.settings.star_count > 0 %}
+                          <div style="display: flex; gap: 3px; align-items: center;">
+                            {% for i in (1..block.settings.star_count) %}
+                              <svg width="{{ block.settings.star_size }}" height="{{ block.settings.star_size }}" viewBox="0 0 24 24" fill="{{ block.settings.star_color }}" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                              </svg>
+                            {% endfor %}
+                          </div>
+                        {% endif %}
+
+                        {%- comment -%} Caption inside the card {%- endcomment -%}
+                        {% if block.settings.caption != blank %}
+                          <p style="margin: 0; font-size: 13px; opacity: 0.7; width: 100%;">
+                            {{ block.settings.caption }}
+                          </p>
+                        {% endif %}
+                      </div>
+                    {% endif %}
+
+                    {% if block.settings.text != blank %}
+                      <div class="rte body-size-{{ block.settings.font_size }}"
+                        data-aos="hero"
+                        data-aos-anchor="{{ animation_anchor }}"
+                        data-aos-order="4">
+                        {{ block.settings.text }}
+                      </div>
+                    {% endif %}
+
+                    {% if block.settings.button_text != blank %}
+                      <a href="{{ block.settings.button_url }}"
+                        class="standard__cta {{ block.settings.button_style }} {{ block.settings.button_color }}"
+                        data-aos="hero"
+                        data-aos-anchor="{{ animation_anchor }}"
+                        data-aos-order="5">
                         {{ block.settings.button_text }}
                       </a>
                     {% endif %}
@@ -235,7 +397,7 @@
             <div class="brick__block {{ dark_class }}" data-prevent-transparent-header {{ block.shopify_attributes }}>
               <div class="brick__block__text {{ block.settings.text_color }}" data-overflow-frame style="--bg: {{ block.settings.bg_color }};">
                 <div class="brick__block__text__inner">
-                  <div class="text__standard {{ block.settings.align_text }}" data-overflow-content>
+                  <div class="text__standard {{ block.settings.align_text_mobile }} {{ block.settings.align_text }}" data-overflow-content>
 
                     {% if block.settings.kicker != blank %}
                       <p class="standard__kicker {{ kicker_line_class }}"
@@ -395,7 +557,7 @@
             <div class="brick__block {{ dark_class }}" data-prevent-transparent-header {{ block.shopify_attributes }}>
               <div class="brick__block__text {{ block.settings.text_color }}" data-overflow-frame style="--bg: {{ block.settings.bg_color }};">
                 <div class="brick__block__product__inner">
-                  <div class="text__standard {{ block.settings.align_text }}" data-overflow-content>
+                  <div class="text__standard {{ block.settings.align_text_mobile }} {{ block.settings.align_text }}" data-overflow-content>
                     {% if block.settings.kicker != blank %}
                       <p class="standard__kicker {{ kicker_line_class }}"
                         data-aos="hero"
@@ -408,7 +570,7 @@
                     <div class="brick__product {{ dark_class_accent }}" style="--bg-accent: {{ block.settings.bg_accent }};">
                       {%- assign product = all_products[block.settings.product] -%}
                       {% if product != blank %}
-                        {% render 'product-grid-item', product: product, text_align: block.settings.align_text, badge_string: block.settings.badge_string %}
+                        {% render 'product-grid-item', product: product, text_align_mobile: block.settings.align_text_mobile, text_align: block.settings.align_text, badge_string: block.settings.badge_string %}
                       {% else %}
                         {% render 'onboarding-product-grid-item' %}
                       {% endif %}
@@ -442,7 +604,7 @@
             <div class="brick__block {{ dark_class }}" data-prevent-transparent-header {{ block.shopify_attributes }}>
               <div class="brick__block__text brick__block__text--slider {{ block.settings.text_color }}" data-overflow-frame style="--bg: {{ block.settings.bg_color }}; --bg-accent: {{ block.settings.bg_accent }};">
                 <div class="brick__block__product__inner">
-                  <div class="text__standard {{ block.settings.align_text }}" data-overflow-content>
+                  <div class="text__standard {{ block.settings.align_text_mobile }} {{ block.settings.align_text }}" data-overflow-content>
                     {% if block.settings.kicker != blank %}
                       <p class="standard__kicker {{ kicker_line_class }}"
                         data-aos="hero"
@@ -458,7 +620,7 @@
                       data-custom-scrollbar-items>
                       {% for product in featured_collection.products limit: 8 %}
                         <div class="brick__product {{ dark_class_accent }}" style="--bg-accent: {{ block.settings.bg_accent }};">
-                          {% render 'product-grid-item', product: product, text_align: block.settings.align_text, badge_string: block.settings.badge_string %}
+                          {% render 'product-grid-item', product: product, text_align_mobile: block.settings.align_text_mobile, text_align: block.settings.align_text, badge_string: block.settings.badge_string %}
                         </div>
                       {% else %}
                         {% render 'onboarding-product-grid-item', limit: 3, wrap: 'brick__product' %}
@@ -477,7 +639,7 @@
             <div class="brick__block" data-prevent-transparent-header {{ block.shopify_attributes }}>
               <div class="brick__block__text brick__block__text--article {{ block.settings.text_color }} {{ block.settings.placement_text }}" data-overflow-frame style="--bg: {{ block.settings.bg_color }};">
                 <div class="brick__block__text__inner">
-                  <div class="text__standard {{ block.settings.align_text }}" data-overflow-content>
+                  <div class="text__standard {{ block.settings.align_text_mobile }} {{ block.settings.align_text }}" data-overflow-content>
                     {%- assign block_article = block.settings.article -%}
                     {%- assign elements_counter = 0 -%}
                     {%- assign show_tag = false -%}
@@ -864,6 +1026,27 @@
         "label": "Title"
       },
       {
+        "type": "text",
+        "id": "sub_title",
+        "label": "Sub title"
+      },
+      {
+        "type": "range",
+        "id": "star_count",
+        "label": "Stars",
+        "min": 0,
+        "max": 5,
+        "step": 1,
+        "default": 0,
+        "info": "Set to 0 to hide stars"
+      },
+      {
+        "type": "color",
+        "id": "star_color",
+        "label": "Star color",
+        "default": "#FFD700"
+      },
+      {
         "type": "richtext",
         "id": "text",
         "label": "Text",
@@ -891,8 +1074,19 @@
       {
         "type": "select",
         "id": "align_text",
-        "label": "Text alignment",
-        "default": "text-left",
+        "label": "Text alignment desktop",
+        "default": "md:text-left",
+        "options": [
+          { "value": "md:text-left","label": "Left" },
+          { "value": "md:text-center","label": "Centered" },
+          { "value": "md:text-right","label": "Right" }
+        ]
+      },
+      {
+        "type": "select",
+        "id": "align_text_mobile",
+        "label": "Text alignment mobile",
+        "default": "text-center",
         "options": [
           { "value": "text-left","label": "Left" },
           { "value": "text-center","label": "Centered" },
@@ -958,6 +1152,267 @@
           { "value": "text--invert", "label": "Inverted text color"},
           { "value": "text--bright--primary", "label": "Primary bright accent"},
           { "value": "text--bright--secondary", "label": "Secondary bright accent"}
+        ]
+      },
+      {
+        "type": "color",
+        "id": "bg_color",
+        "label": "Background"
+      }
+    ]
+  },
+  {
+    "type": "text_2",
+    "name": "Social proof text",
+    "settings": [
+      {
+        "type": "text",
+        "id": "title",
+        "label": "Heading",
+        "default": "32,000+"
+      },
+      {
+        "type": "range",
+        "id": "heading_size",
+        "label": "Heading size",
+        "min": 1,
+        "max": 15,
+        "step": 1,
+        "default": 10
+      },
+      {
+        "type": "text",
+        "id": "sub_title",
+        "label": "Subheading",
+        "default": "Real Results, Real Guys"
+      },
+      {
+        "type": "richtext",
+        "id": "text",
+        "label": "Text"
+      },
+      {
+        "type": "range",
+        "id": "font_size",
+        "label": "Text size",
+        "min": 1,
+        "max": 10,
+        "step": 1,
+        "default": 5
+      },
+      {
+        "type": "header",
+        "content": "Social proof card"
+      },
+      {
+        "type": "checkbox",
+        "id": "show_social_proof",
+        "label": "Show social proof card",
+        "default": true
+      },
+      {
+        "type": "range",
+        "id": "star_count",
+        "label": "Stars",
+        "min": 0,
+        "max": 5,
+        "step": 1,
+        "default": 5
+      },
+      {
+        "type": "color",
+        "id": "star_color",
+        "label": "Star color",
+        "default": "#00C853"
+      },
+      {
+        "type": "range",
+        "id": "star_size",
+        "label": "Star size",
+        "min": 14,
+        "max": 32,
+        "step": 2,
+        "unit": "px",
+        "default": 22
+      },
+      {
+        "type": "text",
+        "id": "caption",
+        "label": "Caption",
+        "default": "*Rating is verified by real users only"
+      },
+      {
+        "type": "header",
+        "content": "Avatars"
+      },
+      {
+        "type": "checkbox",
+        "id": "show_avatars",
+        "label": "Show avatars",
+        "default": true
+      },
+      {
+        "type": "range",
+        "id": "avatar_size",
+        "label": "Avatar size",
+        "min": 28,
+        "max": 56,
+        "step": 4,
+        "unit": "px",
+        "default": 40
+      },
+      {
+        "type": "image_picker",
+        "id": "avatar_1",
+        "label": "Avatar 1"
+      },
+      {
+        "type": "image_picker",
+        "id": "avatar_2",
+        "label": "Avatar 2"
+      },
+      {
+        "type": "image_picker",
+        "id": "avatar_3",
+        "label": "Avatar 3"
+      },
+      {
+        "type": "image_picker",
+        "id": "avatar_4",
+        "label": "Avatar 4"
+      },
+      {
+        "type": "image_picker",
+        "id": "avatar_5",
+        "label": "Avatar 5"
+      },
+      {
+        "type": "header",
+        "content": "Card style"
+      },
+      {
+        "type": "color",
+        "id": "card_bg_color",
+        "label": "Card background",
+        "default": "#ffffff"
+      },
+      {
+        "type": "range",
+        "id": "card_border_radius",
+        "label": "Card border radius",
+        "min": 0,
+        "max": 40,
+        "step": 2,
+        "unit": "px",
+        "default": 30
+      },
+      {
+        "type": "range",
+        "id": "card_padding_x",
+        "label": "Card padding horizontal",
+        "min": 8,
+        "max": 40,
+        "step": 4,
+        "unit": "px",
+        "default": 20
+      },
+      {
+        "type": "range",
+        "id": "card_padding_y",
+        "label": "Card padding vertical",
+        "min": 8,
+        "max": 40,
+        "step": 4,
+        "unit": "px",
+        "default": 12
+      },
+      {
+        "type": "checkbox",
+        "id": "card_shadow",
+        "label": "Card shadow",
+        "default": true
+      },
+      {
+        "type": "header",
+        "content": "Button"
+      },
+      {
+        "type": "text",
+        "id": "button_text",
+        "label": "Text"
+      },
+      {
+        "type": "url",
+        "id": "button_url",
+        "label": "Link"
+      },
+      {
+        "type": "select",
+        "id": "button_color",
+        "label": "Color",
+        "default": "btn--neutral",
+        "options": [
+          { "value": "btn--primary", "label": "Bright accent" },
+          { "value": "btn--secondary", "label": "Secondary accent" },
+          { "value": "btn--neutral", "label": "Text color" },
+          { "value": "btn--black", "label": "Black" },
+          { "value": "btn--white", "label": "White" }
+        ]
+      },
+      {
+        "type": "select",
+        "id": "button_style",
+        "label": "Button style",
+        "default": "btn-text-thick-line",
+        "options": [
+          { "value": "btn-text-thick-line", "label": "Capitalized text" },
+          { "value": "btn btn--long", "label": "Solid button" },
+          { "value": "btn--soft btn--long", "label": "Soft button" },
+          { "value": "btn--outline btn--long", "label": "Outlined button" }
+        ]
+      },
+      {
+        "type": "header",
+        "content": "Layout"
+      },
+      {
+        "type": "select",
+        "id": "align_text",
+        "label": "Text alignment desktop",
+        "default": "md:text-left",
+        "options": [
+          { "value": "md:text-left", "label": "Left" },
+          { "value": "md:text-center", "label": "Centered" },
+          { "value": "md:text-right", "label": "Right" }
+        ]
+      },
+      {
+        "type": "select",
+        "id": "align_text_mobile",
+        "label": "Text alignment mobile",
+        "default": "text-center",
+        "options": [
+          { "value": "text-left", "label": "Left" },
+          { "value": "text-center", "label": "Centered" },
+          { "value": "text-right", "label": "Right" }
+        ]
+      },
+      {
+        "type": "select",
+        "id": "text_color",
+        "label": "Text color",
+        "default": "text--neutral",
+        "options": [
+          { "value": "text--neutral", "label": "Normal text" },
+          { "value": "text--white", "label": "White" },
+          { "value": "text--primary", "label": "Primary accent" },
+          { "value": "text--secondary", "label": "Secondary accent" },
+          { "value": "text--black", "label": "Black" },
+          { "value": "text--invert--primary", "label": "Primary dark accent" },
+          { "value": "text--invert--secondary", "label": "Secondary dark accent" },
+          { "value": "text--invert", "label": "Inverted text color" },
+          { "value": "text--bright--primary", "label": "Primary bright accent" },
+          { "value": "text--bright--secondary", "label": "Secondary bright accent" }
         ]
       },
       {

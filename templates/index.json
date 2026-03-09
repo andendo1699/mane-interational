@@ -493,10 +493,14 @@
           "settings": {
             "kicker": "SIMPLY AMAZING",
             "title": "",
+            "sub_title": "",
+            "star_count": 0,
+            "star_color": "#ffd700",
             "text": "<p>I have been a valued customer of yours for several years now, and want to say how wonderfully impressed I am with your cover up thickening spray.</p><p>It has been a god send for a self conscious guy like myself who was devastated when my hair started thinning on top from the age of 25.</p><p>Now at 47 my hair has become even more thinner so your product continues to work wonders.</p>",
             "font_size": 3,
             "text_columns": 1,
-            "align_text": "text-left",
+            "align_text": "md:text-left",
+            "align_text_mobile": "text-center",
             "button_text": "SEE MORE",
             "button_url": "shopify://pages/before-after",
             "button_color": "btn--white",
@@ -571,6 +575,68 @@
         "enable_scroll_mobile": false,
         "grid_small": 1.2,
         "width": "wrapper--full",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "section_double_3pMAHp": {
+      "type": "section-double",
+      "blocks": {
+        "image_zdtWnB": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/6_95d2534f-1400-432a-aa93-fb5600c303c3.webp",
+            "image_fit": "cover",
+            "border_radius": 0,
+            "disable_parallax": false,
+            "overlay_opacity": 15,
+            "overlay_color": "#000000",
+            "enable_overlay_text": false,
+            "kicker": "",
+            "title": "",
+            "richtext": "",
+            "text_align": "align--middle-center",
+            "text_color": "text--white",
+            "link_text": "",
+            "link": "",
+            "button_color": "btn--white",
+            "button_style": "btn"
+          }
+        },
+        "text_pyaAjN": {
+          "type": "text",
+          "settings": {
+            "kicker": "",
+            "title": "Marco D'Angelo",
+            "sub_title": "This is sub",
+            "star_count": 5,
+            "star_color": "#ffd700",
+            "text": "<p>12 years cutting hair. Hairo looks more natural than expensive transplants. Now I recommend it over costly procedures. Game changer for my older clients.</p>",
+            "font_size": 5,
+            "text_columns": 1,
+            "align_text": "md:text-left",
+            "align_text_mobile": "text-center",
+            "button_text": "Shop Now",
+            "button_url": "",
+            "button_color": "btn--neutral",
+            "button_style": "btn btn--long",
+            "text_color": "text--neutral",
+            "bg_color": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_zdtWnB",
+        "text_pyaAjN"
+      ],
+      "name": "Image with text",
+      "settings": {
+        "height": "use_screen_one_half",
+        "brick_gutter": 0,
+        "borders": false,
+        "bg_color": "#ffffff",
+        "preload_image": false,
+        "width": "wrapper",
         "padding_top": 36,
         "padding_bottom": 36
       }
@@ -695,6 +761,329 @@
         "padding_top": 36,
         "padding_bottom": 36
       }
+    },
+    "section_richtext_tGP4TA": {
+      "type": "section-richtext",
+      "blocks": {
+        "heading_Vricy3": {
+          "type": "heading",
+          "settings": {
+            "heading": "<p>Approved by 300+ <em>professional barbers</em> across the US & UK</p>",
+            "text_size": 8,
+            "heading_highlight_type": "stroke",
+            "heading_highlight_color": "#3d5aff",
+            "heading_highlight_text_color": "#3d5afe"
+          }
+        }
+      },
+      "block_order": [
+        "heading_Vricy3"
+      ],
+      "name": "Rich text",
+      "settings": {
+        "align_text": "text-center",
+        "text_color": "text--neutral",
+        "bg": "palette--light bg--neutral",
+        "content_width": 2000,
+        "width": "wrapper",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "section_columns_iLtYPJ": {
+      "type": "section-columns",
+      "blocks": {
+        "text_block_UbjQm4": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "shape_class": "",
+            "title": "<p>Feature images or videos</p>",
+            "sub_title": "2555",
+            "star_count": 5,
+            "star_color": "#ffd700",
+            "text": "<p>Add a video popup link to show a play button.  Share blog posts, products, or promotions with your customers. Use this text to describe products, share details on availability and style, or as a space to display recent reviews or FAQs.</p>",
+            "button_label": "",
+            "button_link": "",
+            "button_color": "btn--neutral",
+            "button_style": "btn--soft",
+            "enable_video": false,
+            "video_link": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+            "video_button_color": "text--white"
+          }
+        },
+        "text_block_TWz6CL": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "shape_class": "",
+            "title": "<p>Feature images or videos</p>",
+            "sub_title": "",
+            "star_count": 0,
+            "star_color": "#ffd700",
+            "text": "<p>Add a video popup link to show a play button.  Share blog posts, products, or promotions with your customers. Use this text to describe products, share details on availability and style, or as a space to display recent reviews or FAQs.</p>",
+            "button_label": "",
+            "button_link": "",
+            "button_color": "btn--neutral",
+            "button_style": "btn--soft",
+            "enable_video": false,
+            "video_link": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+            "video_button_color": "text--white"
+          }
+        },
+        "text_block_pUeFmc": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "shape_class": "",
+            "title": "<p>Feature images or videos</p>",
+            "sub_title": "",
+            "star_count": 0,
+            "star_color": "#ffd700",
+            "text": "<p>Add a video popup link to show a play button.  Share blog posts, products, or promotions with your customers. Use this text to describe products, share details on availability and style, or as a space to display recent reviews or FAQs.</p>",
+            "button_label": "",
+            "button_link": "",
+            "button_color": "btn--neutral",
+            "button_style": "btn--soft",
+            "enable_video": false,
+            "video_link": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+            "video_button_color": "text--white"
+          }
+        }
+      },
+      "block_order": [
+        "text_block_UbjQm4",
+        "text_block_TWz6CL",
+        "text_block_pUeFmc"
+      ],
+      "name": "Text columns with images",
+      "settings": {
+        "title": "",
+        "bg": "palette--light bg--neutral",
+        "align_text": "text-left",
+        "scale_image": true,
+        "wh_ratio": 1,
+        "grid_large": 3,
+        "grid_medium": 3,
+        "grid_mobile": 1.2,
+        "progress_bar_mobile": true,
+        "width": "wrapper",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "section_double_XUHGAE": {
+      "type": "section-double",
+      "blocks": {
+        "image_4zB3WW": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/AD_1.png",
+            "image_fit": "cover",
+            "border_radius": 0,
+            "disable_parallax": false,
+            "overlay_opacity": 15,
+            "overlay_color": "#000000",
+            "enable_overlay_text": false,
+            "kicker": "",
+            "title": "",
+            "richtext": "",
+            "text_align": "align--middle-center",
+            "text_color": "text--white",
+            "link_text": "Shop Now",
+            "link": "",
+            "button_color": "btn--white",
+            "button_style": "btn"
+          }
+        },
+        "text_2_JVfxBN": {
+          "type": "text_2",
+          "settings": {
+            "title": "32,000+",
+            "heading_size": 13,
+            "sub_title": "Real Results, Real Guys",
+            "text": "",
+            "font_size": 5,
+            "show_social_proof": true,
+            "star_count": 5,
+            "star_color": "#00c853",
+            "star_size": 22,
+            "caption": "*Rating is verified by real users only",
+            "show_avatars": true,
+            "avatar_size": 40,
+            "avatar_1": "shopify://shop_images/75b5c05c-f333-4ac2-8e4d-6ca253416d14_1200x_6d67fabf-96d2-40f8-bd45-b1b252295811.webp",
+            "avatar_2": "shopify://shop_images/d9e430b1-f12a-4808-aba8-2dd2ebd06a2b_1200x_8d3b0e6c-019e-4360-be55-ac4560879202.webp",
+            "avatar_3": "shopify://shop_images/HAIRO_NEW_SHOOT_8_1200x_08486847-b55a-4350-8807-45324a1deb87.webp",
+            "avatar_4": "shopify://shop_images/Gemini_Generated_Image_ht5kw4ht5kw4ht5k_1200x_ed9e70e4-0e6d-4f53-9e43-a51f0b2cd0e4.webp",
+            "avatar_5": "shopify://shop_images/d9e430b1-f12a-4808-aba8-2dd2ebd06a2b_1200x_92eef861-3a66-4016-809c-26974ae04624.webp",
+            "card_bg_color": "#ffffff",
+            "card_border_radius": 30,
+            "card_padding_x": 20,
+            "card_padding_y": 12,
+            "card_shadow": true,
+            "button_text": "",
+            "button_url": "",
+            "button_color": "btn--neutral",
+            "button_style": "btn-text-thick-line",
+            "align_text": "md:text-left",
+            "align_text_mobile": "text-center",
+            "text_color": "text--neutral",
+            "bg_color": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_4zB3WW",
+        "text_2_JVfxBN"
+      ],
+      "name": "Image with text",
+      "settings": {
+        "height": "use_screen_one_half",
+        "brick_gutter": 0,
+        "borders": false,
+        "bg_color": "#ffffff",
+        "preload_image": false,
+        "width": "wrapper",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "section_image_slider_7pExc6": {
+      "type": "section-image-slider",
+      "blocks": {
+        "slide_W8jwVk": {
+          "type": "slide",
+          "settings": {
+            "image_1": "shopify://shop_images/6_95d2534f-1400-432a-aa93-fb5600c303c3.webp",
+            "label_1": "Before",
+            "image_2": "shopify://shop_images/7_5d0800cf-21c2-4cc2-91cc-091cacb8bc03.webp",
+            "label_2": "After",
+            "review_text": "\"I've always been very self conscious about my hair. These are my personal results which are amazing! I've regained lot of confidence thanks to HAIRO\"",
+            "author": "Dave",
+            "show_verified": true
+          }
+        },
+        "slide_V6aR4y": {
+          "type": "slide",
+          "settings": {
+            "label_1": "Before",
+            "label_2": "After",
+            "review_text": "\"I've always been very self conscious about my hair. These are my personal results which are amazing! I've regained lot of confidence thanks to HAIRO\"",
+            "author": "Dave",
+            "show_verified": true
+          }
+        },
+        "slide_TqmDGr": {
+          "type": "slide",
+          "settings": {
+            "label_1": "Before",
+            "label_2": "After",
+            "review_text": "\"I've always been very self conscious about my hair. These are my personal results which are amazing! I've regained lot of confidence thanks to HAIRO\"",
+            "author": "Dave",
+            "show_verified": true
+          }
+        },
+        "slide_d9GA3W": {
+          "type": "slide",
+          "settings": {
+            "label_1": "Before",
+            "label_2": "After",
+            "review_text": "\"I've always been very self conscious about my hair. These are my personal results which are amazing! I've regained lot of confidence thanks to HAIRO\"",
+            "author": "Dave",
+            "show_verified": true
+          }
+        }
+      },
+      "block_order": [
+        "slide_W8jwVk",
+        "slide_V6aR4y",
+        "slide_TqmDGr",
+        "slide_d9GA3W"
+      ],
+      "name": "Image slider",
+      "settings": {
+        "title": "98% of our customers notice a difference immediately!",
+        "heading_size": 8,
+        "align_heading": "text-left",
+        "grid_large": 3,
+        "grid_medium": 2,
+        "grid_mobile": 1.2,
+        "progress_bar": "both",
+        "card_bg_color": "#ffffff",
+        "card_border_radius": 12,
+        "label_bg_color": "#ffffff",
+        "label_text_color": "#000000",
+        "verified_text": "Verified review",
+        "verified_star_color": "#3b5998",
+        "arrow_bg_color": "#1a1a2e",
+        "arrow_icon_color": "#ffffff",
+        "arrow_size": 48,
+        "bg": "palette--light bg--neutral",
+        "width": "wrapper",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "section_video_slider_9nhtee": {
+      "type": "section-video-slider",
+      "blocks": {
+        "video_kzTiX7": {
+          "type": "video",
+          "settings": {
+            "video": "shopify://files/videos/Mane Hair Touch Up video for Beards.mp4"
+          }
+        },
+        "video_8zNVAA": {
+          "type": "video",
+          "settings": {
+            "video": "shopify://files/videos/Mane Hair Touch Up Video.mp4"
+          }
+        },
+        "video_RiGHnW": {
+          "type": "video",
+          "settings": {
+            "video": "shopify://files/videos/Mane Hair Touch Up video for Beards.mp4"
+          }
+        },
+        "video_efg3Ke": {
+          "type": "video",
+          "settings": {
+            "video": "shopify://files/videos/Mane Hair Touch Up Video.mp4"
+          }
+        },
+        "video_rhdNMq": {
+          "type": "video",
+          "settings": {
+            "video": "shopify://files/videos/Mane Hair Touch Up video for Beards.mp4"
+          }
+        }
+      },
+      "block_order": [
+        "video_kzTiX7",
+        "video_8zNVAA",
+        "video_RiGHnW",
+        "video_efg3Ke",
+        "video_rhdNMq"
+      ],
+      "name": "Video slider",
+      "settings": {
+        "title": "",
+        "heading_size": 8,
+        "align_heading": "text-left",
+        "grid_large": 5,
+        "grid_medium": 3,
+        "grid_mobile": 1.4,
+        "progress_bar": "hidden",
+        "card_border_radius": 16,
+        "card_gap": 12,
+        "arrow_bg_color": "#333333",
+        "arrow_icon_color": "#ffffff",
+        "arrow_size": 48,
+        "bg": "palette--light bg--neutral",
+        "width": "wrapper",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
     }
   },
   "order": [
@@ -708,8 +1097,14 @@
     "1704448264ba6497de",
     "section_double_erbrJt",
     "f9f11d37-29fb-437c-9d9c-bdaacd0107e0",
+    "section_double_3pMAHp",
     "section_announcement_3WVBa7",
     "blog-section",
-    "section_faq_FBPCiW"
+    "section_faq_FBPCiW",
+    "section_richtext_tGP4TA",
+    "section_columns_iLtYPJ",
+    "section_double_XUHGAE",
+    "section_image_slider_7pExc6",
+    "section_video_slider_9nhtee"
   ]
 }

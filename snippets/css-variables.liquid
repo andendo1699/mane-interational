@@ -349,10 +349,16 @@
 /* === Product badges ===*/
 --COLOR-BADGE: {{ settings.color_badge }};
 --COLOR-BADGE-TEXT: {{ settings.color_badge_text }};
+--COLOR-BADGE-SALE: {{ settings.color_badge_sale }};
+--COLOR-BADGE-TEXT-SALE: {{ settings.color_badge_text_sale }};
+--COLOR-BADGE-BEST-SELLER: {{ settings.color_badge_best_seller }};
+--COLOR-BADGE-TEXT-BEST-SELLER: {{ settings.color_badge_text_best_seller }};
+--COLOR-BADGE-HOT: {{ settings.color_badge_hot }};
+--COLOR-BADGE-TEXT-HOT: {{ settings.color_badge_text_hot }};
 --COLOR-BADGE-TEXT-DARK: {{ settings.color_badge_text | color_saturate: 10 | color_darken: 15 }};
 --COLOR-BADGE-TEXT-HOVER: {{ settings.color_badge_text | color_lighten: 15 }};
 --COLOR-BADGE-HAIRLINE: {{ settings.color_badge | color_mix: settings.color_badge_text, 95 }};
-
+--ROUNDED-BADGE: {{ settings.rounded_badge | default: 25 | append: 'px' }};
 /* === Product item slider ===*/
 {%- assign color_badge_stripped = settings.color_badge | strip -%}
 {%- if color_badge_stripped == 'rgba(0,0,0,0)' -%}

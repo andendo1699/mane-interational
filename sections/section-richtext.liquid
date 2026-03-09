@@ -39,12 +39,53 @@
             {%- when 'heading' -%}
               {%- assign heading_size_class = block.settings.text_size | prepend: 'heading-size-' -%}
               {%- assign elements_counter = elements_counter | plus: 1 -%}
+
+              {%- assign highlight_type = block.settings.heading_highlight_type -%}
+              {%- assign highlight_color = block.settings.heading_highlight_color -%}
+              {%- assign highlight_text_color = block.settings.heading_highlight_text_color -%}
+
+              <style>
+                [data-block-id="{{ block.id }}"].standard__heading p em {
+                  font-style: normal;
+                  {%- case highlight_type -%}
+                    {%- when 'italics' -%}
+                      font-style: italic;
+                    {%- when 'highlight' -%}
+                      background-color: {{ highlight_color }};
+                      color: {{ highlight_text_color }};
+                      padding: 0 0.15em;
+                    {%- when 'stroke' -%}
+                      -webkit-text-stroke: 1.5px {{ highlight_color }};
+                      color: transparent;
+                    {%- when 'circle' -%}
+                      color: {{ highlight_text_color }};
+                      text-decoration: underline;
+                      text-decoration-color: {{ highlight_color }};
+                      text-underline-offset: 0.15em;
+                      text-decoration-thickness: 2px;
+                    {%- when 'squiggle' -%}
+                      color: {{ highlight_text_color }};
+                      text-decoration: underline wavy;
+                      text-decoration-color: {{ highlight_color }};
+                      text-underline-offset: 0.15em;
+                    {%- when 'highlight_color' -%}
+                      color: {{ highlight_text_color }};
+                    {%- when 'alternate_font' -%}
+                      font-family: var(--FONT-STACK-ACCENT);
+                      font-style: var(--FONT-STYLE-ACCENT);
+                      font-weight: var(--FONT-WEIGHT-ACCENT);
+                      color: {{ highlight_text_color }};
+                  {%- endcase -%}
+                }
+              </style>
+
               <div class="standard__heading {{ heading_size_class }}"
+                data-block-id="{{ block.id }}"
                 data-aos="hero"
                 data-aos-anchor="{{ animation_anchor }}"
                 data-aos-order="{{ elements_counter }}"
                 {{ block.shopify_attributes }}>
-                <p>{{ block.settings.heading }}</p>
+                {{ block.settings.heading }}
               </div>
             {%- when 'text' -%}
               {%- assign font_size_class = block.settings.text_size | prepend: 'body-size-' -%}
@@ -313,19 +354,53 @@
         "name": "Heading",
         "settings": [
           {
-            "type": "text",
+            "type": "richtext",
             "id": "heading",
-            "label": "Title",
-            "default": "Rich text"
+            "label": "Text",
+            "default": "<p>Approved by 300+ <em>professional barbers</em> across the US & UK</p>",
+            "info": "Highlight one or two key words in your heading by italicizing them, then choose the highlight option below"
           },
           {
             "type":  "range",
             "id":    "text_size",
-            "label": "Text size",
+            "label": "Size",
             "min":    1,
             "max":    15,
             "step":   1,
-            "default":8
+            "default":8,
+            "unit": "%"
+          },
+          {
+            "type": "header",
+            "content": "Highlight"
+          },
+          {
+            "type": "select",
+            "id": "heading_highlight_type",
+            "label": "Type",
+            "default": "italics",
+            "options": [
+              { "value": "italics", "label": "Italics" },
+              { "value": "highlight", "label": "Highlight" },
+              { "value": "highlight_color", "label": "Text color" },
+              { "value": "stroke", "label": "Stroke (outlined text)" },
+              { "value": "circle", "label": "Underline" },
+              { "value": "squiggle", "label": "Squiggle" },
+              { "value": "alternate_font", "label": "Alternate font" }
+            ],
+            "info": "The font choice for the \"Alternate font\" type can be configured in the theme typography settings."
+          },
+          {
+            "type": "color",
+            "id": "heading_highlight_color",
+            "label": "Highlight color",
+            "default": "#3D5AFE"
+          },
+          {
+            "type": "color",
+            "id": "heading_highlight_text_color",
+            "label": "Text color",
+            "default": "#3D5AFE"
           }
         ]
       },

@@ -1,0 +1,666 @@
+<!-- /sections/section-image-slider.liquid -->
+
+{%- liquid
+  assign show_mobile_bar = false
+  assign show_desktop_bar = false
+  if section.settings.progress_bar == 'mobile'
+    assign show_mobile_bar = true
+  endif
+  if section.settings.progress_bar == 'desktop'
+    assign show_desktop_bar = true
+  endif
+  if section.settings.progress_bar == 'both'
+    assign show_mobile_bar = true
+    assign show_desktop_bar = true
+  endif
+
+  assign section_no_title_class = ''
+  if section.settings.title == blank
+    assign section_no_title_class = 'section-without-title'
+  endif
+
+  assign animation_anchor = "[data-section-id='" | append: section.id | append: "']"
+-%}
+
+<style>
+  [data-section-id="{{ section.id }}"] {
+    --arrow-bg: {{ section.settings.arrow_bg_color }};
+    --arrow-color: {{ section.settings.arrow_icon_color }};
+    --arrow-size: {{ section.settings.arrow_size }}px;
+    --card-bg: {{ section.settings.card_bg_color }};
+    --card-radius: {{ section.settings.card_border_radius }}px;
+    --label-bg: {{ section.settings.label_bg_color }};
+    --label-color: {{ section.settings.label_text_color }};
+    --star-color: {{ section.settings.verified_star_color }};
+  }
+
+  [data-section-id="{{ section.id }}"] .image-slider__card {
+    background: var(--card-bg);
+    border-radius: var(--card-radius);
+    overflow: hidden;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+  }
+
+  [data-section-id="{{ section.id }}"] .image-slider__images {
+    display: flex;
+    gap: 4px;
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+  }
+
+  [data-section-id="{{ section.id }}"] .image-slider__image-wrap {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    position: relative;
+    overflow: hidden;
+  }
+
+  [data-section-id="{{ section.id }}"] .image-slider__image-wrap img {
+    width: 100%;
+    height: 100%;
+    aspect-ratio: 10 / 16;
+    object-fit: cover;
+    display: block;
+    border-radius: var(--card-radius);
+    overflow: hidden;
+  }
+
+  [data-section-id="{{ section.id }}"] .image-slider__label {
+    color: var(--label-color);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-top: 4px;
+    text-align: center;
+  }
+
+  [data-section-id="{{ section.id }}"] .image-slider__content {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+  }
+
+  [data-section-id="{{ section.id }}"] .image-slider__review-text {
+    font-size: 15px;
+    line-height: 1.5;
+    margin: 0 0 16px;
+    flex: 1;
+  }
+
+  [data-section-id="{{ section.id }}"] .image-slider__footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: auto;
+  }
+
+  [data-section-id="{{ section.id }}"] .image-slider__author {
+    font-size: 14px;
+    font-weight: 600;
+    margin: 0;
+  }
+
+  [data-section-id="{{ section.id }}"] .image-slider__verified {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13px;
+    opacity: 0.7;
+  }
+
+  [data-section-id="{{ section.id }}"] .image-slider__verified svg {
+    flex-shrink: 0;
+  }
+
+  /* Carousel wrapper - needed for arrow positioning */
+  [data-section-id="{{ section.id }}"] flickity-carousel {
+    position: relative;
+  }
+
+  /* Circular arrow overrides */
+  [data-section-id="{{ section.id }}"] .flickity-button {
+    background: var(--arrow-bg) !important;
+    color: var(--arrow-color) !important;
+    width: var(--arrow-size) !important;
+    height: var(--arrow-size) !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    opacity: 1 !important;
+    transition: opacity 0.2s
+    , transform 0.2s;
+    top: 0 !important;
+    transform: none !important;
+    margin-top: calc(var(--img-offset-top, 0px) +(var(--img-height, 300px) / 2) -(var(--arrow-size) / 2));
+  }
+
+  [data-section-id="{{ section.id }}"] .flickity-button.next {
+    border-radius: 4px 50% 50% 4px !important;
+  }
+  [data-section-id="{{ section.id }}"] .flickity-button.previous {
+    border-radius: 50% 4px 4px 50% !important;
+  }
+
+  [data-section-id="{{ section.id }}"] .flickity-button:hover {
+    opacity: 0.9 !important;
+  }
+
+  [data-section-id="{{ section.id }}"] .flickity-button:disabled {
+    opacity: 0.35 !important;
+  }
+
+  [data-section-id="{{ section.id }}"] .flickity-button .flickity-button-icon {
+    width: 36% !important;
+    height: 36% !important;
+    left: 32% !important;
+    top: 32% !important;
+  }
+
+  [data-section-id="{{ section.id }}"] .flickity-button.previous {
+    left: -24px;
+  }
+
+  [data-section-id="{{ section.id }}"] .flickity-button.next {
+    right: -24px;
+  }
+
+  /* Heading */
+  [data-section-id="{{ section.id }}"] .image-slider__heading {
+    margin-bottom: 32px;
+  }
+
+  /* Single image mode */
+  [data-section-id="{{ section.id }}"] .image-slider__images--single {
+    aspect-ratio: auto;
+  }
+
+  [data-section-id="{{ section.id }}"] .image-slider__images--single img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+  }
+
+  @media only screen and (max-width: 749px) {
+    [data-section-id="{{ section.id }}"] .flickity-button.previous {
+      left: 4px;
+    }
+    [data-section-id="{{ section.id }}"] .flickity-button.next {
+      right: 4px;
+    }
+    [data-section-id="{{ section.id }}"] .flickity-button {
+      width: 36px !important;
+      height: 36px !important;
+    }
+    [data-section-id="{{ section.id }}"] .image-slider__content {
+      padding: 16px;
+    }
+    [data-section-id="{{ section.id }}"] .image-slider__review-text {
+      font-size: 14px;
+    }
+  }
+</style>
+
+<section
+  class="section-carousel {{ section.settings.bg }} {{ section_no_title_class }}{% if show_mobile_bar %} section-without-padding-mobile{% endif %}"
+  data-section-id="{{ section.id }}"
+  data-section-type="section-carousel"
+  style="
+    --PT: {{ section.settings.padding_top }}px;
+    --PB: {{ section.settings.padding_bottom }}px;
+  ">
+  <div class="{{ section.settings.width }} section-padding" data-wrapper>
+    <flickity-carousel>
+      {% if section.settings.title != blank %}
+        <div class="image-slider__heading {{ section.settings.align_heading }}">
+          <h2
+            class="heading-size-{{ section.settings.heading_size }}"
+            data-aos="hero"
+            data-aos-anchor="{{ animation_anchor }}"
+            data-aos-order="1">
+            {{ section.settings.title | escape }}
+          </h2>
+        </div>
+      {% endif %}
+
+      <div
+        data-carousel
+        data-grid
+        data-grid-large
+        data-grid-medium
+        data-grid-small
+        {% if show_desktop_bar %}
+        data-carousel-progress
+        {% endif %}
+        {% if show_mobile_bar %}
+        data-custom-scrollbar-items
+        class="flickity-disabled-mobile"
+        {% endif %}
+        style="
+          --grid-large-items: {{ section.settings.grid_large }};
+          --grid-medium-items: {{ section.settings.grid_medium }};
+          --grid-small-items: {{ section.settings.grid_mobile }};
+        "
+        data-options='{"watchCSS": {{ show_mobile_bar }}}'>
+        {% for block in section.blocks %}
+          <div
+            class="slide-item"
+            data-carousel-slide
+            data-item
+            {{ block.shopify_attributes }}>
+            <div class="image-slider__card">
+              {%- comment -%} Images {%- endcomment -%}
+              {% if block.settings.image_1 != blank or block.settings.image_2 != blank %}
+                <div class="image-slider__images{% if block.settings.image_2 == blank %} image-slider__images--single{% endif %}">
+                  {% if block.settings.image_1 != blank %}
+                    <div class="image-slider__image-wrap">
+                      {{
+                        block.settings.image_1 | image_url: width: 600 | image_tag: loading: 'lazy', style: 'width:100%;height:100%;object-fit:cover;'
+                      }}
+                      {% if block.settings.label_1 != blank %}
+                        <span class="image-slider__label">{{ block.settings.label_1 }}</span>
+                      {% endif %}
+                    </div>
+                  {% endif %}
+                  {% if block.settings.image_2 != blank %}
+                    <div class="image-slider__image-wrap">
+                      {{
+                        block.settings.image_2 | image_url: width: 600 | image_tag: loading: 'lazy', style: 'width:100%;height:100%;object-fit:cover;'
+                      }}
+                      {% if block.settings.label_2 != blank %}
+                        <span class="image-slider__label">{{ block.settings.label_2 }}</span>
+                      {% endif %}
+                    </div>
+                  {% endif %}
+                </div>
+              {% else %}
+                <div class="image-slider__images">
+                  <div class="image-slider__image-wrap" style="background: #e0e0e0; display:flex; align-items:center; justify-content:center; min-height:200px;">
+                    {{ 'image' | placeholder_svg_tag }}
+                  </div>
+                </div>
+              {% endif %}
+
+              {%- comment -%} Content {%- endcomment -%}
+              {% if block.settings.review_text != blank or block.settings.author != blank %}
+                <div class="image-slider__content">
+                  {% if block.settings.review_text != blank %}
+                    <p class="image-slider__review-text">{{ block.settings.review_text }}</p>
+                  {% endif %}
+
+                  <div class="image-slider__footer">
+                    {% if block.settings.author != blank %}
+                      <p class="image-slider__author">{{ block.settings.author }}</p>
+                    {% endif %}
+
+                    {% if block.settings.show_verified %}
+                      <div class="image-slider__verified">
+                        <svg
+                          width="16"
+                          height="16"
+                          viewBox="0 0 24 24"
+                          fill="var(--star-color)"
+                          xmlns="http://www.w3.org/2000/svg">
+                          <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+                        </svg>
+                        <span>{{ section.settings.verified_text }}</span>
+                      </div>
+                    {% endif %}
+                  </div>
+                </div>
+              {% endif %}
+            </div>
+          </div>
+        {% endfor %}
+      </div>
+
+      {% if show_desktop_bar %}
+        <div class="custom-scrollbar{% if show_mobile_bar %} medium-up--show{% else %} large-up--show{% endif %}">
+          <div class="custom-scrollbar__track" data-carousel-track></div>
+        </div>
+      {% endif %}
+
+      {% if show_mobile_bar %}
+        <div class="custom-scrollbar small-down--show" data-custom-scrollbar>
+          <div class="custom-scrollbar__track" data-custom-scrollbar-track></div>
+        </div>
+      {% endif %}
+    </flickity-carousel>
+
+    {% if section.blocks.size == 0 %}
+      <div class="text-center">{{ 'home_page.onboarding.no_content' | t }}</div>
+    {% endif %}
+  </div>
+</section>
+
+<script>
+  (function () {
+    var section = document.querySelector('[data-section-id="{{ section.id }}"]');
+    if (!section) return;
+
+    function positionArrows() {
+      var card = section.querySelector('.image-slider__images');
+      if (!card) return;
+      var rect = card.getBoundingClientRect();
+      var sectionRect = section.querySelector('[data-carousel]').getBoundingClientRect();
+      var offsetTop = rect.top - sectionRect.top;
+      var imgH = rect.height;
+      section.style.setProperty('--img-offset-top', offsetTop + 'px');
+      section.style.setProperty('--img-height', imgH + 'px');
+    }
+
+    // Run after images load and on resize
+    positionArrows();
+    window.addEventListener('load', positionArrows);
+    window.addEventListener('resize', positionArrows);
+    document.addEventListener('theme:resize:width', positionArrows);
+
+    // Also observe for Shopify editor reloads
+    if (window.Shopify && window.Shopify.designMode) {
+      document.addEventListener('shopify:section:load', function (e) {
+        if (e.detail.sectionId === '{{ section.id }}') {
+          setTimeout(positionArrows, 300);
+        }
+      });
+    }
+  })();
+</script>
+
+{% schema %}
+  {
+    "name": "Image slider",
+    "settings": [
+      {
+        "type": "text",
+        "id": "title",
+        "label": "Heading",
+        "default": "98% of our customers notice a difference immediately!"
+      },
+      {
+        "type": "range",
+        "id": "heading_size",
+        "label": "Heading size",
+        "min": 1,
+        "max": 15,
+        "step": 1,
+        "default": 8
+      },
+      {
+        "type": "select",
+        "id": "align_heading",
+        "label": "Heading alignment",
+        "default": "text-left",
+        "options": [
+          {
+            "value": "text-left",
+            "label": "Left"
+          }, {
+            "value": "text-center",
+            "label": "Center"
+          }, {
+            "value": "text-right",
+            "label": "Right"
+          }
+        ]
+      },
+      {
+        "type": "header",
+        "content": "Slides per row"
+      }, {
+        "type": "range",
+        "id": "grid_large",
+        "min": 1,
+        "max": 6,
+        "step": 1,
+        "label": "Desktop",
+        "default": 4
+      }, {
+        "type": "range",
+        "id": "grid_medium",
+        "min": 1,
+        "max": 4,
+        "step": 1,
+        "label": "Tablet",
+        "default": 2
+      }, {
+        "type": "range",
+        "id": "grid_mobile",
+        "min": 1,
+        "max": 3,
+        "step": 0.1,
+        "label": "Mobile",
+        "default": 1.2
+      }, {
+        "type": "select",
+        "id": "progress_bar",
+        "label": "Progress bar",
+        "default": "both",
+        "options": [
+          {
+            "value": "hidden",
+            "label": "Hidden"
+          }, {
+            "value": "mobile",
+            "label": "Mobile only"
+          }, {
+            "value": "desktop",
+            "label": "Desktop only"
+          }, {
+            "value": "both",
+            "label": "Mobile and desktop"
+          }
+        ]
+      }, {
+        "type": "header",
+        "content": "Card style"
+      }, {
+        "type": "color",
+        "id": "card_bg_color",
+        "label": "Card background",
+        "default": "#ffffff"
+      }, {
+        "type": "range",
+        "id": "card_border_radius",
+        "label": "Card border radius",
+        "min": 0,
+        "max": 30,
+        "step": 2,
+        "unit": "px",
+        "default": 12
+      }, {
+        "type": "header",
+        "content": "Image labels"
+      }, {
+        "type": "color",
+        "id": "label_bg_color",
+        "label": "Label background",
+        "default": "#ffffff"
+      }, {
+        "type": "color",
+        "id": "label_text_color",
+        "label": "Label text color",
+        "default": "#000000"
+      }, {
+        "type": "header",
+        "content": "Verified review"
+      }, {
+        "type": "text",
+        "id": "verified_text",
+        "label": "Verified text",
+        "default": "Verified review"
+      }, {
+        "type": "color",
+        "id": "verified_star_color",
+        "label": "Star color",
+        "default": "#3B5998"
+      }, {
+        "type": "header",
+        "content": "Arrows"
+      }, {
+        "type": "color",
+        "id": "arrow_bg_color",
+        "label": "Arrow background",
+        "default": "#1a1a2e"
+      }, {
+        "type": "color",
+        "id": "arrow_icon_color",
+        "label": "Arrow icon color",
+        "default": "#ffffff"
+      }, {
+        "type": "range",
+        "id": "arrow_size",
+        "label": "Arrow size",
+        "min": 32,
+        "max": 64,
+        "step": 4,
+        "unit": "px",
+        "default": 48
+      }, {
+        "type": "header",
+        "content": "Color scheme"
+      }, {
+        "type": "select",
+        "id": "bg",
+        "label": "Background color",
+        "default": "palette--light bg--neutral",
+        "options": [
+          {
+            "value": "palette--light bg--neutral",
+            "label": "Default"
+          },
+          {
+            "value": "palette--light bg--accent",
+            "label": "Light"
+          },
+          {
+            "value": "palette--dark bg--invert",
+            "label": "Dark"
+          },
+          {
+            "value": "palette--dark bg--invert--accent",
+            "label": "Dark accent"
+          }, {
+            "value": "palette--bright bg--bright",
+            "label": "Bright"
+          }, {
+            "value": "palette--bright bg--bright--accent",
+            "label": "Bright accent"
+          }
+        ]
+      }, {
+        "type": "header",
+        "content": "Section spacing"
+      }, {
+        "type": "select",
+        "id": "width",
+        "label": "Width",
+        "default": "wrapper",
+        "options": [
+          {
+            "value": "wrapper--full",
+            "label": "Full width padded"
+          }, {
+            "value": "wrapper",
+            "label": "Page width"
+          }, {
+            "value": "wrapper--narrow",
+            "label": "Page width narrow"
+          }
+        ]
+      }, {
+        "type": "range",
+        "id": "padding_top",
+        "min": 0,
+        "max": 180,
+        "step": 2,
+        "unit": "px",
+        "label": "Padding top",
+        "default": 36
+      }, {
+        "type": "range",
+        "id": "padding_bottom",
+        "min": 0,
+        "max": 180,
+        "step": 2,
+        "unit": "px",
+        "label": "Padding bottom",
+        "default": 36
+      }
+    ],
+    "blocks": [
+      {
+        "type": "slide",
+        "name": "Slide",
+        "settings": [
+          {
+            "type": "header",
+            "content": "Images"
+          },
+          {
+            "type": "image_picker",
+            "id": "image_1",
+            "label": "Image 1 (Before)"
+          },
+          {
+            "type": "text",
+            "id": "label_1",
+            "label": "Image 1 label",
+            "default": "Before"
+          },
+          {
+            "type": "image_picker",
+            "id": "image_2",
+            "label": "Image 2 (After)"
+          }, {
+            "type": "text",
+            "id": "label_2",
+            "label": "Image 2 label",
+            "default": "After"
+          }, {
+            "type": "header",
+            "content": "Review"
+          }, {
+            "type": "textarea",
+            "id": "review_text",
+            "label": "Review text",
+            "default": "\"I've always been very self conscious about my hair. These are my personal results which are amazing! I've regained lot of confidence thanks to HAIRO\""
+          }, {
+            "type": "text",
+            "id": "author",
+            "label": "Author name",
+            "default": "Dave"
+          }, {
+            "type": "checkbox",
+            "id": "show_verified",
+            "label": "Show verified badge",
+            "default": true
+          }
+        ]
+      }
+    ],
+    "presets": [
+      {
+        "name": "Image slider",
+        "category": "Image",
+        "blocks": [
+          {
+            "type": "slide"
+          }, {
+            "type": "slide"
+          }, {
+            "type": "slide"
+          }, {
+            "type": "slide"
+          }
+        ]
+      }
+    ],
+    "disabled_on": {
+      "groups": ["header", "footer", "aside"]
+    }
+  }
+{% endschema %}

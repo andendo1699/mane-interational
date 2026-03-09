@@ -808,6 +808,22 @@
         "default": true
       },
       {
+        "type": "range",
+        "id": "rounded_badge",
+        "label": "Rounded badge",
+        "min": 0,
+        "max": 50,
+        "step": 1,
+        "default": 25
+      },
+      {
+        "type": "text",
+        "label": "Badge custom list",
+        "id": "badge_custom_list",
+        "default": "Hot, Sale, Best Seller",
+        "info": "Exp: Hot, Sale, Best Seller, ..."
+      },
+      {
         "type": "color",
         "id": "color_badge",
         "label": "Background",
@@ -817,6 +833,42 @@
         "type": "color",
         "id": "color_badge_text",
         "label": "Text",
+        "default": "#656565"
+      },
+            {
+        "type": "color",
+        "id": "color_badge_hot",
+        "label": "Background Hot badge",
+        "default": "#ffffff"
+      },
+      {
+        "type": "color",
+        "id": "color_badge_text_hot",
+        "label": "Text Hot badge",
+        "default": "#656565"
+      },
+            {
+        "type": "color",
+        "id": "color_badge_sale",
+        "label": "Background Sale badge",
+        "default": "#ffffff"
+      },
+      {
+        "type": "color",
+        "id": "color_badge_text_sale",
+        "label": "Text Sale badge",
+        "default": "#656565"
+      },
+            {
+        "type": "color",
+        "id": "color_badge_best_seller",
+        "label": "Background Best Seller badge",
+        "default": "#ffffff"
+      },
+      {
+        "type": "color",
+        "id": "color_badge_text_best_seller",
+        "label": "Text Best Seller badge",
         "default": "#656565"
       },
       {

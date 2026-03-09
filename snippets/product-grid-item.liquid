@@ -255,7 +255,7 @@ assign placeholder = placeholder | default: false
     %}
   {% endif %}
 
-  <div class="product__grid__info {{ text_align | default: settings.collection_text_alignment | default: 'text-center' }}">
+  <div class="product__grid__info {{ text_align_mobile }} {{ text_align | default: settings.collection_text_alignment | default: 'text-center' }}">
     <a
       href="{{ product.url }}" data-grid-link aria-label="{{ product.title | strip_html | escape }}"
       {% comment %}The link wrapping the product variant image is already focusable, so this does not need to be{% endcomment%}

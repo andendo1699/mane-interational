@@ -41,6 +41,8 @@
     endif
   endif
 
+  assign list_badge_visible = settings.badge_custom_list | downcase | split: ',' | strip | join: ', '
+
   assign custom_badge = false
   if settings.badge_custom
     if product.metafields.theme.badge != blank and product.metafields.theme.badge.type == 'single_line_text_field'
@@ -48,13 +50,9 @@
       assign custom_badge_content = product.metafields.theme.badge.value
     endif
     for tag in product.tags
-      if tag contains "_badge_"
-        assign tag_content = tag | remove: '_badge_' | replace: '_', ' '
-         if tag_content != ''
-          assign custom_badge = true
-          assign custom_badge_content = tag_content
-         endif
-        break
+      assign downcase_tag = tag | downcase
+      if list_badge_visible contains downcase_tag
+        assign custom_badge = true
       endif
     endfor
   endif
@@ -113,13 +111,20 @@
 -%}
 {%- capture badge -%}
   {%- if tagged %}
-    {%- if custom_badge -%}
-      <div class="product__badge product__badge--custom product__badge--{{ custom_badge_content | strip_html | handle }}">{{ custom_badge_content }}</div>
-    {%- elsif sellout_badge -%}
-      <div class="product__badge product__badge--sold">{{ 'products.product.sold_out' | t }}</div>
-    {%- elsif sale_badge -%}
-      <div class="product__badge product__badge--sale">{{ sale_badge_content }}</div>
-    {%- endif -%}
+    <div class="product__badge-wrapper">
+      {%- if custom_badge -%}
+        {% for tag in product.tags %}
+          {% assign downcase_tag = tag | downcase %}
+          {% if list_badge_visible contains downcase_tag %}
+            <div class="product__badge product__badge--custom product__badge--{{ downcase_tag | strip_html | handle }}">{{ tag | upcase }}</div>
+          {% endif %}         
+        {% endfor %}
+      {%- elsif sellout_badge -%}
+        <div class="product__badge product__badge--sold">{{ 'products.product.sold_out' | t }}</div>
+      {%- elsif sale_badge -%}
+        <div class="product__badge product__badge--sale">{{ sale_badge_content }}</div>
+      {%- endif -%}
+    </div>
   {%- endif -%}
 {%- endcapture -%}
 
